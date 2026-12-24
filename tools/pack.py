@@ -198,7 +198,7 @@ def materialize(mods,dest,game=None):
         if digest(out,algorithm(m))!=h or not zipfile.is_zipfile(out): raise ValueError(out)
 
 
-def export(base,side,out,refs):
+def stage_metadata(base,side):
     # Only export selected metadata. Local JARs and side-specific resources are added below.
     staging=base/'packwiz'
     (staging/'mods').mkdir(parents=True)
@@ -206,11 +206,35 @@ def export(base,side,out,refs):
     (staging/'index.toml').touch()
     for m,p in entries():
         if 'curseforge' in m and m['side'] in ('both',side): shutil.copyfile(p,staging/'mods'/p.name)
+    return staging
+
+
+def export(base,side,out,refs):
+    staging=stage_metadata(base,side)
     pw(staging,'curseforge','export','--side',side,'-o',str(out.resolve()))
     with zipfile.ZipFile(out) as z:
         manifest=json.loads(z.read('manifest.json'))
         pairs=lambda items: sorted((x['projectID'],x['fileID']) for x in items)
         if pairs(manifest['files'])!=pairs(refs): raise ValueError('Packwiz export differs from metadata')
+
+def server_launcher(z,base,mods,slim):
+    classes=base/'classes'
+    classes.mkdir()
+    javac=shutil.which('javac')
+    if not javac: raise RuntimeError('A JDK is required to build the server (players need only Java 8)')
+    version=subprocess.check_output([javac,'-version'],stderr=subprocess.STDOUT,text=True)
+    target=[] if 'javac 1.8.' in version else ['--release','8']
+    subprocess.run([javac,*target,'-encoding','UTF-8','-d',str(classes),'tools/STLServer.java'],check=True)
+    for p in classes.glob('*.class'): z.write(p,'server-tools/'+p.name)
+    for name in ('StartServer.cmd','StartServer.sh'): z.write('tools/'+name,name)
+    z.write('tools/forge-libraries.tsv','server-tools/forge-libraries.tsv')
+    z.writestr('server-tools/mods.tsv',''.join(fingerprint(m)+'\t'+m['name']+'\t'+('cf' if 'curseforge' in m else 'local')+'\n' for m in mods))
+    if slim:
+        stage=stage_metadata(base,'server')
+        pw(stage,'refresh')
+        for p in sorted(stage.rglob('*')):
+            if p.is_file(): z.write(p,'server-tools/pack/'+p.relative_to(stage).as_posix())
+
 
 def include(k,side):
     return side=='client' or not k.lower().startswith(('resourcepacks/','resources/mainmenu/','resources/image/',*('config/'+i for i in UI)))
@@ -223,20 +247,28 @@ def build(side,game=None):
     validate_index()
     VERSION=metadata(PACK/'pack.toml')['versions']['minecraft']
     DIST.mkdir(exist_ok=True)
-    out=DIST/f'STL-{VERSION}-{side}-{"full" if game else "curseforge"}.zip'
-    prefix='' if game else 'overrides/'
+    if side=='server' and (VERSION,metadata(PACK/'pack.toml')['versions']['forge'])!=('1.12.2','14.23.5.2864'):
+        raise ValueError('Review pinned launcher before changing Minecraft/Forge versions')
+    kind='full' if game else ('installer' if side=='server' else 'curseforge')
+    out=DIST/f'STL-{VERSION}-{side}-{kind}.zip'
+    cf=kind=='curseforge'
+    prefix='overrides/' if cf else ''
     with tempfile.TemporaryDirectory() as tmp:
         base=Path(tmp)
         materialize(mods,base/'mods',game)
-        if not game: export(base,side,out,refs)
-        with zipfile.ZipFile(out,'w' if game else 'a',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
+        if side=='server':
+            if __package__: from . import server_fixes
+            else: import server_fixes
+            server_fixes.apply(base/'mods',mods)
+        if cf: export(base,side,out,refs)
+        with zipfile.ZipFile(out,'a' if cf else 'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
             for k,p in files(PACK):
                 if include(k,side): z.write(p,prefix+k)
             for p in sorted((base/'mods').glob('*.jar')): z.write(p,prefix+'mods/'+p.name,zipfile.ZIP_STORED)
             z.write('LICENSE.md',prefix+'STL-LICENSE.md')
             z.writestr(prefix+'STL-mods.json',json.dumps(mods,ensure_ascii=False,indent=2))
             if side=='server':
-                for f in ('StartServer.cmd','StartServer.sh','ServerSetup.py'): z.write('tools/'+f,prefix+f)
+                server_launcher(z,base,mods,not game)
             else: z.writestr(prefix+'options.txt','lang:zh_cn\nresourcePacks:["MBD汉化材质丨部分物品重命名"]\n')
     with zipfile.ZipFile(out) as z:
         if z.testzip() or len(z.namelist())!=len(set(z.namelist())): raise ValueError(out)

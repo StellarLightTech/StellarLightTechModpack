@@ -18,11 +18,15 @@
 
 **客户端**：将 `client-curseforge.zip` 直接导入支持 CurseForge 清单的启动器，按提示补齐受限下载。若使用本机构建的 `client-full.zip`，先安装指定 Forge，再解压至实例游戏目录。确认已启用「MBD汉化材质丨部分物品重命名」。
 
-**服务端**：
+**服务端：只需要 64 位 Java 8，不需要 Python、JDK 或手工安装 Forge。**
 
-1. 用 [Forge 安装器](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.12.2.html) 的 Install server 将上述版本装进空目录。不要将服务端覆盖到客户端。
-2. 将 `server-curseforge.zip` 内 **overrides 里面的内容** 解压到服务端根目录。在该目录执行 `python ServerSetup.py "客户端游戏目录"`（Python 3.11+，参数指向含 mods 的文件夹）。它只复制清单中缺少且 SHA-256 相符的模组，不启动客户端。使用 `server-full.zip` 时直接解压，可运行 `python ServerSetup.py` 校验。
-3. 运行 `StartServer.cmd` 或 `sh StartServer.sh`。默认堆内存 2–8 GiB，可按服务器容量调整。阅读 Minecraft EULA 并同意后再自行修改 `eula.txt`，重新启动。开放联机前先用新世界测试任务、配方、维度与连接。
+1. 把 `server-installer.zip` 或 `server-full.zip` 整包解压到独立新目录。Windows 双击根目录的 `StartServer.cmd`；Linux 运行 `sh StartServer.sh`。不要在压缩包内直接运行。
+2. 启动器校验并安装 Minecraft 1.12.2、Forge 14.23.5.2864 和依赖，核对服务端模组。安装版优先复用相邻 `../.minecraft/mods` 中哈希一致的客户端文件，缺失时使用 Packwiz 下载；完整版已包含模组，仍需联网安装游戏与 Forge。受限下载按提示补齐，或将 `STL_CLIENT_MODS` 指向同版本客户端的 mods 文件夹再运行。
+3. 首次运行用官方原版服务端生成 `eula.txt` 后退出。请阅读 [Minecraft EULA](https://aka.ms/MinecraftEULA)，如果同意，把 `eula=false` 改为 `eula=true` 并保存。再次双击同一个 CMD 即启动 Forge 整合包。看到 `Done (...)!` 后再连接；输入 `stop` 正常停服。不要删除已有世界的 `eula.txt` 来测试安装。
+
+`StartServer.cmd --install-only` 仅安装校验。默认内存 1–6 GiB，可设置 `JAVA_MIN_HEAP`、`JAVA_MAX_HEAP`。优先通过 `STL_JAVA` 指定 Java 8 可执行文件，或设置 `JAVA8_HOME`，否则使用 PATH 中的 `java`。网络代理可设置 `HTTPS_PROXY`。更新请备份存档并解压到新目录，不要用旧的 Python 安装脚本。
+
+专用服兼容：构建时只对已知哈希的 FinalAstra 0.0.1 服务端副本去掉物品提示和创造标签页两个客户端方法，保留知识共享逻辑。客户端及源 JAR 不变。
 
 ## 维护与构建
 
@@ -37,9 +41,9 @@
 
 本地模组保留原文件名。超过 100 MiB 的 JAR 拆成 `原文件名.part000` 等分片，旁边的 `.sha256` 校验完整 JAR。不要将分片直接放进游戏。`submods/` 与参考包一样从 Packwiz 索引排除；直接执行 `packwiz curseforge export` 不会包含本地模组。发布请使用下方脚本，它在临时目录调用 Packwiz 导出清单，按端别加入本地模组并校验，不移动源文件。
 
-安装 Git、Python 3.11+ 和 Packwiz。Windows 可把 `packwiz.exe` 放在仓库根目录（不提交），其他环境将 `packwiz` 加入 PATH。直接编辑资源或元数据后，先在 `minecraft` 目录执行 `..\packwiz.exe refresh`，再提交索引、元数据和资源。游戏目录推送脚本会自动刷新。当前安装脚本以 CurseForge 元数据为准，不要将未识别的 JAR 放在仓库 `minecraft/mods` 顶层。
+维护者安装 Git、Python 3.11+、Packwiz 和 JDK 8 或 17（构建服务端时用 javac 编译启动器）。Windows 可把 `packwiz.exe` 放在仓库根目录（不提交），其他环境将 `packwiz` 加入 PATH。直接编辑资源或元数据后，先在 `minecraft` 目录执行 `..\packwiz.exe refresh`，再提交索引、元数据和资源。游戏目录推送脚本会自动刷新。当前安装脚本以 CurseForge 元数据为准，不要将未识别的 JAR 放在仓库 `minecraft/mods` 顶层。
 
-推送 main、推送 v 开头的标签、PR 或手动运行 Actions 都会分别构建双端清单包，产物保留 14 天。云端不含游戏本体、启动器、账号或存档。构建校验不等于游戏启动测试。
+推送 main、推送 v 开头的标签、PR 或手动运行 Actions 都会分别构建客户端清单包和可直接解压的服务端安装包，产物保留 14 天。云端不含游戏本体、启动器、账号或存档。构建校验不等于游戏启动测试。
 
 ```powershell
 # 在仓库根目录，Python 3.11+，无第三方 Python 依赖

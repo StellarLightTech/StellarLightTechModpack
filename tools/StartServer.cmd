@@ -1,7 +1,13 @@
 @echo off
-cd /d "%~dp0"
-if not exist forge-1.12.2-14.23.5.2864.jar (
-  echo Install Forge 1.12.2-14.23.5.2864 server here first.
-  exit /b 1
-)
-java -Xms2G -Xmx8G -jar forge-1.12.2-14.23.5.2864.jar nogui
+setlocal
+pushd "%~dp0" || exit /b 1
+title StellarLightTech Server
+set "J=java.exe"
+if defined JAVA8_HOME set "J=%JAVA8_HOME%\bin\java.exe"
+if defined STL_JAVA set "J=%STL_JAVA%"
+"%J%" -Djava.net.useSystemProxies=true -cp server-tools STLServer %*
+set "RC=%ERRORLEVEL%"
+if "%RC%"=="9009" echo Install 64-bit Java 8 or set JAVA8_HOME.
+popd
+if "%~1"=="" pause
+exit /b %RC%
