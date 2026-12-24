@@ -1,0 +1,118 @@
+{
+	title: "星辉吞噬之钟",
+	x: -0.5d,
+	y: -5.0d,
+	shape: "circle",
+	description: "神秘的\"Cyanine\"",
+	text: [
+		"你也可以称呼它为：星辉六级祭坛"
+	],
+	dependencies: [
+		"13123ea2",
+		"170f9b31"
+	],
+	tasks: [{
+		uid: "3295f576",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "botania:managlass"
+		}],
+		count: 54L
+	},
+	{
+		uid: "631e3221",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockaltar",
+			Damage: 3s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fc107f18",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockbore"
+		}]
+	},
+	{
+		uid: "658254ea",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "gugu-utils:starlightinputhatch",
+			Damage: 2s
+		}]
+	},
+	{
+		uid: "bc5bc911",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:cyanine"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "63ec3882",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemrockcrystalsimple",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						collectiveCapability: 100,
+						size: 400,
+						fract: 0,
+						purity: 100,
+						sizeOverride: -1
+					}
+				}
+			}
+		}
+	},
+	{
+		uid: "db9e417d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemcraftingcomponent",
+			Damage: 4s
+		},
+		count: 16
+	},
+	{
+		uid: "429307d3",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomore",
+			Damage: 1s
+		},
+		count: 16
+	}]
+}

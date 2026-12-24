@@ -1,0 +1,22 @@
+{
+	x: 2.0d,
+	y: 4.0d,
+	text: [
+		"铈浆结晶成锭。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "72fc6cbe",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:cerium_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

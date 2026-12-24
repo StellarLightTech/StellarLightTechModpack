@@ -1,0 +1,22 @@
+{
+	title: "厨房黑科技",
+	x: 2.5d,
+	y: 6.5d,
+	text: [
+		"你也不知道为什么一个水槽里面有无限水",
+		"事实上它能输出的水数量高达int上限(也就是大概21亿左右)"
+	],
+	dependencies: [
+		"1f8e3828"
+	],
+	tasks: [{
+		uid: "50d88669",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cookingforblockheads:sink"
+		}]
+	}]
+}

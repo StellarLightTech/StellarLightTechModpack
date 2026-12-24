@@ -1,0 +1,42 @@
+{
+	title: "石墨粉末化",
+	x: 10.5d,
+	y: -0.5d,
+	text: [
+		"然后通过小制造机获得石墨粉",
+		"你也可以选择别的方法获得石墨粉"
+	],
+	dependencies: [
+		"532a1eac",
+		"8454082f"
+	],
+	tasks: [{
+		uid: "b2583897",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:manufactory_idle"
+		}]
+	},
+	{
+		uid: "f570b21b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "dustGraphite",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any dustGraphite"
+				}
+			}
+		}]
+	}]
+}

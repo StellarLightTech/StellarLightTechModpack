@@ -1,0 +1,36 @@
+{
+	title: "二阶火箭设计",
+	x: 9.0d,
+	y: 2.5d,
+	text: [
+		"你可以在月球的地牢找到设计图",
+		"并且用陨铁加固一阶防护板来制作二阶防护板来制造二阶火箭"
+	],
+	dependencies: [
+		"91384b44"
+	],
+	tasks: [{
+		uid: "05824893",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:schematic",
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "aaa8861a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftplanets:item_basic_mars",
+			Damage: 3s
+		}]
+	}]
+}

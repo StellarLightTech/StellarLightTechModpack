@@ -1,0 +1,25 @@
+{
+	title: "巨型星色尘收集器",
+	x: 2.5d,
+	y: -8.0d,
+	description: "更大更快",
+	text: [
+		""
+	],
+	dependencies: [
+		"4e81ce20"
+	],
+	tasks: [{
+		uid: "7859ae22",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:super_parallel_stellarium_collector"
+			}
+		}]
+	}]
+}

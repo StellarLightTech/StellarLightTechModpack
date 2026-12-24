@@ -1,0 +1,36 @@
+{
+	x: -6.5d,
+	y: -3.5d,
+	text: [
+		"星辉科技整合包对绝大多数武器的数值进行了微调！",
+		"以及对植物魔法，删除了盖亚守护者III和空之律者的缴械",
+		"以及要求不能携带非植物魔法物品才能召唤的设定",
+		"并且百中弓，勇士盾，王者之剑不再具备遗物灵魂绑定功能",
+		"以及这三件装备只需要吃一个梦魇燃料）额外植物学第一个成就）就可以使用了"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "70a9835a",
+		type: "checkmark",
+		title: "战斗与植物魔法调整",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "extrabotany:excaliber"
+		}
+	}],
+	rewards: [{
+		uid: "74976004",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:sapphire"
+		}
+	}]
+}

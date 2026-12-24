@@ -1,0 +1,19 @@
+{
+	x: -2.5d,
+	y: 4.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "6629670a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:celestial_ruthenium"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

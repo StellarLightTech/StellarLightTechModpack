@@ -1,0 +1,18 @@
+{
+	x: -0.5d,
+	y: -6.5d,
+	dependencies: [
+		"fe97475f",
+		"78173322"
+	],
+	tasks: [{
+		uid: "74cb38a2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:controller_four_ele_miner_big"
+		}]
+	}]
+}

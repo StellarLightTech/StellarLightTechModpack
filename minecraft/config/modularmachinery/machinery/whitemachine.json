@@ -1,0 +1,3614 @@
+{
+    "registryname": "whitemachine",
+    "localizedname": "白洞模拟计算室",
+    "color": "b731e8",
+    "parts": [
+        {
+            "x": -1,
+            "y": 9,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 6,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 12,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 5,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 2,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 10,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 12,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 10,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 12,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 12,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch"
+            ]
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 5,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlmodular:computing_check@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 11,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": 0,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 12,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 10,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 11,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 12,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 12,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 6,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 7,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 11,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 10,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 11,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 12,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 12,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 12,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 0,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 10,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 13,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 12,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 13,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 13,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 10,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 12,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 8,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 12,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 11,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 12,
+            "z": -4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 12,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 12,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 12,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 10,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": -1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 10,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 11,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 12,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 10,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 11,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 10,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 8,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 11,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockupgradebus@2"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 8,
+            "z": -2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "modularmachinery:blockinputbus"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": 7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 13,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "modularmachinery:blockoutputbus"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "modularmachinery:blockinputbus"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "modularmachinery:blockfluidoutputhatch"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 8,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 12,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": -5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 13,
+            "z": 2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 13,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 13,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 7,
+            "z": -7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 13,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": -7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "modularmachinery:blockfluidoutputhatch"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 7,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": -6,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": -6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 7,
+            "z": 5,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "stlpigmod:starfall_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 13,
+            "z": -2,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 12,
+            "z": -1,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 4,
+            "elements": [
+                "stlpigmod:time_frame@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stlpigmod:white_casing@0"
+            ]
+        }
+    ]}

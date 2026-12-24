@@ -1,0 +1,33 @@
+{
+	title: "福鲁伊克斯聚合生产",
+	x: 2.0d,
+	y: -0.5d,
+	text: [
+		"制作福鲁伊克斯聚合器",
+		"并用此制作福鲁伊克斯水晶"
+	],
+	dependencies: [
+		"9f4cb746"
+	],
+	tasks: [{
+		uid: "09d1dfa4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material",
+			Damage: 7s
+		}]
+	},
+	{
+		uid: "94ecbd4a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:machine"
+		}]
+	}]
+}

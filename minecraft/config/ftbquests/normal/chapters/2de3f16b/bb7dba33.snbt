@@ -1,0 +1,14 @@
+{
+	x: -3.5d,
+	y: -1.0d,
+	tasks: [{
+		uid: "0d661b77",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:advanced_circuit_group"
+		}]
+	}]
+}

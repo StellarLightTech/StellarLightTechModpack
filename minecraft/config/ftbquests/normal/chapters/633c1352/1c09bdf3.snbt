@@ -1,0 +1,37 @@
+{
+	x: 5.0d,
+	y: -2.5d,
+	description: "致密",
+	text: [
+		"致密铁板是机械外壳的其中一个材料，",
+		"你需要通过制作加热锻造台来获取致密铁板"
+	],
+	dependencies: [
+		"8ce553ed",
+		"6d1b1507",
+		"838252cc",
+		"f15c3d0b"
+	],
+	hide: true,
+	optional: true,
+	tasks: [{
+		uid: "6850dc64",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:jrdzt"
+		}]
+	}],
+	rewards: [{
+		uid: "c0609760",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		}
+	}]
+}

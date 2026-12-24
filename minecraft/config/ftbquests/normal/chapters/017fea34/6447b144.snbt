@@ -1,0 +1,18 @@
+{
+	x: -1.0d,
+	y: -2.5d,
+	dependencies: [
+		"b1242386",
+		"9574b50b"
+	],
+	tasks: [{
+		uid: "46431084",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:crystal_matrix_transmitter"
+		}]
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "高级矿物处理",
+	x: 2.0d,
+	y: -11.0d,
+	text: [
+		"高级矿物工厂是一台消耗氢氟酸进行矿物处理的机器",
+		"主要执行三个功能：",
+		"对铌和钛进行八倍增产",
+		"对粉碎的矿物直接跳过五倍矿流程的中间多数步骤",
+		"参与普通矿物的六倍矿和七倍矿制成矿物球的部分"
+	],
+	dependencies: [
+		"b7cfbb59"
+	],
+	tasks: [{
+		uid: "c9f70a7f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:betterorefactory"
+			}
+		}]
+	}]
+}

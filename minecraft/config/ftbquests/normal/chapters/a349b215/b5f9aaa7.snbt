@@ -1,0 +1,60 @@
+{
+	title: "机械外壳加工厂",
+	x: 7.0d,
+	y: -9.0d,
+	description: "各显神通",
+	text: [
+		"外壳加工厂大概是你在stl之旅最先建造机器之一了，有了它你的外壳和机器生产将会简单很多"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b0dd8803"
+	],
+	tasks: [{
+		uid: "c9a689ec",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 12s
+		}],
+		count: 32L
+	},
+	{
+		uid: "ca2c1933",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:machinecasingproducer"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "eac26c29",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 12s
+		}
+	},
+	{
+		uid: "2ad8f0e6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock",
+			Damage: 8s
+		}
+	}]
+}

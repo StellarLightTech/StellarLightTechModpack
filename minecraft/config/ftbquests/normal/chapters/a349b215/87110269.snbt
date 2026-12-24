@@ -1,0 +1,24 @@
+{
+	title: "自动化盆栽",
+	x: 14.5d,
+	y: -1.5d,
+	text: [
+		"然而普通的盆栽还是不能完全自动化",
+		"于是把盆栽和漏斗合成这种设备，下面放一个箱子",
+		"就能自动化获得大量粘性树脂或是其他植株的材料了"
+	],
+	dependencies: [
+		"f810058c"
+	],
+	tasks: [{
+		uid: "62c61abe",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "bonsaitrees:bonsaipot",
+			Damage: 1s
+		}]
+	}]
+}

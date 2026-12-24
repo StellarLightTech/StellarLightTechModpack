@@ -1,0 +1,17 @@
+{
+	x: 2.5d,
+	y: -2.5d,
+	dependencies: [
+		"df28abba"
+	],
+	tasks: [{
+		uid: "1c6307fe",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:crystal_circuit"
+		}]
+	}]
+}

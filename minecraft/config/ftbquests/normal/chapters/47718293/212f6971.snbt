@@ -1,0 +1,23 @@
+{
+	title: "虚无微生物培养仓",
+	x: 2.5d,
+	y: -5.5d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "f5612f9c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:microbe_void_box"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

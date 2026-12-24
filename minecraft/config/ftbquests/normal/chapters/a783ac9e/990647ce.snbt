@@ -1,0 +1,32 @@
+{
+	x: 2.5d,
+	y: 2.5d,
+	text: [
+		"碱性对一些胶体危害是很大的",
+		"同时这种电路板又需要使用冷却液",
+		"不妨二合一把冷却液和强酸混合起来吧",
+		"可以使用盐酸或者硫酸",
+		"但是建议都做了反正后续有用"
+	],
+	dependencies: [
+		"7c68165c",
+		"1d434cfc"
+	],
+	tasks: [{
+		uid: "cbf744c1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "acid_mixedliquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,2 @@
+//
+mods.botania.RuneAltar.addRecipe(<stellarlightresurrection:marble_forest>,[<twilightforest:giant_sword>.anyDamage(),<botanicadds:rune_tp>,<mekanism:atomicdisassembler>,<contenttweaker:small_singularity>,<contenttweaker:small_singularity>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>, <contenttweaker:earth_metal>,<contenttweaker:small_singularity>,<contenttweaker:small_singularity>,<botanicadds:rune_tp>], 1000000);

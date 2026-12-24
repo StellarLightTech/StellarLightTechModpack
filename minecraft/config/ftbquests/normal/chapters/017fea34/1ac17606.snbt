@@ -1,0 +1,17 @@
+{
+	x: 10.0d,
+	y: 2.5d,
+	text: [
+		"制作一阶火箭前往月球"
+	],
+	tasks: [{
+		uid: "815144bc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:heavy_plating"
+		}]
+	}]
+}

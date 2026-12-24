@@ -1,0 +1,19 @@
+{
+	x: -4.0d,
+	y: 4.5d,
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "78ea754a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "extraplanets:iodide_salt"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

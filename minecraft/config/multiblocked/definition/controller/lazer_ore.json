@@ -1,0 +1,617 @@
+{
+  "version": 2,
+  "location": "stellarlight:lazer_ore",
+  "traits": {
+    "background": "multiblocked:textures/gui/lazer.png",
+    "item": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 25,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 43,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 97,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 79,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 61,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 43,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 25,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 133,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 115,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 97,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 79,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 61,
+        "y": 123,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 115,
+        "y": 141,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 0,
+        "x": 133,
+        "y": 141,
+        "autoIO": false
+      }
+    ],
+    "forge_energy": {
+      "cIO": 0,
+      "gIO": 2,
+      "x": 165,
+      "y": 34,
+      "width": 7,
+      "height": 70,
+      "texture": "multiblocked:textures/progress_bar/fe_bar.png",
+      "fillDirection": 3,
+      "capacity": 2147483647,
+      "maxReceive": 2147483647,
+      "maxExtract": 2147483647
+    },
+    "recipe_progress": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 124,
+      "y": 81,
+      "width": 30,
+      "height": 10,
+      "texture": "multiblocked:textures/progress_bar/progress_bar_arc_furnace.png",
+      "fillDirection": 0
+    }
+  },
+  "properties": {
+    "rotationState": "NON_Y_AXIS",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "modelLocation": "multiblocked:lazer_ore",
+        "type": "imodel"
+      }
+    },
+    "idle": {
+      "renderer": {
+        "modelLocation": "multiblocked:lazer_ore",
+        "type": "imodel"
+      },
+      "parent": "unformed"
+    },
+    "working": {
+      "renderer": {
+        "modelLocation": "multiblocked:lazer_ore",
+        "type": "imodel"
+      },
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "lazerore",
+  "basePattern": {
+    "structureDir": [
+      "LEFT",
+      "UP",
+      "BACK"
+    ],
+    "pattern": [
+      [
+        "     A A     ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "   A     A   ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        " A    B    A ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "      C      ",
+        "      D      ",
+        "      D      ",
+        "      E      ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "A    FFF    A",
+        "     G G     ",
+        "     G G     ",
+        "      D      ",
+        "      D      ",
+        "      D      ",
+        "      H      ",
+        "             "
+      ],
+      [
+        "   @CFIFCJ   ",
+        "    D K D    ",
+        "    D L D    ",
+        "    EDKDE    ",
+        "     DMD     ",
+        "     DND     ",
+        "     H H     ",
+        "      H      "
+      ],
+      [
+        "A    FFF    A",
+        "     G G     ",
+        "     G G     ",
+        "      D      ",
+        "      D      ",
+        "      D      ",
+        "      H      ",
+        "             "
+      ],
+      [
+        "      C      ",
+        "      D      ",
+        "      D      ",
+        "      E      ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        " A    O    A ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "   A     A   ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ],
+      [
+        "     A A     ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             ",
+        "             "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "contenttweaker:asteroid_belt_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:black_hole_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:ceres_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:eris_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:general_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:jupiter_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:kepler_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:mars_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:mercury_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:moon_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:neptune_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:pluto_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:saturn_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:sirius_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:special_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:uranus_module",
+            "meta": 0
+          },
+          {
+            "id": "contenttweaker:venus_module",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:lazer_ore",
+        "type": "component"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "mekanismgenerators:generator",
+            "meta": 8
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "minecraft:stained_glass_pane",
+            "meta": 11
+          }
+        ],
+        "type": "states"
+      },
+      "E": {
+        "states": [
+          {
+            "id": "galacticraftplanets:mars",
+            "meta": 8
+          }
+        ],
+        "type": "states"
+      },
+      "F": {
+        "states": [
+          {
+            "id": "environmentaltech:structure_frame_4",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "G": {
+        "states": [
+          {
+            "id": "fluxnetworks:fluxblock",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "H": {
+        "states": [
+          {
+            "id": "environmentaltech:pladium",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "I": {
+        "states": [
+          {
+            "id": "minecraft:beacon",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "K": {
+        "states": [
+          {
+            "id": "environmentaltech:laser_core",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "L": {
+        "states": [
+          {
+            "id": "environmentaltech:laser_lens_colored",
+            "meta": 11
+          }
+        ],
+        "type": "states"
+      },
+      "any": {
+        "type": "any"
+      },
+      "M": {
+        "states": [
+          {
+            "id": "environmentaltech:pladium_slab",
+            "meta": 0
+          },
+          {
+            "id": "environmentaltech:pladium_slab",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "N": {
+        "states": [
+          {
+            "id": "stellarlight:martix_singularity",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "outpus": {
+        "capability": "item",
+        "type": "capability",
+        "io": "OUT"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "outpus"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "E"
+      ],
+      "F": [
+        "F"
+      ],
+      "G": [
+        "G"
+      ],
+      "H": [
+        "H"
+      ],
+      "I": [
+        "I"
+      ],
+      "J": [
+        "outpus"
+      ],
+      "K": [
+        "K"
+      ],
+      "L": [
+        "L"
+      ],
+      "M": [
+        "M"
+      ],
+      "N": [
+        "N"
+      ],
+      "O": [
+        "outpus"
+      ]
+    }
+  }
+}

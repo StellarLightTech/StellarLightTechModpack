@@ -1,0 +1,31 @@
+{
+	title: "工业合金高炉",
+	x: 4.5d,
+	y: -2.5d,
+	description: "一级合金工业",
+	text: [
+		"很多时候你发现很多合金对温度要求很苛刻",
+		"这时你制造出了工业合金高炉",
+		"这种熔炉每个熔炼配方有一个最低温度要求",
+		"这种最基础的合金高炉只能电力升温",
+		"未输入线圈时无法工作，可以从JEI输入“耐热”来看各种线圈材料的温度系数",
+		"把对应的材料丢入机器就会变成线圈，机器获得额定的最大温度",
+		"这个线圈最大温度和高炉本身的耐热的最小值，两个值的最小值就是能升温的温度上限"
+	],
+	dependencies: [
+		"39495b67"
+	],
+	tasks: [{
+		uid: "2117beb9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:alloyforge"
+			}
+		}]
+	}]
+}

@@ -1,0 +1,421 @@
+{
+  "name": "cd",
+  "progressTexture": "multiblocked:textures/gui/progress_bar_arrow.png",
+  "fuelTexture": "multiblocked:textures/gui/progress_bar_fuel.png",
+  "recipes": [
+    {
+      "uid": "139ffed4-4696-4294-b5cf-370b8eb9059c",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.0,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier9_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 1750000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "1f200055-e52a-4a64-935c-39f16ef88967",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.1,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:engine\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 100000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "aa0be547-d0c0-44b0-a3d4-baf79c76f0bb",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.05,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier5_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 650000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "280fe583-1c99-4268-99d2-6365d736b6d5",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.0,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier8_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 1400000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "1a4ddaa0-5009-48ef-9f5f-270192040a3a",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.1,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:1,Damage:1s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 250000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "e0311178-7afe-43e5-b7b7-8f6ed34ec882",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.05,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier7_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 1150000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "0915b5fe-0443-4340-ad60-6c1e9346fc47",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.05,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier6_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 900000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "b6b8bddf-bb46-4573-8a59-4b77a9314f93",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.1,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier4_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 400000000
+          }
+        ]
+      }
+    },
+    {
+      "uid": "d6fab6d2-f901-4e27-88c1-fd961dcf6982",
+      "duration": 25000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "slotName": "fr",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"contenttweaker:association_tungstenstick\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.0,
+            "slotName": "mi",
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:tier10_items\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "slotName": "ba",
+            "content": {
+              "amount": 4,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"ic2:te\",Count:4,Damage:24s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 2100000000
+          }
+        ]
+      }
+    }
+  ]
+}

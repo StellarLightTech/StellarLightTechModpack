@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: -1.5d,
+	dependencies: [
+		"c83de06c"
+	],
+	tasks: [{
+		uid: "8b34ad13",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:teleportationcore"
+		}]
+	}]
+}

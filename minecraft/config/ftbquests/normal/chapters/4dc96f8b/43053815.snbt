@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: 1.5d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "eb68df8a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:super_corrosion_resistance_machine_frame"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

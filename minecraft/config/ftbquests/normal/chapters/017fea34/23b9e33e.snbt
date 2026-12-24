@@ -1,0 +1,17 @@
+{
+	x: 7.5d,
+	y: -9.0d,
+	shape: "gear",
+	dependencies: [
+		"9130b001",
+		"fbcfdd44",
+		"c670583c",
+		"22c58889",
+		"30592c8d"
+	],
+	tasks: [{
+		uid: "a090b578",
+		type: "checkmark",
+		title: "第四阶段验证"
+	}]
+}

@@ -1,0 +1,36 @@
+{
+	x: 13.0d,
+	y: -5.0d,
+	description: "星系与电路板",
+	text: [
+		"晶圆既是帮助我们通往星系的材料，也是制造电路板的重要材料",
+		"做一台元件制造台来帮助发展吧"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"633c1352"
+	],
+	tasks: [{
+		uid: "18ac97f9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:machine2",
+			Damage: 4s
+		}]
+	}],
+	rewards: [{
+		uid: "42317dfa",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:basic_item",
+			Damage: 2s
+		},
+		count: 16
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	x: -3.0d,
+	y: -8.0d,
+	description: "铂族逃兵",
+	text: [
+		"可以从村民处交易获取",
+		"也可以通过四相池产出",
+		"也可以把块状的铱矿逆向得到这种小团的铱矿石"
+	],
+	tasks: [{
+		uid: "9b720a82",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:misc_resource",
+			Damage: 1s
+		}]
+	}]
+}

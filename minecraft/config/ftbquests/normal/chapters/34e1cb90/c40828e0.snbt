@@ -1,0 +1,22 @@
+{
+	x: -2.0d,
+	y: 5.5d,
+	text: [
+		"铝蜂窝还要进奇点压缩机，6个压1锭。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "63721176",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:aluminum_honeycomb_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

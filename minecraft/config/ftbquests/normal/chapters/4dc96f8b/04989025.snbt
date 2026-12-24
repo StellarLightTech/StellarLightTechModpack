@@ -1,0 +1,23 @@
+{
+	x: 5.5d,
+	y: 2.5d,
+	text: [
+		"亚稳态Og做出来以后，抑制器和特种约束器都要吃它。"
+	],
+	dependencies: [
+		"43053815",
+		"2fc64a2b"
+	],
+	tasks: [{
+		uid: "29238f6a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:metastable_suppressor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

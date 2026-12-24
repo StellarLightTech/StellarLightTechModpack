@@ -1,0 +1,12 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "forge:fluid",
+    "custom": {
+      "fluid": "ethylanthraquinone_h_fluid"
+    }
+  },
+  "variants": {
+    "normal": [{}]
+  }
+}

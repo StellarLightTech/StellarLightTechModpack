@@ -1,0 +1,17 @@
+{
+	x: -0.5d,
+	y: -6.0d,
+	text: [
+		"你可以使用传统的魔法方法合成，也可以试试直接做"
+	],
+	tasks: [{
+		uid: "92df2094",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "botania:managlass"
+		}]
+	}]
+}

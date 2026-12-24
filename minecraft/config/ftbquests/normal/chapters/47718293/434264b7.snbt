@@ -1,0 +1,22 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"铅凝聚星电容继续升级，这次要飞升钌和大量下界之星。"
+	],
+	dependencies: [
+		"9e664037"
+	],
+	tasks: [{
+		uid: "e95c5294",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:heaven_star_capacitor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

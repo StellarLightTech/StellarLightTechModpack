@@ -1,0 +1,33 @@
+{
+	x: -2.0d,
+	y: -12.0d,
+	description: "廉价金属的高雅",
+	text: [
+		"在1000度以上将铁，锡，青铜的板材在工业合金高炉熔炼成合金锭",
+		"然后放入金属成型机得到高级合金"
+	],
+	dependencies: [
+		"d5922578"
+	],
+	tasks: [{
+		uid: "63909dd2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:crafting",
+			Damage: 3s
+		}]
+	},
+	{
+		uid: "449dec41",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:ingot"
+		}]
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "更好的芯片",
+	x: 3.5d,
+	y: -2.5d,
+	text: [
+		"运用涂层组装一体机考虑基岩材料做成一种比",
+		"翡翠芯片更好的芯片"
+	],
+	dependencies: [
+		"8f3d0eb9",
+		"1ba8b007"
+	],
+	tasks: [{
+		uid: "2bd0c6ab",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bedrock_chip"
+		}]
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: -5.5d,
+	y: 2.5d,
+	text: [
+		"元素结晶再压一遍，一次要420个。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "16bb8e48",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:dark_singularity"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

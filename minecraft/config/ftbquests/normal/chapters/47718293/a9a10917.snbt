@@ -1,0 +1,23 @@
+{
+	title: "未定型部件铸造器",
+	x: 5.0d,
+	y: 7.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "bf370cd7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:specialpartmaker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

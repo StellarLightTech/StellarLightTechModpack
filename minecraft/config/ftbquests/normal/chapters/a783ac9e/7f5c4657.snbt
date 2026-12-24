@@ -1,0 +1,21 @@
+{
+	x: -4.0d,
+	y: 1.5d,
+	text: [
+		"副产品的绿宝石粗胚可以无损增产",
+		"放心把所有绿宝石交给祖母绿产线进行被动处理吧"
+	],
+	dependencies: [
+		"9b82ec59"
+	],
+	tasks: [{
+		uid: "9406dace",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:emerald_crude"
+		}]
+	}]
+}

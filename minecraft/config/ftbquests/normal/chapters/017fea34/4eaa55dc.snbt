@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: -7.0d,
+	text: [
+		"将强化铱板和阳光化合物混合得到阳光合金"
+	],
+	dependencies: [
+		"b3143939",
+		"9c35144a"
+	],
+	tasks: [{
+		uid: "0774f546",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "advanced_solar_panels:crafting",
+			Damage: 2s
+		}]
+	}]
+}

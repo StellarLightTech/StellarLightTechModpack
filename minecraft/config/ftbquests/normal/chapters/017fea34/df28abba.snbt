@@ -1,0 +1,15 @@
+{
+	x: 2.5d,
+	y: -1.5d,
+	tasks: [{
+		uid: "389671f7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:controlcircuit",
+			Damage: 3s
+		}]
+	}]
+}

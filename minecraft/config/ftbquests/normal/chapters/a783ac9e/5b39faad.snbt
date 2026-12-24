@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: -0.5d,
+	dependencies: [
+		"838e48ae"
+	],
+	tasks: [{
+		uid: "bc7be26f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:cable",
+			tag: {
+				type: 3b,
+				insulation: 3b
+			},
+			Damage: 3s
+		}]
+	}]
+}

@@ -1,0 +1,30 @@
+{
+  "materialMappings": {
+    "limonite_ball": 31,
+    "tungsten_ball": 20,
+    "zinc_ball": 21,
+    "uranium_ball": 8,
+    "rosite_ball": 30,
+    "aluminum_ball": 12,
+    "dark_iron_ball": 19,
+    "osmium_ball": 7,
+    "nickel_ball": 10,
+    "desh_ball": 17,
+    "platinum_ball": 11,
+    "iron_ball": 5,
+    "magnesium_ball": 15,
+    "thorium_ball": 16,
+    "copper_ball": 0,
+    "gold_ball": 6,
+    "emberstone_ball": 32,
+    "yellorium_ball": 9,
+    "tin_ball": 1,
+    "carbon_ball": 18,
+    "palladium_ball": 23,
+    "mercury_ball": 22,
+    "boron_ball": 13,
+    "silver_ball": 2,
+    "lead_ball": 3,
+    "lithium_ball": 14
+  }
+}

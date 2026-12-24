@@ -1,0 +1,26 @@
+{
+	title: "四相合一",
+	x: 7.5d,
+	y: 0.0d,
+	text: [
+		"把热力膨胀四元素流体混在一起",
+		"通过这个核心就可以产生出各种稀奇古怪的珍宝了",
+		"小型四相聚矿池与三级虚空采矿机同级，并且能产生",
+		"部分后者不能产生的矿物",
+		"注意飞扬之清风的高度限制特性！"
+	],
+	dependencies: [
+		"27928c1b",
+		"e8294e9f"
+	],
+	tasks: [{
+		uid: "6fb9fd88",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:controller_four_ele_miner"
+		}]
+	}]
+}

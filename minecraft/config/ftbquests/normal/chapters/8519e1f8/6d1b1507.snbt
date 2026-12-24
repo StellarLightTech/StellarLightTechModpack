@@ -1,0 +1,40 @@
+{
+	x: -7.5d,
+	y: -3.5d,
+	description: "运气的捷径",
+	text: [
+		"任务写了末地和虚无门禁用了",
+		"在你跑图的过程中往往会发现一些奇怪的结构生成，",
+		"不过他们大多数用处不大甚至没用，",
+		"但是若你发现了被花岗岩或者闪长岩包裹住的，漂浮在空中或者嵌入墙内的结构",
+		"这些结构内部可能有一些帮助你跳过打前期的机器，",
+		"请不要忽视它们！"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "2de39767",
+		type: "checkmark",
+		title: "奇怪的结构？",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanismgenerators:generator",
+			Damage: 3s
+		}
+	}],
+	rewards: [{
+		uid: "913d1fca",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ironchest:iron_chest",
+			Damage: 2s
+		}
+	}]
+}

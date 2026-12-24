@@ -1,0 +1,22 @@
+{
+	x: -3.0d,
+	y: 1.5d,
+	text: [
+		"产出的绿宝石可以还原成原矿然后继续参加",
+		"通过融合机"
+	],
+	dependencies: [
+		"09c634f1"
+	],
+	tasks: [{
+		uid: "52a4ae44",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:raw_beryl"
+		}],
+		count: 64L
+	}]
+}

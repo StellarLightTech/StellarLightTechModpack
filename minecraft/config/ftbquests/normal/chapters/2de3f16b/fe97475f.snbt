@@ -1,0 +1,17 @@
+{
+	x: 0.5d,
+	y: -6.5d,
+	dependencies: [
+		"afd8275b"
+	],
+	tasks: [{
+		uid: "ba3112ac",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_ore_miner_cont_5"
+		}]
+	}]
+}

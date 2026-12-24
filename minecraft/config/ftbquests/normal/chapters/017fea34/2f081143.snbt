@@ -1,0 +1,31 @@
+{
+	title: "钼处理",
+	x: -1.0d,
+	y: -0.5d,
+	description: "需要化学反应釜I",
+	text: [
+		"先用辉钼矿浆加氨气得到钼酸氨",
+		"再将钼酸铵和氢反应得到液态的钼"
+	],
+	dependencies: [
+		"8fdbd2ab",
+		"2d592965"
+	],
+	tasks: [{
+		uid: "1affdc45",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "molybdenum_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

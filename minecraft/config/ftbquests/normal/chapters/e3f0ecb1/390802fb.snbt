@@ -1,0 +1,23 @@
+{
+	title: "电路板之花",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"你已经接近毕业星辉科技了",
+		"接下来你还要做三朵这种奇怪的电路板之花"
+	],
+	dependencies: [
+		"c44bd3fe"
+	],
+	tasks: [{
+		uid: "c7dfb826",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "finalastra:glass_flower"
+		}]
+	}]
+}

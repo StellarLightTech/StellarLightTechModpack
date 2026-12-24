@@ -1,0 +1,23 @@
+{
+	x: -8.5d,
+	y: 4.5d,
+	text: [
+		"超限陨石吸附收集基站的概率副产，配方里是5%。",
+		"多跑几轮，不是一次必出。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "0dbf6164",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:decay_crystal"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

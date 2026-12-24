@@ -1,0 +1,15 @@
+{
+	x: 3.5d,
+	y: -1.5d,
+	shape: "gear",
+	dependencies: [
+		"5e57f6e2",
+		"484f426d",
+		"0d18a92e"
+	],
+	tasks: [{
+		uid: "edb9380d",
+		type: "checkmark",
+		title: "第三阶段验证"
+	}]
+}

@@ -1,0 +1,49 @@
+{
+	x: -3.0d,
+	y: 5.5d,
+	description: "能用，但不是优解",
+	text: [
+		"在众多机器框架被魔改的情况下，热力仍然是一片净土，",
+		"使用热力的机器可以帮助你度过难关"
+	],
+	dependencies: [
+		"8ce553ed",
+		"f084d9c4",
+		"6d1b1507",
+		"f15c3d0b"
+	],
+	tasks: [{
+		uid: "7602c25c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:frame"
+		}]
+	}],
+	rewards: [{
+		uid: "3f094190",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 3s
+		},
+		count: 3
+	},
+	{
+		uid: "4e421675",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 1s
+		},
+		count: 3
+	}]
+}

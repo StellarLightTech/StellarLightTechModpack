@@ -1,0 +1,23 @@
+{
+	title: "自动机械装配线",
+	x: 5.5d,
+	y: 1.0d,
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "c1d8665e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:assemblyline"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

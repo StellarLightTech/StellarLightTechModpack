@@ -1,0 +1,22 @@
+{
+	x: 7.0d,
+	y: 5.5d,
+	text: [
+		"前面那条聚苯并咪唑线继续用，装置和PCB还要吃它。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "28972bb1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:polybenzimidazole_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

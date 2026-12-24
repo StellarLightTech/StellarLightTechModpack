@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: -1.5d,
+	dependencies: [
+		"9574b50b"
+	],
+	tasks: [{
+		uid: "a70bc4d9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "draconicevolution:energy_pylon"
+		}]
+	}]
+}

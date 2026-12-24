@@ -1,0 +1,31 @@
+{
+	title: "钼锭提取",
+	x: -1.0d,
+	y: -1.5d,
+	text: [
+		"把液态的钼放入结晶器得到钼"
+	],
+	dependencies: [
+		"2f081143"
+	],
+	tasks: [{
+		uid: "64872216",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:molybdenum_ingot"
+		}]
+	},
+	{
+		uid: "ae7841c4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:crystallizer_idle"
+		}]
+	}]
+}

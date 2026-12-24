@@ -1,0 +1,24 @@
+{
+	title: "欢迎来到星辉科技",
+	icon: {
+		ForgeCaps: {
+			"astralsorcery:cap_item_amulet_holder": {},
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "astralsorcery:itemjournal"
+	},
+	x: -7.0d,
+	y: -2.0d,
+	shape: "circle",
+	text: [
+		"本整合包绝大多数科技内容都被整合到了一起，但拥有少部分内容被隔离成了支线。（例如龙之研究的各个级别的聚合，各种MEK和核电工艺的发电机等，无尽贪婪的无尽锭系列等）",
+		"此整合包有独特的线圈系统和高炉系统，即部分材料拥有指定的耐热温度，部分模块化需要安装线圈的适合投入线圈会装配线圈。整合包内含有多种以模块化机械为主，少量模组编写的含各种复杂机制的机械，游玩时注意阅读注释。",
+		"&b&ltips:JEI输入发电参考数量级可以查询机器参考发电量",
+		"&d&ltips:JEI输入材料耐热温度可以查看线圈耐热温度上限"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "4b7b8de1",
+		type: "checkmark"
+	}]
+}

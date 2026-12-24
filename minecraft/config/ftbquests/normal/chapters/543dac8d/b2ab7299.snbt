@@ -1,0 +1,22 @@
+{
+	x: 7.0d,
+	y: 3.0d,
+	text: [
+		"4096k流体组件和气体组件都要做，缺一边也装不出来。"
+	],
+	dependencies: [
+		"95333d53"
+	],
+	tasks: [{
+		uid: "bdc4c27b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:darkhole_cyclone_machine"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

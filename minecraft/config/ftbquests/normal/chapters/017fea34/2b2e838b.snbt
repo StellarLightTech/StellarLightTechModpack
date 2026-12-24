@@ -1,0 +1,68 @@
+{
+	title: "基岩采掘",
+	x: 2.5d,
+	y: -0.5d,
+	text: [
+		"使用充电了的基岩采掘器挖掘基岩以获得基岩碎块",
+		"然后将基岩碎块和基岩采掘器置入基岩采掘机械的升级总线",
+		"以达到自动化采掘基岩碎块的功能",
+		"当然这台机器本身还能高效采掘基岩粉"
+	],
+	tasks: [{
+		uid: "4d288472",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:bedrockminer"
+			}
+		}]
+	},
+	{
+		uid: "0ea9a008",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {},
+				"modularmachinery:upgrade_cap": {
+					bedrock_model: {}
+				}
+			},
+			id: "stellarlightresurrection:raw_bedrock_chunk"
+		}],
+		count: 64L
+	},
+	{
+		uid: "587106bd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {
+					AS_Amulet_HolderLeast: -7594062640550588879L,
+					AS_Amulet_HolderMost: 2984508377671418298L
+				},
+				"customnpcs:itemscripteddata": {},
+				"modularmachinery:upgrade_cap": {
+					bedrock_break: {}
+				}
+			},
+			id: "stellarlightresurrection:bedrock_miner",
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d9e23b2c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:blockfactorycontroller"
+		}]
+	}]
+}

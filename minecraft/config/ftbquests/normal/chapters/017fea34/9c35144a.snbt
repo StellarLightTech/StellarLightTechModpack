@@ -1,0 +1,42 @@
+{
+	title: "量产下界之星",
+	x: 1.0d,
+	y: -7.0d,
+	text: [
+		"因此你可以量产下界之星了"
+	],
+	dependencies: [
+		"7e51ea5e"
+	],
+	tasks: [{
+		uid: "76f02b35",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_star"
+		}],
+		count: 64L
+	},
+	{
+		uid: "d88cb436",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:pristine_matter_wither"
+		}]
+	}],
+	rewards: [{
+		uid: "e4b556a8",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "advanced_solar_panels:crafting"
+		}
+	}]
+}

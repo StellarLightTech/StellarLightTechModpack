@@ -1,0 +1,23 @@
+{
+	x: 6.0d,
+	y: 3.0d,
+	text: [
+		"这里用超越-ME存储组件。",
+		"钯铑合金和特种稀土板的用量也不小。"
+	],
+	dependencies: [
+		"6e0d2f2a"
+	],
+	tasks: [{
+		uid: "59fe767e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:corrosion_resistant_crystal"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

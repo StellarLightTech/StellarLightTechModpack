@@ -1,0 +1,67 @@
+#loader crafttweaker reloadable
+
+
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:ingotCopper> * 2], <galacticraftcore:basic_item:6>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:ingotTin> * 2], <galacticraftcore:basic_item:7>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:ingotAluminum> * 2], <galacticraftcore:basic_item:8>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:ingotBronze> * 2], <galacticraftcore:basic_item:10>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:ingotSteel> * 2], <galacticraftcore:basic_item:9>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<minecraft:coal> * 2, <galacticraftcore:basic_item:11>], <galacticraftcore:basic_item:9>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftcore:basic_item:6>, <galacticraftcore:basic_item:7>], <galacticraftcore:basic_item:10>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<minecraft:iron_ingot> * 2], <galacticraftcore:basic_item:11>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftcore:item_basic_moon>], <galacticraftcore:item_basic_moon:1>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftcore:basic_item:9> * 2, <galacticraftcore:basic_item:8> * 2, <galacticraftcore:basic_item:10> * 2], <galacticraftcore:heavy_plating> * 2, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:item_basic_asteroids> * 2], <galacticraftplanets:item_basic_asteroids:6>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:item_basic_mars:3>, <galacticraftplanets:item_basic_mars:5>], <galacticraftplanets:item_basic_asteroids:5>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftcore:heavy_plating>, <galacticraftcore:item_basic_moon:1>], <galacticraftplanets:item_basic_mars:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:item_basic_mars:2>], <galacticraftplanets:item_basic_mars:5>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:ingot_mercury> * 2], <extraplanets:compressed_mercury>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier4_items:5> * 2], <extraplanets:tier4_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:item_basic_asteroids:5>, <extraplanets:tier4_items:4>, <extraplanets:compressed_mercury> * 4], <extraplanets:tier4_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<stlpigmod:synthetic_crude_glassy_carbon> * 5], <extraplanets:tier4_items:6> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier4_items:6> * 9], <minecraft:diamond>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier5_items:5> * 2], <extraplanets:tier5_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier5_items:7> * 2], <extraplanets:tier5_items:6>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier4_items:3>, <extraplanets:tier5_items:4> * 5], <extraplanets:tier5_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier6_items:5> * 2], <extraplanets:tier6_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier5_items:3>, <extraplanets:tier6_items:4> * 5], <extraplanets:tier6_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier7_items:5> * 2], <extraplanets:tier7_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier7_items:4> * 2], <extraplanets:tier7_items:6>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier6_items:3>, <extraplanets:tier7_items:6> * 5], <extraplanets:tier7_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier8_items:5> * 2], <extraplanets:tier8_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier9_items:5> * 2], <extraplanets:tier9_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier8_items:3>, <extraplanets:tier9_items:4> * 5], <extraplanets:tier9_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier10_items:5> * 2], <extraplanets:tier10_items:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier9_items:3>, <extraplanets:tier10_items:4> * 5], <extraplanets:tier10_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier11_items:5> * 6], <extraplanets:tier11_items:6>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<ore:blockAluminum> * 4], <extraplanets:tier1_armor_layer>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:asteroids_block:7> * 4], <extraplanets:tier2_armor_layer>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:jupiter:8> * 4], <extraplanets:tier3_armor_layer>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:neptune:7> * 4], <extraplanets:tier4_armor_layer>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier7_items:3>, <extraplanets:tier8_items:4> * 5], <extraplanets:tier8_items:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier11_items:6>, <contenttweaker:colorful_diamond> * 2], <extraadventure:tier11_items_rocket:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraplanets:tier10_items:3>, <extraadventure:tier11_items_rocket:4> * 5], <extraadventure:tier11_items_rocket:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraadventure:tier11_items_rocket:3>, <extraadventure:tier11_items_rocket:5> * 5], <extraadventure:tier12_items_rocket:3>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraadventure:whitium_ingot> * 2], <extraadventure:tier11_items_rocket:5>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraadventure:blackium_ingot> * 2], <extraadventure:tier12_items_rocket:4>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<extraadventure:hawkingium_ingot> * 2], <extraadventure:tier12_items_rocket:5>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCompressorRecipe([<galacticraftplanets:dense_ice> * 2], <minecraft:ice>, 6000000);
+
+//
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<minecraft:diamond>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:dye:4>], <galacticraftcore:basic_item:12> * 9, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<minecraft:diamond>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:redstone_torch>], <galacticraftcore:basic_item:13> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<minecraft:diamond>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:repeater>], <galacticraftcore:basic_item:14>, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<minecraft:diamond>, <ore:itemSilicon> * 2, <minecraft:redstone>, <galacticraftplanets:basic_item_venus:4>], <galacticraftplanets:basic_item_venus:6> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<minecraft:diamond>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:redstone_lamp>], <extraplanets:wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<galacticraftplanets:item_basic_asteroids>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:redstone_torch>], <extraplanets:wafer:2> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<extraplanets:tier4_items:5>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <extraplanets:wafer:1> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<extraplanets:tier5_items:8>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:repeater>], <extraplanets:wafer:3> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<extraplanets:tier8_items:6>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:repeater>], <extraplanets:wafer:4> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<extraplanets:tier7_items:7>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:repeater>], <extraplanets:wafer:5> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<contenttweaker:au_crystal>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:au_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<aoa3:jade>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:jade_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<aoa3:sapphire>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:sapphire_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<aoa3:amethyst>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:amethyst_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<aoa3:bloodstone>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:bloodstone_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<aoa3:crystallite>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:crystallite_wafer> * 3, 6000000);
+mods.stellarlightresurrection.recipe.AerospaceFactory.registerCircuitRecipe([<stellarlightresurrection:beryl>, <ore:itemSilicon> * 2, <minecraft:redstone>, <minecraft:comparator>], <contenttweaker:beryl_wafer> * 3, 6000000);

@@ -1,0 +1,19 @@
+{
+	x: 1.5d,
+	y: 4.0d,
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "7ee1d40d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:magnetohydrodynamically_constrained_starmatter_heat_pump"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

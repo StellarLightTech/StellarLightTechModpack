@@ -1,0 +1,23 @@
+{
+	title: "神经网络通用凝聚星采掘仪",
+	x: 4.5d,
+	y: 7.0d,
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "214330eb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:basesingularityminerbio"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

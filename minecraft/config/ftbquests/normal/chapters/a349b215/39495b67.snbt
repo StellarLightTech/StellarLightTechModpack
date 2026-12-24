@@ -1,0 +1,22 @@
+{
+	x: 12.0d,
+	y: -7.0d,
+	text: [
+		"更高级的模块化控制器",
+		"可以使一些机器变成多线程",
+		"以及一些精密机器只能用这种工厂化控制器"
+	],
+	dependencies: [
+		"2f120489"
+	],
+	tasks: [{
+		uid: "1840aa3b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:blockfactorycontroller"
+		}]
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "基础粘合工厂",
+	x: -1.0d,
+	y: -3.5d,
+	text: [
+		"还记得之前制作的白乳胶产线吗",
+		"用胶水瓶把白乳胶运输进入这台粘合工厂内",
+		"就可以进行粘合了",
+		"一种自动化方法是把所需白乳胶量写进去样板内",
+		"然后白乳胶发配到流体注入器",
+		"注入得出对应的瓶装白乳胶输入进机器",
+		"空的胶水瓶直接运输去流体注入器内循环"
+	],
+	tasks: [{
+		uid: "7b639c39",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:adherefactory1"
+			}
+		}]
+	},
+	{
+		uid: "bdce75e7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bottled_white_latex"
+		}]
+	}]
+}

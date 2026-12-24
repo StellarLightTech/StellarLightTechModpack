@@ -1,0 +1,21 @@
+{
+	x: 5.5d,
+	y: 0.5d,
+	text: [
+		"虽然它可以在自然界挖掘到",
+		"但是考虑消耗量还是建议用四象矿机来产出"
+	],
+	dependencies: [
+		"bb63ec9b"
+	],
+	tasks: [{
+		uid: "1909c0e2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "matteroverdrive:tritanium_ingot"
+		}]
+	}]
+}

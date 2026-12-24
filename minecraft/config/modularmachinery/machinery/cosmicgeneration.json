@@ -1,0 +1,5758 @@
+{
+    "registryname": "cosmicgeneration",
+    "localizedname": "寰宇稳定场生成器",
+    "color": "2121FF",
+    "parts": [
+        {
+            "x": -4,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 3,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 11,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "gugu-utils:environmenthatch@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 11,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 11,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 7,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 8,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 5,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 4,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 6,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 3,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 11,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 2,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "modularmachinery:blockinputbus"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 11,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 6,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 7,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 5,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 6,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 4,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 4,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 4,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 5,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": -2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 5,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 3,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 11,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 6,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 6,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 3,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 11,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 5,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 4,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 4,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 5,
+            "z": -7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 7,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 5,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 3,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 4,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 6,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 8,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": -1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 11,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 11,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 5,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 4,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 7,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 8,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 7,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 3,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 2,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": 1,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 8,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": -1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 11,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 3,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 4,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": -1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 5,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 3,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 6,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 6,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 3,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 6,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 2,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 5,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 2,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 7,
+            "z": -6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 5,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 4,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 5,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 6,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 4,
+            "z": 7,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 5,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 4,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 7,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 5,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 4,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 8,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 5,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 9,
+            "y": 6,
+            "z": -12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 6,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 11,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 7,
+            "z": 6,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 6,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 2,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 2,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockoutputbus"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 3,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 10,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 4,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 6,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": -5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 5,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 4,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 5,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 6,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 8,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 6,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 5,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 7,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 11,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 6,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -7,
+            "y": 4,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 2,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -10,
+            "y": 4,
+            "z": 11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "modularmachinery:blockinputbus"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 9,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 9,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 11,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 5,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 3,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": -1,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 6,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 5,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 6,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 5,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 1,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": 2,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 3,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 5,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 4,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 2,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 13,
+            "y": 4,
+            "z": -8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 2,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": 5,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 6,
+            "y": 3,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -3,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 5,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 4,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 8,
+            "y": 4,
+            "z": -13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -12,
+            "y": 4,
+            "z": -9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 5,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -4,
+            "y": 4,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 10,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockupgradebus@1"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 5,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 10,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -5,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 6,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 11,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 6,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 7,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 5,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 8,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 5,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 5,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 6,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockoutputbus"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 4,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 6,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 8,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 10,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 7,
+            "z": 0,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -11,
+            "y": 6,
+            "z": -10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -9,
+            "y": 4,
+            "z": 12,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 6,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 11,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 5,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 11,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 12,
+            "y": 4,
+            "z": 9,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 5,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 7,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 4,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 11,
+            "z": 2,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 2,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 8,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 4,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": -3,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 8,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 3,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 4,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": -13,
+            "y": 4,
+            "z": 8,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 6,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 5,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 9,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 5,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 5,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 3,
+            "z": 15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 11,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 6,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 1,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 6,
+            "z": -4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 9,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 10,
+            "y": 6,
+            "z": -11,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 11,
+            "y": 4,
+            "z": 10,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 4,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 3,
+            "y": 2,
+            "z": 15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -8,
+            "y": 5,
+            "z": 13,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 0,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": -1,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 15,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 7,
+            "z": -15,
+            "elements": [
+                "stellarlightresurrection:field_restriction_casing@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -6,
+            "y": 3,
+            "z": 14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 0,
+            "z": -3,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 14,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -14,
+            "y": 1,
+            "z": 4,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 10,
+            "z": -14,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": 4,
+            "y": 6,
+            "z": -15,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        },
+        {
+            "x": -15,
+            "y": 9,
+            "z": 1,
+            "elements": [
+                "stlpigmod:hyperspace_connector_housing@0"
+            ]
+        }
+    ]}

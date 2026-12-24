@@ -1,0 +1,59 @@
+{
+	title: "电路加工厂",
+	x: 8.5d,
+	y: -7.0d,
+	description: "科技正统在套娃",
+	text: [
+		"作为实现毕业目标的重要机器，无论哪个阶段都要用到它，提前将其造好不失为一种好的选择。"
+	],
+	dependencies: [
+		"b5f9aaa7"
+	],
+	tasks: [{
+		uid: "4fb04d9a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:circuit_workshop_block"
+		}],
+		count: 30L
+	},
+	{
+		uid: "c2584f5b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:circuit_workshop_core"
+		}],
+		count: 6L
+	},
+	{
+		uid: "7751e033",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:circuit_workshop"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "aeda4194",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 1s
+		},
+		count: 20
+	}]
+}

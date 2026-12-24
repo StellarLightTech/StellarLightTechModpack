@@ -1,0 +1,46 @@
+{
+	title: "二级矿物采掘器",
+	x: 4.5d,
+	y: -3.5d,
+	text: [
+		"在升级矿物采掘机之前",
+		"你除了需要对应的材料外还需要一些植物和资源的采掘数据"
+	],
+	dependencies: [
+		"c5543b62",
+		"f5fe7b48",
+		"2270118b"
+	],
+	tasks: [{
+		uid: "6ebffa54",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_ore_miner_cont_2"
+		}]
+	},
+	{
+		uid: "1a72997a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:structure_frame_2"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "edd3fccb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:erodium_crystal"
+		},
+		count: 15
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "更好的温度调节器",
+	x: -10.0d,
+	y: 0.0d,
+	text: [
+		"星辉科技加入了两种更为高级的关于意志坚定的饰品",
+		"从JEI搜索“二合一”查看详情"
+	],
+	dependencies: [
+		"c3a81a69"
+	],
+	tasks: [{
+		uid: "d4e9a345",
+		type: "checkmark",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:auto_life_support",
+			tag: {
+				FluidStored: 0,
+				TimeStart: 100
+			}
+		}
+	}]
+}

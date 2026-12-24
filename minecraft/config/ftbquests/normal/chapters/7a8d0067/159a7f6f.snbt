@@ -1,0 +1,26 @@
+{
+	title: "涂层组装一体机",
+	x: 3.5d,
+	y: 7.0d,
+	text: [
+		"物品和流体两边都要对。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "b3714592",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:liquidmachinemaker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

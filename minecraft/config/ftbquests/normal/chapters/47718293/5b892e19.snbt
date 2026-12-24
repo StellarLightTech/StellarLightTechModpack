@@ -1,0 +1,23 @@
+{
+	title: "中子星锻炉",
+	x: 8.0d,
+	y: 6.5d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "61a1924b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:godalloyforge"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

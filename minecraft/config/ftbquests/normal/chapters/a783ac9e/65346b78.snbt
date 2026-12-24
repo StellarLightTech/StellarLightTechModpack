@@ -1,0 +1,21 @@
+{
+	x: 0.0d,
+	y: 1.5d,
+	text: [
+		"进行工业活动的时候发现经常需要一些缓冲的塑性材料",
+		"于是你想到了把先前的各种胶体混起来变成了乳胶板"
+	],
+	dependencies: [
+		"5d27e666"
+	],
+	tasks: [{
+		uid: "650be16f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:latex_plate"
+		}]
+	}]
+}

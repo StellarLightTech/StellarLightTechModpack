@@ -1,0 +1,23 @@
+{
+	title: "超等离子维度锻炉",
+	x: -6.5d,
+	y: 7.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "82850358",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:dimensionplasmaforge"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

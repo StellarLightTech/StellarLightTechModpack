@@ -1,0 +1,22 @@
+{
+	title: "玻碳",
+	x: 1.5d,
+	y: -3.5d,
+	text: [
+		"可以走复杂的流程手工合成",
+		"也可以水星挖，然后交给激光探矿器"
+	],
+	dependencies: [
+		"59cc080e"
+	],
+	tasks: [{
+		uid: "7894149b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:glassy_carbon_rod"
+		}]
+	}]
+}

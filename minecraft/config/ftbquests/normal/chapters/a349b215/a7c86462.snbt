@@ -1,0 +1,17 @@
+{
+	x: 9.0d,
+	y: -3.5d,
+	dependencies: [
+		"ee4fa722"
+	],
+	tasks: [{
+		uid: "2db5d7ee",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:controlcircuit"
+		}]
+	}]
+}

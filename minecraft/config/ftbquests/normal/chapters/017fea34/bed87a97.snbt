@@ -1,0 +1,35 @@
+{
+	title: "提取铬的第一步",
+	x: -3.0d,
+	y: -2.5d,
+	text: [
+		"将余烬打成粉末",
+		"以进行接下来的提取铬的流程"
+	],
+	dependencies: [
+		"f284e434"
+	],
+	tasks: [{
+		uid: "48dad47d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock",
+			Damage: 3s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "84a92019",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:emberstone_dust"
+		}]
+	}]
+}

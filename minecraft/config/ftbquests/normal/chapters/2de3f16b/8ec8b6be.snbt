@@ -1,0 +1,28 @@
+{
+	title: "微生物培养箱",
+	x: 0.5d,
+	y: 6.5d,
+	description: "生物工程",
+	text: [
+		"一种相当复杂的机器",
+		"需要结合菌种调配好水盐比例",
+		"以及输入营养",
+		"菌落数量越多配方越快，带来的影响跨度为从1600秒到0.05秒产出"
+	],
+	dependencies: [
+		"db3f6869"
+	],
+	tasks: [{
+		uid: "f95b2836",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:microbe_box"
+			}
+		}]
+	}]
+}

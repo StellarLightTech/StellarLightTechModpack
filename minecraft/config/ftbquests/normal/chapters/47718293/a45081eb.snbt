@@ -1,0 +1,19 @@
+{
+	x: -4.0d,
+	y: -1.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "0d47692a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:hyper_pressure_blazing_rock"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

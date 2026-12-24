@@ -1,0 +1,12 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "forge:fluid",
+    "custom": {
+      "fluid": "composite_celestic_carboxylic_acid"
+    }
+  },
+  "variants": {
+    "normal": [{}]
+  }
+}

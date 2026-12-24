@@ -1,0 +1,24 @@
+{
+	x: 6.5d,
+	y: -10.0d,
+	text: [
+		"可以让你快速完成五倍矿流程的多方块",
+		"也是六倍矿和七倍矿的必须步骤",
+		"具有两种功能：",
+		"将原矿直接变成五倍的晶体跳过传统五倍矿线的前两步",
+		"将矿物球转变成晶体以完成六倍矿和七倍矿流程"
+	],
+	dependencies: [
+		"091805df"
+	],
+	tasks: [{
+		uid: "5038f38c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:better_dissolution_factory"
+		}]
+	}]
+}

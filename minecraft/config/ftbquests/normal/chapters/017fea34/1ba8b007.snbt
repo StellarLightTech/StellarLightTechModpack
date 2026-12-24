@@ -1,0 +1,37 @@
+{
+	title: "基岩提取",
+	x: 3.5d,
+	y: -1.5d,
+	text: [
+		"用星色尘做成的基岩吸附板可以吸附精基岩流体中的基岩",
+		"因此可以用来获取基岩锭",
+		"同时基岩锭是一种性质很好的材料",
+		"具有2850度的耐热温度"
+	],
+	dependencies: [
+		"875be7f3"
+	],
+	tasks: [{
+		uid: "2106c893",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:bedrockadsorptionmachine"
+			}
+		}]
+	},
+	{
+		uid: "a46f9bb7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:bedrockium_ingot"
+		}]
+	}]
+}

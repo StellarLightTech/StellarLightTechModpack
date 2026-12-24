@@ -1,0 +1,37 @@
+{
+	title: "流动的能量",
+	x: -4.0d,
+	y: 5.5d,
+	description: "最好的能量传输",
+	text: [
+		"请不要忽视通量网络！它们在造价便宜的同时也带来方便快捷的能量系统。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"8ce553ed",
+		"6d1b1507",
+		"f15c3d0b"
+	],
+	tasks: [{
+		uid: "c083b09d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:flux"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "de157cfd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		},
+		count: 10
+	}]
+}

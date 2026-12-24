@@ -1,0 +1,21 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:stone"
+	},
+	x: -1.5d,
+	y: -1.5d,
+	text: [
+		"可以挖矿发展发展"
+	],
+	dependencies: [
+		"a0c25728"
+	],
+	tasks: [{
+		uid: "9a4245ec",
+		type: "checkmark",
+		title: "随便去挖点矿"
+	}]
+}

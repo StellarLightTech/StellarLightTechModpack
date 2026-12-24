@@ -1,0 +1,18 @@
+{
+	x: 11.5d,
+	y: -5.0d,
+	description: "需要化学反应釜I",
+	text: [
+		"星辉科技最早的两条化工产线之一",
+		"最初等的粘合剂，可以配合胶水瓶来放入粘合工厂进行粘合"
+	],
+	dependencies: [
+		"5b3060b0",
+		"b586b1e2"
+	],
+	tasks: [{
+		uid: "548bd38b",
+		type: "checkmark",
+		title: "白乳胶产线"
+	}]
+}

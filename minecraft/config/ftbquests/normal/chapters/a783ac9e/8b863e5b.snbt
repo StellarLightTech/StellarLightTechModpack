@@ -1,0 +1,18 @@
+{
+	title: "发酵工艺",
+	x: 8.0d,
+	y: -6.5d,
+	text: [
+		"使用水果或者米制作果醋或者米醋以进行进一步加工"
+	],
+	tasks: [{
+		uid: "f829909b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cuisine:jar"
+		}]
+	}]
+}

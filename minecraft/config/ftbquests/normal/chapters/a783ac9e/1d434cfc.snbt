@@ -1,0 +1,19 @@
+{
+	title: "制作盐酸以及硫酸",
+	x: 2.5d,
+	y: 3.5d,
+	description: "二分之三",
+	text: [
+		"虽然当前阶段只需要一个",
+		"但是早做早舒服"
+	],
+	dependencies: [
+		"9dbcd9bc",
+		"73f860a5"
+	],
+	tasks: [{
+		uid: "e8ecc68e",
+		type: "checkmark",
+		title: "制作硫酸或者盐酸"
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -1.5d,
+	y: 2.5d,
+	dependencies: [
+		"f7007926"
+	],
+	tasks: [{
+		uid: "c690aaf9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:highmachinecasingproducer"
+			}
+		}]
+	}]
+}

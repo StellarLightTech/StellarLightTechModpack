@@ -1,0 +1,23 @@
+{
+	title: "金星矿产",
+	x: 7.0d,
+	y: 2.5d,
+	text: [
+		"来自星辉科技的金星钒矿脉的矿石",
+		"你可以在金星上挖石头并且提取得这种矿物",
+		"也可以直接用激光探矿器挖"
+	],
+	dependencies: [
+		"a2ad45cd"
+	],
+	tasks: [{
+		uid: "e6a28475",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:vanadium_venus_ore"
+		}]
+	}]
+}

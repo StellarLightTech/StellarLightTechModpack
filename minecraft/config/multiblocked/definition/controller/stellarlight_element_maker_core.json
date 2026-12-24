@@ -1,0 +1,573 @@
+{
+  "version": 2,
+  "location": "stellarlight:element_maker_core",
+  "traits": {
+    "background": "multiblocked:textures/gui/element_maker_gui.png",
+    "item": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 7,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 25,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 43,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 79,
+        "y": 54,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 61,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 79,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 97,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 115,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 133,
+        "y": 27,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 151,
+        "y": 27,
+        "autoIO": false
+      }
+    ],
+    "forge_energy": {
+      "cIO": 0,
+      "gIO": 2,
+      "x": 53,
+      "y": 107,
+      "width": 70,
+      "height": 8,
+      "texture": "multiblocked:textures/progress_bar/fe_bar.png",
+      "fillDirection": 0,
+      "capacity": 2100000000,
+      "maxReceive": 2100000000,
+      "maxExtract": 2100000000
+    },
+    "fluid": [
+      {
+        "cIO": 1,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 79,
+        "y": 118,
+        "autoIO": false,
+        "tC": 2100000000,
+        "w": 18,
+        "h": 18,
+        "fillDir": "ALWAYS_FULL"
+      }
+    ]
+  },
+  "properties": {
+    "rotationState": "ALL",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 2.0,
+    "explosionResistance": 10.0,
+    "harvestLevel": 2,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "baseTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_top",
+        "frontTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_front",
+        "backTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_back",
+        "leftTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_side",
+        "rightTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_side",
+        "upTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_top",
+        "downTexture": "multiblocked:blocks/aurora_binary_generator/aurora_binary_generator_bottom",
+        "type": "gregtech"
+      }
+    },
+    "idle": {
+      "parent": "unformed"
+    },
+    "working": {
+      "lightEmissive": 15,
+      "parent": "idle",
+      "sound": {
+        "sound": "minecraft:entity.wither.shoot",
+        "loop": true,
+        "delay": 0,
+        "volume": 0.5,
+        "pitch": 1.0
+      }
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "element_maker_core",
+  "basePattern": {
+    "structureDir": [
+      "RIGHT",
+      "UP",
+      "FRONT"
+    ],
+    "pattern": [
+      [
+        "     AAAAA     ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        "   AAAAAAAAA   ",
+        "     AAAAA     ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        "  AAAAAAAAAAA  ",
+        "   AAAAAAAAA   ",
+        "       I       ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "      BBB      ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        " AAAAAAAAAAAAA ",
+        "  AAAAAAAAAAA  ",
+        "       C       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "     BAAAB     ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        " AAAAAAAAAAAAA ",
+        "  AAAAAAAAAAA  ",
+        "    BBBBBBB    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    BAEEEAB    ",
+        "      AAA      ",
+        "               ",
+        "               "
+      ],
+      [
+        "AAAAAAAAAAAAAAA",
+        " AAAAAAAAAAAAA ",
+        "    B  B  B    ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "   BAE   EAB   ",
+        "     AEEEA     ",
+        "      AAA      ",
+        "               "
+      ],
+      [
+        "AAAAAAAAAAAAAAA",
+        " AAAAAAAAAAAAA ",
+        "    B  B  B    ",
+        "       F       ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "  BAE     EAB  ",
+        "    AE F EA    ",
+        "     AAAAA     ",
+        "       A       "
+      ],
+      [
+        "AAAAAAAAAAAAAAA",
+        " AAAAAAAAAAAAA ",
+        "  ICBBBGBBBCI  ",
+        "   D  FFF  D   ",
+        "   D   F   D   ",
+        "   D       D   ",
+        "   D   H   D   ",
+        "   D       D   ",
+        "  BAE  F  EAB  ",
+        "    AEFFFEA    ",
+        "     AAAAA     ",
+        "      AAA      "
+      ],
+      [
+        "AAAAAAAAAAAAAAA",
+        " AAAAAAAAAAAAA ",
+        "    B  B  B    ",
+        "       F       ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "  BAE     EAB  ",
+        "    AE F EA    ",
+        "     AAAAA     ",
+        "       A       "
+      ],
+      [
+        "AAAAAAAAAAAAAAA",
+        " AAAAAAAAAAAAA ",
+        "    B  B  B    ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "   BAE   EAB   ",
+        "     AEEEA     ",
+        "      AAA      ",
+        "               "
+      ],
+      [
+        " AAAAAAAAAAAAA ",
+        "  AAAAAAAAAAA  ",
+        "    BBBBBBB    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    B     B    ",
+        "    BAEEEAB    ",
+        "      AAA      ",
+        "               ",
+        "               "
+      ],
+      [
+        " AAAAAAAAAAAAA ",
+        "  AAAAAAAAAAA  ",
+        "       C       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "       D       ",
+        "     BAAAB     ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        "  AAAAAAAAAAA  ",
+        "   AAAAAAAAA   ",
+        "       @       ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "      BBB      ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        "   AAAAAAAAA   ",
+        "     AAAAA     ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               "
+      ],
+      [
+        "     AAAAA     ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               ",
+        "               "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "stlpigmod:super_corrosion_resistance_machine_frame",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:element_maker_core",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "bigreactors:reactorcasing",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "mekanismgenerators:generator",
+            "meta": 8
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "contenttweaker:x_circuit",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "E": {
+        "states": [
+          {
+            "id": "stlpigmod:rare_metals_forge_frame",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "F": {
+        "states": [
+          {
+            "id": "enderio:block_dark_iron_bars",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "G": {
+        "states": [
+          {
+            "id": "contenttweaker:circuit_core",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "H": {
+        "states": [
+          {
+            "id": "stellarlight:atom",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "I": {
+        "states": [
+          {
+            "id": "stellarlightresurrection:tuner",
+            "meta": 0
+          },
+          {
+            "id": "stellarlightresurrection:tuner",
+            "meta": 2
+          },
+          {
+            "id": "stellarlightresurrection:tuner",
+            "meta": 4
+          }
+        ],
+        "type": "states"
+      },
+      "any": {
+        "type": "any"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "E"
+      ],
+      "F": [
+        "F"
+      ],
+      "G": [
+        "G"
+      ],
+      "H": [
+        "H"
+      ],
+      "I": [
+        "I"
+      ]
+    }
+  }
+}

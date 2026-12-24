@@ -1,0 +1,22 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	text: [
+		"用瓶装502给胶水仓补货。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "3c057fb4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bottled_502"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

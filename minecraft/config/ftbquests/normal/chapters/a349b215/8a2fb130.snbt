@@ -1,0 +1,44 @@
+{
+	x: -2.5d,
+	y: -4.0d,
+	description: "星之力量",
+	text: [
+		"接出星辉是远远不够的，为了找出星辉的力量，你需要打造共鸣祭坛",
+		"通过共鸣自身来观测到更多的星系，通过共鸣水晶石来得到星辉的恩惠"
+	],
+	dependencies: [
+		"b1b5b23f"
+	],
+	tasks: [{
+		uid: "39581f71",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockattunementaltar"
+		}]
+	}],
+	rewards: [{
+		uid: "70673964",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemrockcrystalsimple",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						collectiveCapability: 100,
+						size: 400,
+						fract: 0,
+						purity: 100,
+						sizeOverride: -1
+					}
+				}
+			}
+		}
+	}]
+}

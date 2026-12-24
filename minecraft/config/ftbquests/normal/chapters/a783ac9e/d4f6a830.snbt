@@ -1,0 +1,38 @@
+{
+	x: -3.0d,
+	y: -0.5d,
+	text: [
+		"把钻石做成研磨液才能打磨祖母绿"
+	],
+	dependencies: [
+		"19d835a1",
+		"09c634f1"
+	],
+	tasks: [{
+		uid: "6ed6962a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "grinding_fluid",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "14ae3d7b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:dissolver_idle"
+		}]
+	}]
+}

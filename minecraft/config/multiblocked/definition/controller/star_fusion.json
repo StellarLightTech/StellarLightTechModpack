@@ -1,0 +1,352 @@
+{
+  "version": 2,
+  "location": "stellarlight:star_fusion",
+  "traits": {
+    "background": "multiblocked:textures/gui/starlight_transmutation.png",
+    "fluid": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 27,
+        "y": 130,
+        "autoIO": false,
+        "tC": 2147483647,
+        "w": 122,
+        "h": 5,
+        "fillDir": "LEFT_TO_RIGHT"
+      }
+    ]
+  },
+  "properties": {
+    "rotationState": "ALL",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "state": {
+          "id": "contenttweaker:block_1",
+          "meta": 0
+        },
+        "type": "blockstate"
+      },
+      "lightEmissive": 11
+    },
+    "idle": {
+      "renderer": {
+        "modelName": "star_fusion",
+        "type": "geo"
+      },
+      "lightEmissive": 11,
+      "parent": "unformed"
+    },
+    "working": {
+      "renderer": {
+        "modelName": "star_fusion",
+        "type": "geo"
+      },
+      "lightEmissive": 15,
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "starfusion",
+  "basePattern": {
+    "structureDir": [
+      "RIGHT",
+      "UP",
+      "FRONT"
+    ],
+    "pattern": [
+      [
+        "   A A   ",
+        "   A A   ",
+        "   A A   ",
+        "   A A   ",
+        "         ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        " BB   BB ",
+        " B     B ",
+        " C     C ",
+        " C     C ",
+        " A A A A ",
+        "  D   D  ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        " BAADAAB ",
+        "    D    ",
+        "         ",
+        "         ",
+        "         ",
+        " DCA ACD ",
+        "  DE ED  ",
+        "         ",
+        "         "
+      ],
+      [
+        "A ADDDA A",
+        "A       A",
+        "A   F   A",
+        "A   F   A",
+        " A  F  A ",
+        "  ADDDA  ",
+        "  ECACE  ",
+        "   I I   ",
+        "         "
+      ],
+      [
+        "  DDDDD  ",
+        "  D @ D  ",
+        "   FGF   ",
+        "   F F   ",
+        "   FFF   ",
+        "   DDD   ",
+        "   AAA   ",
+        "    H    ",
+        "    I    "
+      ],
+      [
+        "A ADDDA A",
+        "A       A",
+        "A   F   A",
+        "A   F   A",
+        " A  F  A ",
+        "  ADDDA  ",
+        "  ECACE  ",
+        "   I I   ",
+        "         "
+      ],
+      [
+        " BAADAAB ",
+        "    D    ",
+        "         ",
+        "         ",
+        "         ",
+        " DCA ACD ",
+        "  DE ED  ",
+        "         ",
+        "         "
+      ],
+      [
+        " BB   BB ",
+        " B     B ",
+        " C     C ",
+        " C     C ",
+        " A A A A ",
+        "  D   D  ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "   A A   ",
+        "   A A   ",
+        "   A A   ",
+        "   A A   ",
+        "         ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "enderio:block_alloy_endergy",
+            "meta": 5
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:star_fusion",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "extraplanets:jupiter",
+            "meta": 8
+          }
+        ],
+        "type": "states"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "ic2:glass",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "enderio:block_alloy_endergy",
+            "meta": 3
+          }
+        ],
+        "type": "states"
+      },
+      "E": {
+        "states": [
+          {
+            "id": "minecraft:stained_glass",
+            "meta": 3
+          }
+        ],
+        "type": "states"
+      },
+      "F": {
+        "states": [
+          {
+            "id": "mekanismgenerators:reactorglass",
+            "meta": 0
+          }
+        ],
+        "type": "states",
+        "disableRenderFormed": true
+      },
+      "G": {
+        "states": [
+          {
+            "id": "stellarlight:sun_red",
+            "meta": 0
+          },
+          {
+            "id": "stellarlight:sun_yellow",
+            "meta": 0
+          },
+          {
+            "id": "stellarlight:sun_white",
+            "meta": 0
+          },
+          {
+            "id": "stellarlight:sun_blue",
+            "meta": 0
+          },
+          {
+            "id": "stellarlight:sun_purple",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "H": {
+        "states": [
+          {
+            "id": "minecraft:beacon",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "I": {
+        "states": [
+          {
+            "id": "contenttweaker:circuit_core",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "any": {
+        "type": "any"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "E"
+      ],
+      "F": [
+        "F"
+      ],
+      "G": [
+        "G"
+      ],
+      "H": [
+        "H"
+      ],
+      "I": [
+        "I"
+      ]
+    }
+  }
+}

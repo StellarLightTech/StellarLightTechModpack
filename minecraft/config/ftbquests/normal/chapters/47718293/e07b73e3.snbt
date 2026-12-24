@@ -1,0 +1,25 @@
+{
+	x: -7.5d,
+	y: 2.5d,
+	text: [
+		"时空锚定装置再加上计时机械臂、时空粉这些材料。",
+		"拿去奇迹装配线。"
+	],
+	dependencies: [
+		"4e6cf24c",
+		"e96056f9",
+		"9e43f221"
+	],
+	tasks: [{
+		uid: "bf21b3a4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:space_time_twisted_core"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

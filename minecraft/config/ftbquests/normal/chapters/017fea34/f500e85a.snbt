@@ -1,0 +1,35 @@
+{
+	title: "三阶火箭设计",
+	x: 8.0d,
+	y: 2.5d,
+	text: [
+		"你可以在火星的地牢找到设计图",
+		"并且用戴斯加固二阶防护板来制作三阶防护板来制造三阶火箭"
+	],
+	dependencies: [
+		"d882f51b"
+	],
+	tasks: [{
+		uid: "7567734a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftplanets:schematic"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "95fc4423",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftplanets:item_basic_asteroids",
+			Damage: 5s
+		}]
+	}]
+}

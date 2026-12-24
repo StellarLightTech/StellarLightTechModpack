@@ -1,0 +1,98 @@
+{
+	title: "超大电应用—电弧炉",
+	x: 6.5d,
+	y: -6.0d,
+	text: [
+		"当你做好这两台机器的时候就可以2倍铁矿了 需要准备大量的铁来进行制作高炉"
+	],
+	dependencies: [
+		"cb35dc86"
+	],
+	tasks: [{
+		uid: "67c3599c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration0",
+			Damage: 3s
+		}]
+	},
+	{
+		uid: "850fcae9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration0",
+			Damage: 4s
+		}]
+	},
+	{
+		uid: "14b4787f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:cauldron"
+		}]
+	},
+	{
+		uid: "0678a36e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:sheetmetal",
+			Damage: 8s
+		}]
+	},
+	{
+		uid: "481354ff",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:storage",
+			Damage: 8s
+		}]
+	},
+	{
+		uid: "eec317bf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:stone_decoration",
+			Damage: 2s
+		}]
+	},
+	{
+		uid: "2c8a4f6c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration0",
+			Damage: 5s
+		}]
+	},
+	{
+		uid: "49588d99",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:sheetmetal_slab",
+			Damage: 8s
+		}]
+	}]
+}

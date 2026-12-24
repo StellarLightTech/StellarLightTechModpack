@@ -1,0 +1,26 @@
+{
+	title: "始源调律仪",
+	x: -1.5d,
+	y: -5.5d,
+	text: [
+		"光子还会被胶子线吃掉，给始源这边单独留一点。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "c0206e66",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:origin_maker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

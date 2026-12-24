@@ -1,0 +1,74 @@
+{
+	title: "粉碎一切-粉碎机",
+	x: 6.5d,
+	y: -7.0d,
+	text: [
+		"成型后没有口子的橙色点处就是接电口"
+	],
+	dependencies: [
+		"22a19833"
+	],
+	tasks: [{
+		uid: "f7735df1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration0",
+			Damage: 4s
+		}]
+	},
+	{
+		uid: "d349aaf0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration1",
+			Damage: 1s
+		}]
+	},
+	{
+		uid: "6c385c5c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration0",
+			Damage: 3s
+		}]
+	},
+	{
+		uid: "7f1bde01",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal_decoration1"
+		}]
+	},
+	{
+		uid: "5d87d1d1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:hopper"
+		}]
+	}],
+	rewards: [{
+		uid: "e9f1977d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:chest"
+		}
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 10.0d,
+	y: -3.5d,
+	dependencies: [
+		"ee4fa722"
+	],
+	tasks: [{
+		uid: "692ca86b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:enrichedalloy"
+		}]
+	}]
+}

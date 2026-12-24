@@ -1,0 +1,30 @@
+{
+    "registryname": "fluidtrans",
+    "localizedname": "流体矿词转换器",
+    "color": "9C9C9C",
+    "parts": [
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "contenttweaker:liquid_oredict_core@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidinputhatch"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockfluidoutputhatch"
+            ]
+        }
+    ]}

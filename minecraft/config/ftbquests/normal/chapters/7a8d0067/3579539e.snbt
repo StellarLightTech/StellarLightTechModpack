@@ -1,0 +1,22 @@
+{
+	x: -3.0d,
+	y: 4.0d,
+	text: [
+		"先做光子，再进夸克缔造者做胶子。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "06ac4f24",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:gluon"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

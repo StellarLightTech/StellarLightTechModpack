@@ -1,0 +1,25 @@
+{
+	title: "简易洗气装置",
+	x: 11.0d,
+	y: -1.5d,
+	text: [
+		"氯气太多杂质了用不了",
+		"来给氯气做个除杂"
+	],
+	dependencies: [
+		"5b3060b0"
+	],
+	tasks: [{
+		uid: "13e4bf1f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:scrubberunit"
+			}
+		}]
+	}]
+}

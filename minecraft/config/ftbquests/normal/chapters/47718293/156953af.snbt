@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 5.5d,
+	text: [
+		"拉多X先装瓶，再补进拉多X粘合工厂。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "c1c0d606",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bottled_radox"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

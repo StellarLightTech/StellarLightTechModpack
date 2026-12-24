@@ -1,0 +1,17 @@
+{
+	title: "第二阶段验证",
+	x: 4.5d,
+	y: -5.0d,
+	shape: "gear",
+	dependencies: [
+		"765641ff",
+		"ce65ef77",
+		"4c61248b",
+		"2f120489",
+		"12a30518"
+	],
+	tasks: [{
+		uid: "66b874fa",
+		type: "checkmark"
+	}]
+}

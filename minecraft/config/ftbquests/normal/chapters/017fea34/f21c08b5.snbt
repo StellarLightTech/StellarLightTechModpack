@@ -1,0 +1,32 @@
+{
+	title: "辉钼矿破碎",
+	x: -1.0d,
+	y: 1.5d,
+	text: [
+		"用打粉机破碎辉钼矿成辉钼碎块"
+	],
+	dependencies: [
+		"10951e66"
+	],
+	tasks: [{
+		uid: "0efdfab5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:te",
+			Damage: 47s
+		}]
+	},
+	{
+		uid: "7ce3e76d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:molybdenum_bright_chunk"
+		}]
+	}]
+}

@@ -1,0 +1,24 @@
+//
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part>, <liquid:ec.internal.cleancopper>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:1>, <liquid:ec.internal.cleantin>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:2>, <liquid:ec.internal.cleansilver>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:3>, <liquid:ec.internal.cleanlead>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:5>, <liquid:ec.internal.cleaniron>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:6>, <liquid:ec.internal.cleangold>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:7>, <liquid:ec.internal.cleanosmium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:8>, <liquid:ec.internal.cleanuranium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:9>, <liquid:ec.internal.cleanyellorium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:10>, <liquid:ec.internal.cleannickel>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:11>, <liquid:ec.internal.cleanplatinum>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:12>, <liquid:ec.internal.cleanaluminum>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:13>, <liquid:ec.internal.cleanboron>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:14>, <liquid:ec.internal.cleanlithium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:15>, <liquid:ec.internal.cleanmagnesium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:16>, <liquid:ec.internal.cleanthorium>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:17>, <liquid:ec.internal.cleandesh>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:18>, <liquid:ec.internal.cleancarbon>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:19>, <liquid:ec.internal.cleandark_iron>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:20>, <liquid:ec.internal.cleantungsten>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:21>, <liquid:ec.internal.cleanzinc>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:22>, <liquid:ec.internal.cleanmercury>*200, 80, 80, 0]);
+mods.nuclearcraft.melter.addRecipe([<contenttweaker:material_part:23>, <liquid:ec.internal.cleanpalladium>*200, 80, 80, 0]);

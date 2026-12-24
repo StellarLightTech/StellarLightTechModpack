@@ -1,0 +1,19 @@
+{
+	x: -8.5d,
+	y: 3.5d,
+	dependencies: [
+		"b2cd90af",
+		"f3dbc43d",
+		"30bfd340"
+	],
+	tasks: [{
+		uid: "ecfe29f6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:electricnano_operater"
+		}]
+	}]
+}

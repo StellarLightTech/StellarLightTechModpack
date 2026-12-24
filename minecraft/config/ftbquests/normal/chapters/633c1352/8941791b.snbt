@@ -1,0 +1,60 @@
+{
+	title: "源于星辉的机械",
+	x: 7.0d,
+	y: -1.5d,
+	description: "科技的第一步",
+	text: [
+		"啊啊，你终于利用星辉的力量迈出科技的第一步了，无论你做的什么外壳",
+		"接下来你要考虑做成量产外壳的机器，这将是科技的第二步"
+	],
+	dependencies: [
+		"88ef7507",
+		"15978926",
+		"8f1a9400",
+		"a2eb4b4e",
+		"838252cc"
+	],
+	tasks: [{
+		uid: "a1d3d8ed",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 12s
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock",
+			Damage: 8s
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:machine_casing"
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "enderio:item_material"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "10ac0e99",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		},
+		count: 3
+	}]
+}

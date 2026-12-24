@@ -1,0 +1,28 @@
+{
+	x: -6.5d,
+	y: 0.5d,
+	description: "结构纠正",
+	text: [
+		"星辉魔法蕴含着大量多方块结构，难免会有搭错而不运作的情况，",
+		"不妨做个六分仪，将其右键祭坛（或者类似的东西），便可帮助你检查结构"
+	],
+	dependencies: [
+		"a43fab80"
+	],
+	tasks: [{
+		uid: "b1795fd7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemsextant",
+			tag: {
+				astralsorcery: {}
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

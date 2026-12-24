@@ -1,0 +1,22 @@
+{
+	title: "计时器推荐",
+	x: 1.5d,
+	y: 7.5d,
+	text: [
+		"一种好的计时器，置入十个沙子可以做到刚好满足生物培养的周期",
+		"并且此计时器剥离了植物魔法的范畴，不需要额外玩支线模组"
+	],
+	dependencies: [
+		"40baa234"
+	],
+	tasks: [{
+		uid: "f59bd7c6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "botania:hourglass"
+		}]
+	}]
+}

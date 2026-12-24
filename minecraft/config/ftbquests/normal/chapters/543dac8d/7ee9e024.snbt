@@ -1,0 +1,24 @@
+{
+	title: "继续做电路",
+	x: -8.5d,
+	y: -3.0d,
+	text: [
+		"这一章主要补奇点、复合塑料和红宝石电路。",
+		"前面的生物塑料和铂系产线别拆，后面还要用。",
+		"材料做出来先收一下，再往后加工。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "f1023bf8",
+		type: "checkmark",
+		title: "继续做电路",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:book"
+		}
+	}]
+}

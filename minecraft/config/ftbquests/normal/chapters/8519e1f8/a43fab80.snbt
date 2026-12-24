@@ -1,0 +1,40 @@
+{
+	title: "星辉自动搭建？",
+	x: -6.5d,
+	y: -0.5d,
+	text: [
+		"星辉组装法杖可以以类似环境科技装配杆的方式,",
+		"进行星辉多方块的组装（包括强化聚能水晶多方块）"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "e879cf62",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:astral_sorcery_assembler"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8f58d9a3",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "2a794d8a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemcraftingcomponent"
+		},
+		count: 32
+	}]
+}

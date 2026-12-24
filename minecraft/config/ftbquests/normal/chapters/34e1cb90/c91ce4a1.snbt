@@ -1,0 +1,23 @@
+{
+	title: "化学反应釜-IV",
+	x: 6.0d,
+	y: -1.5d,
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "99cd298a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:chemmachine_iv"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "奇迹装配线",
+	x: 5.0d,
+	y: 7.0d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "da86eb5f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:miracle_assembly_line"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

@@ -1,0 +1,12 @@
+{
+	title: "第七阶段——前沿时代(C6)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stlpigmod:timing_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

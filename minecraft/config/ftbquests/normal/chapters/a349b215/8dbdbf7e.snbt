@@ -1,0 +1,79 @@
+{
+	title: "懒人ae",
+	x: 2.0d,
+	y: 0.5d,
+	description: "便捷电路产出",
+	text: [
+		"对于习惯使用ae的人来说，懒人ae是自动化的不错的选择"
+	],
+	dependencies: [
+		"aed0627e"
+	],
+	tasks: [{
+		uid: "6be29294",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:machine"
+		}]
+	},
+	{
+		uid: "92da3e31",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:machine",
+			Damage: 1s
+		}]
+	},
+	{
+		uid: "5e7d3e81",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:machine",
+			Damage: 2s
+		}]
+	}],
+	rewards: [{
+		uid: "b78916d7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material",
+			Damage: 45s
+		},
+		count: 16
+	},
+	{
+		uid: "c339e6ad",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material",
+			Damage: 7s
+		},
+		count: 16
+	},
+	{
+		uid: "e286c1b1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		},
+		count: 16
+	}]
+}

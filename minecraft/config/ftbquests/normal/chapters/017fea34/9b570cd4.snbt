@@ -1,0 +1,14 @@
+{
+	x: -1.0d,
+	y: -10.5d,
+	tasks: [{
+		uid: "60469e89",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_botanic_miner_cont_4"
+		}]
+	}]
+}

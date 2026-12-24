@@ -1,0 +1,12 @@
+{
+	title: "第九阶段——虚无时代(C8)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stlpigmod:bio_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

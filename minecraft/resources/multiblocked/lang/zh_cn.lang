@@ -1,0 +1,16 @@
+element_maker_core.name=元素捏造仪
+
+tile.stellarlight.element_maker_core.name=元素捏造仪
+
+multiblocked.recipe_map.aurora_binary=生成
+
+stellarlight.element_maker_core.description=将中子，质子和电子捏造成世界不具备的化学元素
+
+
+aurora_tower.name=极光捕获塔
+
+tile.stellarlight.aurora_tower.name=极光捕获塔
+
+multiblocked.recipe_map.aurora_tower=极光捕获
+
+stellarlight.aurora_tower.description=极光捕获

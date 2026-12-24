@@ -1,0 +1,36 @@
+{
+	x: -0.5d,
+	y: -3.0d,
+	description: "黯淡之光",
+	text: [
+		"更进一步地探索让你发现，还有些隐藏于夜空中的星座等待着人发掘，",
+		"显然天文望远镜不足以支持观测，那么瞭望台将会助你一臂之力"
+	],
+	dependencies: [
+		"170f9b31"
+	],
+	tasks: [{
+		uid: "acd2b39b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockobservatory"
+		}]
+	}],
+	rewards: [{
+		uid: "da872e60",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:iteminfusedglass",
+			tag: {
+				astralsorcery: {}
+			}
+		}
+	}]
+}

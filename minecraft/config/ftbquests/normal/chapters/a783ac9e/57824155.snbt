@@ -1,0 +1,19 @@
+{
+	x: 4.5d,
+	y: 0.5d,
+	dependencies: [
+		"2a3033c4",
+		"1d5b5882",
+		"5ab16894"
+	],
+	tasks: [{
+		uid: "22f29d06",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:jade_chip"
+		}]
+	}]
+}

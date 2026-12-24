@@ -1,0 +1,35 @@
+{
+	title: "提取橡胶",
+	x: 14.5d,
+	y: -3.5d,
+	text: [
+		"用木龙头对橡胶树上的黄点右键得到一些粘性树脂",
+		"经过熔炉处理得到了橡胶"
+	],
+	dependencies: [
+		"b0dd8803"
+	],
+	tasks: [{
+		uid: "3769c50d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:treetap"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "721b73c2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:crafting"
+		}]
+	}]
+}

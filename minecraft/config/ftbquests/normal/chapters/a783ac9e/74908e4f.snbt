@@ -1,0 +1,39 @@
+{
+	title: "防爆科技",
+	x: 4.5d,
+	y: 2.5d,
+	text: [
+		"制作建筑泡沫，并且输入脚手架中成为防爆石"
+	],
+	dependencies: [
+		"7c68165c"
+	],
+	tasks: [{
+		uid: "d7ef14e0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "ic2construction_foam",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e863fbd4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 11s
+		}]
+	}]
+}

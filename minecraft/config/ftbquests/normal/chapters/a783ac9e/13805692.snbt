@@ -1,0 +1,25 @@
+{
+	title: "大型米醋发酵罐",
+	x: 9.0d,
+	y: -7.5d,
+	text: [
+		"在这台机器附近放四个发酵罐",
+		"就可以用超高速率发酵出米醋了"
+	],
+	dependencies: [
+		"8b863e5b"
+	],
+	tasks: [{
+		uid: "ba9c999e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:large_fermenter_a"
+			}
+		}]
+	}]
+}

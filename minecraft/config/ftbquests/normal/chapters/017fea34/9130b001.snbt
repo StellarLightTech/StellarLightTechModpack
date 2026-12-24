@@ -1,0 +1,25 @@
+{
+	x: 5.0d,
+	y: -9.0d,
+	description: "经典机器",
+	text: [
+		"经典的小机器",
+		"输入电量越高合成越快",
+		"由于这台机器是一台接受EU的机器，也就是最大能接受21亿x4的RF",
+		"后期需要打破21亿RF的限制有一种办法是在附近放置一个能量立方用输出面贴着它",
+		"然后电量输入能量立方"
+	],
+	dependencies: [
+		"491baa0f"
+	],
+	tasks: [{
+		uid: "050d8fe3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "advanced_solar_panels:machines"
+		}]
+	}]
+}

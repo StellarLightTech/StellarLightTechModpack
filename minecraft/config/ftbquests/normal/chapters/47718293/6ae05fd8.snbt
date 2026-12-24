@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	dependencies: [
+		"8c8cebad",
+		"b1b3ee11",
+		"b89ae45e",
+		"434264b7",
+		"249c70db",
+		"516905fe",
+		"e07b73e3",
+		"923990f2",
+		"d789ee45"
+	],
+	tasks: [{
+		uid: "c368c928",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:bio_circuit"
+		}]
+	}]
+}

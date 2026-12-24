@@ -1,0 +1,25 @@
+{
+	title: "醋酸提纯",
+	x: 8.0d,
+	y: -5.0d,
+	description: "工业化",
+	text: [
+		"醋酸提纯工厂可以让你的果醋或者米醋变成纯净的乙酸"
+	],
+	dependencies: [
+		"8b863e5b"
+	],
+	tasks: [{
+		uid: "f7d8c3d5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:acetic_acid_extraction_factory"
+			}
+		}]
+	}]
+}

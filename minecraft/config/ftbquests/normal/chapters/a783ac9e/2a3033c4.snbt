@@ -1,0 +1,25 @@
+{
+	title: "涂层组装",
+	x: 4.5d,
+	y: 1.5d,
+	text: [
+		"一种具有将涂层覆盖到表面能力的组装机",
+		"可以组装非常多常用的设备"
+	],
+	dependencies: [
+		"74908e4f"
+	],
+	tasks: [{
+		uid: "7ca198ce",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:liquidmachinemaker"
+			}
+		}]
+	}]
+}

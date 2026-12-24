@@ -1,0 +1,21 @@
+{
+	x: 2.0d,
+	y: -10.0d,
+	text: [
+		"将铌粉和钛粉混合得到这种材料"
+	],
+	dependencies: [
+		"a9d4a635",
+		"4003e331"
+	],
+	tasks: [{
+		uid: "1fcc02ae",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:niobium_titanium_dust"
+		}]
+	}]
+}

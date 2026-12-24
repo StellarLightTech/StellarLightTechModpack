@@ -1,0 +1,19 @@
+{
+	title: "外星科技",
+	x: -6.5d,
+	y: 5.5d,
+	text: [
+		"比起通用机械电路，你从超能物质带来的外星科技中",
+		"找到了一种更先进的散装电路"
+	],
+	tasks: [{
+		uid: "3552e710",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "matteroverdrive:isolinear_circuit"
+		}]
+	}]
+}

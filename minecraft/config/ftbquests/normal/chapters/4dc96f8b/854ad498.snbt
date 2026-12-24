@@ -1,0 +1,40 @@
+{
+	title: "低温凝聚",
+	x: -2.5d,
+	y: -1.0d,
+	text: [
+		"1000mB铷蒸汽换1000mB玻色-爱因斯坦凝聚流体。"
+	],
+	dependencies: [
+		"f7a9d330"
+	],
+	tasks: [{
+		uid: "7c408e80",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:laser_excitation_unit"
+		}]
+	},
+	{
+		uid: "26590508",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "theaurorian:ceruleanbucket",
+			tag: {
+				Fluid: {
+					FluidName: "einstein_liquids",
+					Amount: 1000
+				}
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

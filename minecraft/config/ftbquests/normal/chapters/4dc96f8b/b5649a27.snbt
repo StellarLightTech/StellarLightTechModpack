@@ -1,0 +1,22 @@
+{
+	x: -6.5d,
+	y: 4.5d,
+	text: [
+		"碳纳米管液去结晶，288mB出1个。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "17f451c8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:carbon_nanotube"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

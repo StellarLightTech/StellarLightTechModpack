@@ -1,0 +1,22 @@
+{
+	title: "增产最终一步",
+	x: -4.0d,
+	y: -1.5d,
+	text: [
+		"把这种粉末烧一下就是矿物增产的最后一步了"
+	],
+	dependencies: [
+		"c4d3e9e5"
+	],
+	tasks: [{
+		uid: "a0d0a921",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:emberstone_ingot"
+		}],
+		count: 64L
+	}]
+}

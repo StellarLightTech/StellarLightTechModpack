@@ -1,0 +1,21 @@
+{
+	title: "看图",
+	x: 0.0d,
+	y: -2.0d,
+	text: [
+		"从左到右是C5到C9，同一列往下看各条产线。",
+		"图里写的是单次配方用量，供料按实际产量配。"
+	],
+	optional: true,
+	tasks: [{
+		uid: "1f4bc45c",
+		type: "checkmark",
+		title: "看过了",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:paper"
+		}
+	}]
+}

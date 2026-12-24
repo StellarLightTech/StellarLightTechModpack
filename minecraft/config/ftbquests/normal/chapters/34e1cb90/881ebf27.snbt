@@ -1,0 +1,22 @@
+{
+	x: 2.0d,
+	y: 2.5d,
+	text: [
+		"装配线这条基础配方要3亿RF/t，先把供电拉起来。"
+	],
+	dependencies: [
+		"d1a13ad7"
+	],
+	tasks: [{
+		uid: "c07fae0e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:precision_timing_arm"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: -2.0d,
+	y: 0.5d,
+	text: [
+		"最优质的绿宝石，可以拿去做晶圆了"
+	],
+	dependencies: [
+		"d4f6a830",
+		"9b82ec59",
+		"09c634f1"
+	],
+	tasks: [{
+		uid: "79f48f6d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:beryl"
+		}],
+		count: 8L
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	x: -2.5d,
+	y: -5.0d,
+	description: "定向引导",
+	text: [
+		"链接器可以将浮动水晶的星辉定向引导到某处，",
+		"当星辉照耀在铁矿石上时，它变转化成星辉矿石",
+		"注意，只有浮动水晶露天（上方没有方块），才能正常工作！"
+	],
+	dependencies: [
+		"b0dd8803"
+	],
+	tasks: [{
+		uid: "6caa93c1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemlinkingtool"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c386cea2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomore",
+			Damage: 1s
+		}]
+	}],
+	rewards: [{
+		uid: "e7dd94f0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomore",
+			Damage: 1s
+		}
+	}]
+}

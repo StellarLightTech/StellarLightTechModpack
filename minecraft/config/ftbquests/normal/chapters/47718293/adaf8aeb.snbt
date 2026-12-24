@@ -1,0 +1,23 @@
+{
+	x: -4.0d,
+	y: 5.5d,
+	text: [
+		"星系的电路制造设备里做，一次出3个。",
+		"两套原料配方都能做，按JEI选。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "a7e888ff",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bloodstone_wafer"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

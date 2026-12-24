@@ -1,0 +1,15 @@
+{
+	"forge_marker": 1,
+	"defaults": {
+		"textures": {
+			"tier": "contenttweaker:blocks/cont_tier_big",
+			"particle": "contenttweaker:blocks/panel"
+		},
+		"model": "contenttweaker:controller_four_ele_miner",
+		"transform": "forge:default-block"
+	},
+    "variants": {
+        "normal": [{}],
+		"inventory": [{}]
+    }
+}

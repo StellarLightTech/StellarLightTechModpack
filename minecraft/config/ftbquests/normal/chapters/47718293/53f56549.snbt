@@ -1,0 +1,22 @@
+{
+	x: 1.5d,
+	y: 4.0d,
+	text: [
+		"量子反常灌入3000mB玻色凝聚流体，得到零度反常。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "416b3356",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:absolute_zero_anomaly"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

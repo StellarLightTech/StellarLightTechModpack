@@ -1,0 +1,42 @@
+{
+	x: 8.0d,
+	y: -3.5d,
+	description: "慢，但是是捷径",
+	text: [
+		"好心的村民愿意用铱为代价来赢取你手上的绿宝石，",
+		"或许为了惩罚他们的贪婪，将他们囚禁起来也是不错的选择"
+	],
+	dependencies: [
+		"2f120489"
+	],
+	tasks: [{
+		uid: "48cdd339",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "industrialforegoing:villager_trade_exchanger"
+		}]
+	}],
+	rewards: [{
+		uid: "87c7a059",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cyclicmagic:apple_emerald"
+		}
+	},
+	{
+		uid: "47fca7d1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:emerald_block"
+		}
+	}]
+}

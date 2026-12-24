@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: -2.5d,
+	text: [
+		"电子和正电子各720个，进奇点压缩机。"
+	],
+	dependencies: [
+		"7ddc1ed9",
+		"8e5ff439"
+	],
+	tasks: [{
+		uid: "aeb8e914",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:condensed_singularity"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

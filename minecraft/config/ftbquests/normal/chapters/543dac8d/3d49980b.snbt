@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: -4.0d,
+	text: [
+		"720个石头压1个超压缩石，记得备够石头。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "3d7aadb3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:super_stone"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

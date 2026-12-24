@@ -1,0 +1,24 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"胶子不是直接拿去做电路。",
+		"先配夸克操纵模块，装成粘合箱。"
+	],
+	dependencies: [
+		"3579539e",
+		"6da6f69d"
+	],
+	tasks: [{
+		uid: "ef3bfa3b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:strong_gluon_binder_box"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

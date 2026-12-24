@@ -1,0 +1,29 @@
+{
+	title: "硫酸生产前置",
+	x: 1.5d,
+	y: 5.5d,
+	description: "预备机器",
+	text: [
+		"当然氧气你也可以用别的方法获取"
+	],
+	tasks: [{
+		uid: "bd5224e2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:electrolyser_idle"
+		}]
+	},
+	{
+		uid: "bdf958a7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:melter_idle"
+		}]
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: 8.5d,
+	y: 4.0d,
+	text: [
+		"熔融鲁格诺去结晶。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "45a61d5c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:rhugnor_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

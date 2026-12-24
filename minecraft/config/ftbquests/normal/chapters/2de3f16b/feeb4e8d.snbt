@@ -1,0 +1,19 @@
+{
+	title: "星色压缩",
+	x: 1.5d,
+	y: -6.5d,
+	text: [
+		"用星色物质的强大星能将矿物压成凝聚星",
+		"凝聚星是一种接近奇点但是密度正常的特殊物质状态"
+	],
+	tasks: [{
+		uid: "774f977c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "avaritia:neutronium_compressor"
+		}]
+	}]
+}

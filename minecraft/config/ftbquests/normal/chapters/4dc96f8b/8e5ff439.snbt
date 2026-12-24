@@ -1,0 +1,22 @@
+{
+	x: 1.0d,
+	y: -4.0d,
+	text: [
+		"另一条对撞配方做正电子，别全做成电子了。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "5417f7d7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:positron"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: 0.5d,
+	y: 3.5d,
+	dependencies: [
+		"2dac3eb9"
+	],
+	tasks: [{
+		uid: "9828f58b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "pha_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

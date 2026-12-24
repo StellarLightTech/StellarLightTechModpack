@@ -1,0 +1,24 @@
+{
+	x: 1.5d,
+	y: 3.5d,
+	dependencies: [
+		"ea84b6b5"
+	],
+	tasks: [{
+		uid: "5dcb81b4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "amylase_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

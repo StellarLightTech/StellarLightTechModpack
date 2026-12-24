@@ -1,0 +1,23 @@
+{
+	x: 5.5d,
+	y: 4.5d,
+	text: [
+		"先做亚稳态Og流体，再结晶成锭。",
+		"普通Og不是这块锭。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "9f10fcb6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:metastable_oganesson_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

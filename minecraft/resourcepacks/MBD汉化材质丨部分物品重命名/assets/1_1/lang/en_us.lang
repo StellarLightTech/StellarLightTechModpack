@@ -1,0 +1,341 @@
+﻿
+tile.stellarlight.better_dissolution_factory.name=Advanced Mineral Dissolution Factory
+stellarlight.better_dissolution_factory.description=Quickly dissolve minerals
+multiblocked.recipe_map.ballandoretocrystal=Advanced Mineral Dissolution Factory
+better_dissolution_factory.name=Advanced Mineral Dissolution Factory
+
+tile.stellarlight.element_maker_core.name=Element Forger Core
+stellarlight.element_maker_core.description=Fuse neutrons, protons and electrons into non-natural chemical elements
+multiblocked.recipe_map.element_maker_core=Element Forging
+element_maker_core.name=Element Forger Core
+
+tile.stellarlight.fusion_sun.name=Artificial Gas Giant
+stellarlight.fusion_sun.description=Artificial Gas Giant
+multiblocked.recipe_map.fusionsun=Artificial Gas Giant
+fusion_sun.name=Artificial Gas Giant
+
+tile.stellarlight.lazer_ore.name=Laser Ore Prospector
+stellarlight.lazer_ore.description=Detect floating mineral particles in alien space with laser scanning
+multiblocked.recipe_map.lazerore=Laser Ore Prospector
+lazer_ore.name=Laser Ore Prospector
+
+tile.stellarlight.venus_generator.name=Venusian Geyser Generator
+stellarlight.venus_generator.description=Massively produce sulfuric acid fluid
+multiblocked.recipe_map.venusliquids=Venusian Geyser
+venus_generator.name=Venusian Geyser Generator
+
+tile.stellarlight.star_fusion.name=Stellar Transmutator
+stellarlight.star_fusion.description=Generate miniature stars inside the device and harvest energy like a Dyson Sphere
+multiblocked.recipe_map.starfusion=Stellar Transmutator
+star_fusion.name=Stellar Transmutator
+
+tile.stellarlight.cd.name=Wormhole Bombard Conduit Matrix
+stellarlight.cd.description=Launch tungsten rods toward neutron stars via wormhole chains
+multiblocked.recipe_map.cd=Wormhole Bombard Conduit Matrix
+cd.name=Wormhole Bombard Conduit Matrix
+
+tile.stellarlight.jrdzt.name=Thermal Forging Station
+stellarlight.jrdzt.description=High-temperature metal forging process
+multiblocked.recipe_map.jrdzt=Thermal Forging Station
+jrdzt.name=Thermal Forging Station
+
+tile.multiblocked.item.any.name=Any Item Container
+tile.multiblocked.forge_energy.any.name=Any Energy Container
+
+tile.stellarlight.table.name=Armor Forging Table
+stellarlight.table.description=Craft and forge advanced armors
+multiblocked.recipe_map.tab=Armor Forging Table
+table.name=Armor Forging Table
+
+tile.stellarlight.sun.name=Gas Giant Core
+tile.stellarlight.martix_singularity.name=Mining Matrix Singularity
+tile.stellarlight.sun_red.name=Red Stellar Core
+tile.stellarlight.sun_yellow.name=Yellow Stellar Core
+tile.stellarlight.sun_white.name=White Stellar Core
+tile.stellarlight.sun_blue.name=Blue Stellar Core
+tile.stellarlight.sun_purple.name=Purple Stellar Core
+
+tile.stellarlight.ca.name=Matrix Component A
+tile.stellarlight.cb.name=Matrix Component B
+tile.stellarlight.cv.name=Matrix Component V
+tile.stellarlight.cx.name=Matrix Component X
+
+tile.stellarlight.wormhole.name=Wormhole Core
+tile.stellarlight.atom.name=Element Forging Core
+
+tile.contenttweaker.general_module.name=General Mining Module
+tile.contenttweaker.special_module.name=Specialized Mining Module
+tile.contenttweaker.moon_module.name=Lunar Mining Module
+tile.contenttweaker.mars_module.name=Mars Mining Module
+tile.contenttweaker.venus_module.name=Venus Mining Module
+tile.contenttweaker.asteroid_belt_module.name=Asteroid Belt Mining Module
+tile.contenttweaker.mercury_module.name=Mercury Mining Module
+tile.contenttweaker.ceres_module.name=Ceres Mining Module
+tile.contenttweaker.jupiter_module.name=Jupiter Mining Module
+tile.contenttweaker.saturn_module.name=Saturn Mining Module
+tile.contenttweaker.neptune_module.name=Neptune Mining Module
+tile.contenttweaker.uranus_module.name=Uranus Mining Module
+tile.contenttweaker.pluto_module.name=Pluto Mining Module
+tile.contenttweaker.eris_module.name=Eris Mining Module
+tile.contenttweaker.kepler_module.name=Kepler Exoplanet Mining Module
+
+tile.stellarlight.darkhole.name=Black Hole Forcefield
+tile.stellarlight.sunfire.name=Entity Stellar Flame
+tile.stellarlight.large_moon.name=Projection Moon
+
+item.singularity.iron.name=Iron Condensed Star
+item.singularity.gold.name=Gold Condensed Star
+item.singularity.lapis.name=Lapis Condensed Star
+item.singularity.redstone.name=Redstone Condensed Star
+item.singularity.quartz.name=Nether Quartz Condensed Star
+item.singularity.copper.name=Copper Condensed Star
+item.singularity.tin.name=Tin Condensed Star
+item.singularity.lead.name=Lead Condensed Star
+item.singularity.silver.name=Silver Condensed Star
+item.singularity.nickel.name=Nickel Condensed Star
+item.singularity.diamond.name=Diamond Condensed Star
+item.singularity.emerald.name=Emerald Condensed Star
+item.singularity.fluxed.name=Fluxed Condensed Star
+item.singularity.platinum.name=Platinum Condensed Star
+item.singularity.iridium.name=Iridium Condensed Star
+item.singularity.flux_singularity.name=Flux Condensed Star
+item.avaritia:infinity_sword.name=Infinity Sword (Disabled)
+item.avaritia:infinity_chestplate.name=Infinity Chestplate (Disabled)
+tile.avaritia:neutron_collector.name=Neutron Collector (Disabled)
+tile.avaritia:neutronium_compressor.name=Stellar Compressor
+container.neutron_collector=Neutron Collector (Disabled)
+container.neutronium_compressor=Stellar Compressor
+crafting.extreme_compression=Stellar Compressor
+
+fluid.liquidnitrogen=Liquid Nitrogen
+fluid.sulphuricacid=Space Sulfuric Acid
+item.compressed_titanium.name=Compressed Stellar Titanium Plate
+item.dust_titanium.name=Stellar Titanium Dust
+item.ingot_titanium.name=Stellar Titanium Ingot
+item.shard_titanium.name=Stellar Titanium Shard
+item.titanium_axe.name=Stellar Titanium Axe
+item.titanium_boots.name=Stellar Titanium Boots
+item.titanium_chestplate.name=Stellar Titanium Chestplate
+item.titanium_helmet.name=Stellar Titanium Helmet
+item.titanium_hoe.name=Stellar Titanium Hoe
+item.titanium_leggings.name=Stellar Titanium Leggings
+item.titanium_pickaxe.name=Stellar Titanium Pickaxe
+item.titanium_shovel.name=Stellar Titanium Shovel
+item.titanium_sword.name=Stellar Titanium Sword
+tile.asteroids_block.titanium_block.name=Stellar Titanium Block
+
+item.mets.crafting.super_circuit.name=§bSuperconducting Circuit Board
+
+tile.decorative_blocks.carbon_titled_floor.name=Glassy Carbon Tiled Floor
+tile.decorative_blocks.carbon_broken_titled_floor.name=Broken Glassy Carbon Tiled Floor
+tile.decorative_blocks.magnesium_titled_floor.name=Mimic Magnesium Tiled Floor
+tile.decorative_blocks.magnesium_broken_titled_floor.name=Broken Mimic Magnesium Tiled Floor
+item.tier4_items.compressed_carbon.name=Compressed Glassy Carbon Plate
+item.tier6_items.compressed_magnesium.name=Compressed Mimic Magnesium Plate
+item.tier4_items.ingot_carbon.name=Glassy Carbon Ingot
+item.tier6_items.ingot_magnesium.name=Mimic Magnesium Ingot
+item.ingot_uranium.name=Lighturanium Ingot
+item.wafer.diamond_wafer.name=Diamond Wafer
+item.wafer.carbon_wafer.name=Glassy Carbon Wafer
+item.wafer.titanium_wafer.name=Stellar Titanium Wafer
+item.carbon_pickaxe.name=Glassy Carbon Pickaxe
+item.carbon_axe.name=Glassy Carbon Axe
+item.carbon_sword.name=Glassy Carbon Sword
+item.carbon_hoe.name=Glassy Carbon Hoe
+item.carbon_shovel.name=Glassy Carbon Shovel
+item.magnesium_pickaxe.name=Mimic Magnesium Pickaxe
+item.magnesium_axe.name=Mimic Magnesium Axe
+item.magnesium_sword.name=Mimic Magnesium Sword
+item.magnesium_hoe.name=Mimic Magnesium Hoe
+item.magnesium_shovel.name=Mimic Magnesium Shovel
+item.uranium_pickaxe.name=Lighturanium Pickaxe
+item.uranium_axe.name=Lighturanium Axe
+item.uranium_sword.name=Lighturanium Sword
+item.uranium_hoe.name=Lighturanium Hoe
+item.uranium_shovel.name=Lighturanium Shovel
+item.carbon_helmet.name=Glassy Carbon Helmet
+item.carbon_chest.name=Glassy Carbon Chestplate
+item.carbon_legings.name=Glassy Carbon Leggings
+item.carbon_boots.name=Glassy Carbon Boots
+item.magnesium_helmet.name=Mimic Magnesium Helmet
+item.magnesium_chest.name=Mimic Magnesium Chestplate
+item.magnesium_legings.name=Mimic Magnesium Leggings
+item.magnesium_boots.name=Mimic Magnesium Boots
+item.uranium_helmet.name=Lighturanium Helmet
+item.uranium_chest.name=Lighturanium Chestplate
+item.uranium_legings.name=Lighturanium Leggings
+item.uranium_boots.name=Lighturanium Boots
+
+tile.mercury.ore_carbon.name=Mercury Glassy Carbon Ore
+tile.mercury.carbon_block.name=Glassy Carbon Block
+tile.saturn.ore_magnesium.name=Saturn Mimic Magnesium Ore
+tile.saturn.magnesium_block.name=Mimic Magnesium Block
+tile.ceres.ore_uranium.name=Ceres Lighturanium Ore
+tile.ceres.uranium_block.name=Lighturanium Block
+
+item.bucket_sulphuric_acid.name=Space Sulfuric Acid Bucket
+tile.sulphuric_acid.name=Space Sulfuric Acid
+
+tier4_armor_layer.desc=Compressor Recipe: 4 Stellar Zinc Blocks
+
+# ExtraPlanets armour layers: recipe changed from ingots to blocks
+tier1_armor_layer.desc=Compressor Recipe: 4 Aluminum Blocks
+tier2_armor_layer.desc=Compressor Recipe: 4 Titanium Blocks
+tier3_armor_layer.desc=Compressor Recipe: 4 Palladium Blocks
+
+item.ae2enhanced.conformal_invariant_charge.tooltip=§e§lConformal Invariant Charge §7\nA topological quantum charge preserved under conformal transformations,\ninvariant across all reference frames.\n§8A creation from the starfield, an incomprehensible form of matter.\n§b§l"Invariance is the only true constant"\n§7Right-click a Micro Singularity to feed: §e+9600s existence time
+
+tile.neptune.ore_zinc.name=Stellar Zinc Ore
+tile.pluto.ore_tungsten.name=Celestial Tungsten Ore
+item.tier8_items.compressed_zinc.name=Compressed Stellar Zinc Plate
+item.tier9_items.compressed_tungsten.name=Compressed Celestial Tungsten Plate
+item.tier8_items.ingot_zinc.name=Stellar Zinc Ingot
+item.tier9_items.ingot_tungsten.name=Celestial Tungsten Ingot
+item.zinc_pickaxe.name=Stellar Zinc Pickaxe
+item.zinc_axe.name=Stellar Zinc Axe
+item.zinc_sword.name=Stellar Zinc Sword
+item.zinc_hoe.name=Stellar Zinc Hoe
+item.zinc_shovel.name=Stellar Zinc Shovel
+item.tungsten_pickaxe.name=Celestial Tungsten Pickaxe
+item.tungsten_axe.name=Celestial Tungsten Axe
+item.tungsten_sword.name=Celestial Tungsten Sword
+item.tungsten_hoe.name=Celestial Tungsten Hoe
+item.tungsten_shovel.name=Celestial Tungsten Shovel
+item.zinc_battery.name=Stellar Zinc Battery
+item.zinc_helmet.name=Stellar Zinc Helmet
+item.zinc_chest.name=Stellar Zinc Chestplate
+item.zinc_legings.name=Stellar Zinc Leggings
+item.zinc_boots.name=Stellar Zinc Boots
+item.tungsten_helmet.name=Celestial Tungsten Helmet
+item.tungsten_chest.name=Celestial Tungsten Chestplate
+item.tungsten_legings.name=Celestial Tungsten Leggings
+item.tungsten_boots.name=Celestial Tungsten Boots
+
+tile.neptune.zinc_block.name=Stellar Zinc Block
+tile.pluto.tungsten_block.name=Celestial Tungsten Block
+
+mekores.ore.carbon=Glassy Carbon
+
+tile.avaritiaddons.infinity.glass.name=Eternity Glass
+item.eternal.singularity.name=Cosmic Singularity
+
+container.infinity_compressor.name=Infinity Compressor
+
+avaritiaddons.tooltip.empty=Empty
+avaritiaddons.tooltip.filling_range=%1$s of %2$s
+
+avaritiaddons.no.jei=Without JEI, this button is useless.
+
+avaritiaddons.clear.recipe=Shift Click to Clear Recipe
+avaritiaddons.compressor.usage.1=This Compressor can only be used
+avaritiaddons.compressor.usage.2=through Input/Output automation.
+avaritiaddons.compressor.making=Making:
+avaritiaddons.compressor.to.set=To set a Recipe:
+avaritiaddons.compressor.to.set.desc.1=Click this “?” with an Item that is
+avaritiaddons.compressor.to.set.desc.2=an Ingredient for some Recipe.
+avaritiaddons.compressor.no.recipe.set=No recipe Set.
+avaritiaddons.compressor.clear.note=Note:
+avaritiaddons.compressor.clear.warning=All progress will be lost.
+avaritiaddons.compressor.trashcan=Enable Trashcan mode?
+
+tooltip.item.resource.neutron_pile.desc=A strange cosmic matter dust composed of pure neutrons, yet lacking the density of a neutron star.
+tooltip.item.resource.neutron_nugget.desc=Granules formed from exotic cosmic matter; pure neutron composition with surprisingly light weight.
+tooltip.item.resource.neutronium_ingot.desc=Ingot crafted from exotic cosmic matter; pure neutron mass with only moderate heft.
+tooltip.item.resource.infinity_catalyst.desc=An essential material for catalyzing Tiger Ingot into the legendary Infinity Alloy.
+
+gui.industrialTurbine=Transcendental Chronos Turbine
+tooltip.TurbineRotor=Steel rotor placed inside the Transcendental Chronos Turbine
+tooltip.RotationalComplex=Conversion element mounted above turbine rotors, capable of converting rotor kinetic energy.
+tooltip.TurbineCasing=Pressure-resistant casing for Transcendental Chronos Turbine
+tooltip.TurbineValve=Valve used for steam transmission and energy output of Transcendental Chronos Turbine
+tooltip.TurbineVent=Housing for discharging residual steam of the turbine, must be installed above adjusting devices.
+tooltip.SaturatingCondenser=Block that converts steam produced by Transcendental Chronos Turbine into water. Can be placed anywhere on complex adjusting assemblies.
+tile.Generator.TurbineCasing.name=Transcendental Chronos Turbine Casing
+tile.Generator.TurbineValve.name=Transcendental Chronos Turbine Valve
+tile.Generator.TurbineVent.name=Transcendental Chronos Turbine Vent
+item.TurbineBlade.name=Transcendental Chronos Turbine Blade
+tile.Generator.TurbineRotor.name=Transcendental Chronos Turbine Rotor
+gui.turbineStats=Transcendental Chronos Turbine Data
+tile.Reactor.ReactorController.name=Singularity Fusion Reactor Controller
+tile.Reactor.ReactorFrame.name=Singularity Fusion Reactor Frame
+tile.Reactor.ReactorPort.name=Singularity Fusion Reactor Port
+tile.Reactor.ReactorLogicAdapter.name=Singularity Fusion Reactor Logic Adapter
+tile.ReactorGlass.ReactorGlass.name=Singularity Fusion Reinforced Glass
+
+fluid.cyanite=Fluid Cyanite
+
+item.bigreactors:reactorcasingcores.name=Extreme Reactor Casing Core
+tile.bigreactors:reactorglass.name=Extreme Reactor Glass
+tile.bigreactors:reactorcasing.name=Extreme Reactor Casing
+tile.bigreactors:reactorcontroller.name=Extreme Reactor Controller
+tile.bigreactors:reactorpowertaprf.name=Extreme Reactor Redstone Flux Power Tap
+tile.bigreactors:reactorpowertaptesla.name=Extreme Reactor Tesla Power Tap
+tile.bigreactors:reactoraccessport.name=Extreme Reactor Access Port
+tile.bigreactors:reactorcoolantport.name=Extreme Reactor Coolant Port
+tile.bigreactors:reactorcontrolrod.name=Extreme Reactor Control Rod
+tile.bigreactors:reactorcomputerport.name=Extreme Reactor Computer Port
+tile.bigreactors:reactorredstoneport.name=Extreme Reactor Redstone Port
+tile.bigreactors:reactorfuelrod.name=Extreme Reactor Fuel Rod
+tile.bigreactors:reactorrednetport.name=Extreme Reactor RedNet Port
+tile.bigreactors:reactorcreativecoolantport.name=Extreme Reactor Creative Coolant Port
+
+gas.hydrogen=Special Gaseous Hydrogen
+gas.oxygen=Special Gaseous Oxygen
+gas.water=Special Gaseous Water Vapor
+gas.chlorine=Special Gaseous Chlorine
+gas.sulfurdioxide=Special Gaseous Sulfur Dioxide
+gas.sulfurtrioxide=Special Gaseous Sulfur Trioxide
+gas.sulfuricacid=Special Gaseous Sulfuric Acid
+gas.hydrogenchloride=Special Gaseous Hydrogen Chloride
+gas.liquidosmium=Special Gaseous Liquid Osmium
+gas.ethene=Special Gaseous Ethylene
+gas.sodium=Special Gaseous Sodium
+gas.brine=Special Gaseous Gaseous Brine
+gas.deuterium=Special Gaseous Deuterium
+gas.tritium=Special Gaseous Tritium
+gas.lithium=Special Gaseous Lithium
+gas.fusionfuel=Special Gaseous D-T Fuel
+gas.iron=Special Gaseous Iron Slurry
+gas.gold=Special Gaseous Gold Slurry
+gas.osmium=Special Gaseous Osmium Slurry
+gas.copper=Special Gaseous Copper Slurry
+gas.tin=Special Gaseous Tin Slurry
+gas.silver=Special Gaseous Silver Slurry
+gas.obsidian=Special Gaseous Obsidian Slurry
+gas.lead=Special Gaseous Lead Slurry
+gas.cleanIron=Special Gaseous Clean Iron Slurry
+gas.cleanGold=Special Gaseous Clean Gold Slurry
+gas.cleanOsmium=Special Gaseous Clean Osmium Slurry
+gas.cleanCopper=Special Gaseous Clean Copper Slurry
+gas.cleanTin=Special Gaseous Clean Tin Slurry
+gas.cleanSilver=Special Gaseous Clean Silver Slurry
+gas.cleanObsidian=Special Gaseous Clean Obsidian Slurry
+gas.cleanLead=Special Gaseous Clean Lead Slurry
+gas.fuel=Special Gaseous Vaporized Fuel
+gas.oil=Special Gaseous Vaporized Oil
+
+tile.fusion_reactor_io.name=Event Horizon Ring IO
+tile.fusion_reactor_controller.name=Event Horizon Ring Controller
+tile.fusion_reactor_controller.config.storage.energy=Bio Storage
+tile.fusion_reactor_controller.config.storage.matter=Matter Storage
+tile.fusion_reactor_controller.config.output.energy=Bio Output
+tile.fusion_reactor_controller.config.drain.matter=Matter Drain
+tile.fusion_reactor_controller.config.distance.anomaly=Max Anomaly Distance
+tile.fusion_reactor_controller.config.check.delay=Structure Check Delay
+tile.fusion_reactor_controller.details=Main Controller for Event Horizon Ring
+tile.fusion_reactor_coil.name=Event Horizon Ring Coil
+tile.fusion_reactor_coil.details=Used to confine the Plasma in Event Horizon Ring
+gui.tooltip.slot.energy=FE Energy (Other Machines) / Bio Signal (Event Horizon Ring)
+gui.fusion_reactor.name=Event Horizon Ring
+guide.entry.fusion_reactor.name=Event Horizon Ring
+
+tile.advanced_launch_pad.powered.rocket.desc=Used to launch Tier 11 - 12 Electric Rocket. Place it in a 5x5 square
+item.item_tier10_electric_rocket.t10Rocket.name=Tier 11 Electric Rocket
+schematic.rocket.electric.t10.name=Tier 11 Electric Rocket
+schematic.tier10.electric.rocket.name=Tier 11 Electric Rocket
+entity.extraplanets.EntityTier10ElectricRocket.name=Tier 11 Electric Rocket
+
+jei.ae2enhanced.category.blackhole=Starfield Crafting
+chat.ae2enhanced.check.recipes.blackhole_ok=Starfield recipes: %d
+chat.ae2enhanced.check.recipes.blackhole_empty=Starfield recipe registry is empty (possibly removed by CraftTweaker)
+item.ae2enhanced.differential_form_stabilizer.tooltip=§e§lDifferential Form Stabilizer §7\nStabilizes the differential geometric structure of spacetime,\npreventing catastrophic manifold degeneration.\n§8Sufficient to stabilize the metric variations caused by the starfield.\n§b§l"Form without boundary, stable without limit"\n§7Right-click a Micro Singularity to feed: §e+2400s §7lifetime

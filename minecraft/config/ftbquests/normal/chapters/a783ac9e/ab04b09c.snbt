@@ -1,0 +1,22 @@
+{
+	title: "钓鱼科技",
+	x: -2.0d,
+	y: 2.5d,
+	text: [
+		"能自动化大量产出海产品的机器",
+		"有利于量产生鱼制造明胶"
+	],
+	dependencies: [
+		"5d27e666"
+	],
+	tasks: [{
+		uid: "10ea755b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "industrialforegoing:water_resources_collector"
+		}]
+	}]
+}

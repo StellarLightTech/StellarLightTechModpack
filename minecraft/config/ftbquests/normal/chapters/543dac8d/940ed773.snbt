@@ -1,0 +1,23 @@
+{
+	x: 1.5d,
+	y: 5.5d,
+	text: [
+		"PCB板还要再加工一次，普通的那块不能直接用。"
+	],
+	dependencies: [
+		"95333d53",
+		"99cf2800"
+	],
+	tasks: [{
+		uid: "49c5775f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:pcb_plus_board"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

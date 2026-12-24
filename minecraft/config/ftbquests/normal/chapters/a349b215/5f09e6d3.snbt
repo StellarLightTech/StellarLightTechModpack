@@ -1,0 +1,52 @@
+{
+	title: "最终底线",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stellarlightresurrection:deadline_enchanter"
+	},
+	x: 0.5d,
+	y: -4.0d,
+	text: [
+		"通过死线附魔器的力量",
+		"可以让你的盔甲附上死线的魔力——盔甲总会保持耐久在0之上而不会被破坏",
+		"(死线附魔器可以附魔被普通附魔台允许的有限耐久装备)",
+		"(此外，天空金属镐是唯一的可以被附魔死线的工具)"
+	],
+	dependencies: [
+		"be97b2ae"
+	],
+	tasks: [{
+		uid: "ac564207",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:deadline_enchanter"
+		}]
+	},
+	{
+		uid: "af06726b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "c9236835",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		},
+		count: 32
+	}]
+}

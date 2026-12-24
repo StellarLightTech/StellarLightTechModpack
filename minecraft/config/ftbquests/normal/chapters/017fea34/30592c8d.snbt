@@ -1,0 +1,33 @@
+{
+	title: "异星开采",
+	x: 8.5d,
+	y: -10.0d,
+	description: "第三类矿机",
+	text: [
+		"这类多方块机器需要用多方块构建器搭建",
+		"这是一种能自动化开采外星矿物的机器"
+	],
+	dependencies: [
+		"091805df"
+	],
+	tasks: [{
+		uid: "815e9588",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:lazer_ore"
+		}]
+	},
+	{
+		uid: "9ca3380d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:martix_singularity"
+		}]
+	}]
+}

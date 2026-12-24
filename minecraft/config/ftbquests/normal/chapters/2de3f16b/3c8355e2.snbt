@@ -1,0 +1,17 @@
+{
+	title: "更好的硬塑料",
+	x: 5.5d,
+	y: -1.5d,
+	text: [
+		"环氧树脂有点不满足需求了",
+		"于是你想到了这种塑料"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "c2cf307f",
+		type: "checkmark",
+		title: "聚苯咪醚挫"
+	}]
+}

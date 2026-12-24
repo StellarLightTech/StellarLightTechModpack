@@ -1,0 +1,22 @@
+{
+	x: 2.5d,
+	y: 5.5d,
+	text: [
+		"这里用零点尘块，不是零点尘小块。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "236d105d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:zero_dust_ore"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

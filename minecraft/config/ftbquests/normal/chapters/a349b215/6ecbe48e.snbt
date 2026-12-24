@@ -1,0 +1,20 @@
+{
+	x: 10.0d,
+	y: -9.0d,
+	text: [
+		"一切科技的核心——电路板，都需要它"
+	],
+	dependencies: [
+		"b5f9aaa7"
+	],
+	tasks: [{
+		uid: "936c893b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:circuit_board_substrate"
+		}]
+	}]
+}

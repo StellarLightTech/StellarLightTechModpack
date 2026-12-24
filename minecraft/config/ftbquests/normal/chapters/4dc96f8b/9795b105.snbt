@@ -1,0 +1,22 @@
+{
+	x: -1.5d,
+	y: 5.5d,
+	text: [
+		"这是彩虹钢，不是前面那种彩虹铁。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "2e480a30",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:rainbow_metal_super"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

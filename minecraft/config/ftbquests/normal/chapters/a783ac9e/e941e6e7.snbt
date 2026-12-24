@@ -1,0 +1,26 @@
+{
+	title: "石化科技",
+	x: 11.0d,
+	y: -2.5d,
+	text: [
+		"给石油裂解机装上线圈",
+		"就能开始石化工程获得各种烃了",
+		"当然了，温度越高，裂化越快"
+	],
+	dependencies: [
+		"5b3060b0"
+	],
+	tasks: [{
+		uid: "c14c2fdb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:stoneoil"
+			}
+		}]
+	}]
+}

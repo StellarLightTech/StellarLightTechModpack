@@ -1,0 +1,23 @@
+{
+	title: "虚无生物工程",
+	x: -8.5d,
+	y: -4.0d,
+	text: [
+		"湿件基板、温控部件和蛋白培养液分开做。",
+		"前面的生物工业还没结束，只是换了一批原料。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "4034fc2c",
+		type: "checkmark",
+		title: "虚无生物工程",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:book"
+		}
+	}]
+}

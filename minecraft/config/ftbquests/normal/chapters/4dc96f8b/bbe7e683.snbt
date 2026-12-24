@@ -1,0 +1,23 @@
+{
+	x: 8.5d,
+	y: 0.5d,
+	text: [
+		"这个仍在普通装配线里做，别和旁边的抑制器放错机器。"
+	],
+	dependencies: [
+		"2fc64a2b",
+		"f3269a19"
+	],
+	tasks: [{
+		uid: "282c7a29",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:special_constrainer"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

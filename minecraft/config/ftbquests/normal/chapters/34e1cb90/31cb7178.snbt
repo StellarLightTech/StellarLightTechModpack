@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 4.0d,
+	text: [
+		"测试基石模块很吃钐，别只做一两锭。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "8da4cb86",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:samarium_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

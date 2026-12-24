@@ -1,0 +1,12 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "forge:fluid",
+    "custom": {
+      "fluid": "deposited_nanocarbon_fluid"
+    }
+  },
+  "variants": {
+    "normal": [{}]
+  }
+}

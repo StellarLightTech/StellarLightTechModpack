@@ -1,0 +1,22 @@
+{
+	x: -6.0d,
+	y: 0.0d,
+	text: [
+		"先结晶出粗凯夫拉纤维，再做成板。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "c38c2346",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:kevlar_plate"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

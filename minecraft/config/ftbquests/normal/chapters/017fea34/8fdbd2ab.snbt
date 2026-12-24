@@ -1,0 +1,38 @@
+{
+	title: "制备氨气",
+	x: 0.0d,
+	y: -0.5d,
+	text: [
+		"氮气加氢气在化学反应器制备氨气 "
+	],
+	dependencies: [
+		"4f8513da"
+	],
+	tasks: [{
+		uid: "0d143403",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:chemical_reactor_idle"
+		}]
+	},
+	{
+		uid: "1c88c676",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "ammonia",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

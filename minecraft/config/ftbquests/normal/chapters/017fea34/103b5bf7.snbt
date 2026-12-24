@@ -1,0 +1,25 @@
+{
+	title: "钛铂钒合金",
+	x: 19.5d,
+	y: 1.5d,
+	text: [
+		"将钒放入打粉机制作成钒粉后",
+		"加入钛和铂丢入高炉熔炼成钛铂钒合金",
+		"这是一种常用的稀有金属材料",
+		"也具有不错的耐热性能",
+		"需要3200度熔炼，耐热能力为3950度"
+	],
+	dependencies: [
+		"e78c4c6a"
+	],
+	tasks: [{
+		uid: "370cba6b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:titanium_platinum_vanadium_alloy_ingot"
+		}]
+	}]
+}

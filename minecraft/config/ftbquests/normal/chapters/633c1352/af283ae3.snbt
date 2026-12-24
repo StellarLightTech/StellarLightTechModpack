@@ -1,0 +1,33 @@
+{
+	x: 4.0d,
+	y: -2.5d,
+	description: "懒人挖矿法",
+	text: [
+		"能够将矿物从虚空带上来的宝石也源自于星辉，",
+		"请注意，虚空矿机的耗电量也被大幅度提升，请确保你有足够的电量"
+	],
+	dependencies: [
+		"838252cc"
+	],
+	tasks: [{
+		uid: "221a923e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:litherite_crystal"
+		}]
+	}],
+	rewards: [{
+		uid: "238d16c2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:tool_multiblock_assembler"
+		}
+	}]
+}

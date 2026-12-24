@@ -1,0 +1,45 @@
+{
+	title: "工程师入门",
+	x: 4.5d,
+	y: -6.0d,
+	description: "沉浸的开端",
+	text: [
+		"沉浸科技同样是科技线不可缺少的部分，",
+		"从防腐木开始你的沉浸之旅吧"
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "1a9b1625",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:tool"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "7b6d5a3d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:wooden_device0",
+			Damage: 2s
+		}]
+	}],
+	rewards: [{
+		uid: "ba8fa399",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:metal"
+		},
+		count: 10
+	}]
+}

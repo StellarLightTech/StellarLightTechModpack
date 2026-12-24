@@ -1,0 +1,18 @@
+{
+	title: "木头有了再来点石头",
+	x: -2.5d,
+	y: -1.5d,
+	dependencies: [
+		"da5a292b"
+	],
+	tasks: [{
+		uid: "9a27a01d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:cobblestone"
+		}]
+	}]
+}

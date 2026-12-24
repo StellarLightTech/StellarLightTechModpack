@@ -1,0 +1,19 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	dependencies: [
+		"4fc1bfa9"
+	],
+	tasks: [{
+		uid: "70aeac23",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:relativistic_cable"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "星能胶体温差激发仪",
+	x: 3.0d,
+	y: 6.5d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "9294be2a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:nvmaker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	x: 4.0d,
+	y: -12.0d,
+	dependencies: [
+		"8b568150"
+	],
+	tasks: [{
+		uid: "6732db27",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 13s
+		}]
+	}]
+}

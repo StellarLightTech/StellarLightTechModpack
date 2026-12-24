@@ -1,0 +1,33 @@
+{
+	title: "非酋的援助",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:ender_pearl"
+	},
+	x: -0.5d,
+	y: -2.5d,
+	text: [
+		"不会真的不掉把"
+	],
+	dependencies: [
+		"64bf62de"
+	],
+	tasks: [{
+		uid: "a43c32e8",
+		type: "kill",
+		entity: "minecraft:enderman",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "86ebb165",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_pearl"
+		}
+	}]
+}

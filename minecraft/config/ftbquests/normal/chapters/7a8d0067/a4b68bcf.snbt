@@ -1,0 +1,25 @@
+{
+	x: 2.0d,
+	y: 2.5d,
+	text: [
+		"恒星物质部件做好以后再来装活塞。",
+		"这一步还要8000mB超时空金属覆盖涂料。"
+	],
+	dependencies: [
+		"54ec3480",
+		"2889aba5",
+		"eaa57776"
+	],
+	tasks: [{
+		uid: "deeb6492",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:stellar_piston"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

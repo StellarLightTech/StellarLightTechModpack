@@ -1,0 +1,68 @@
+{
+	title: "怪物深度学习模拟",
+	x: 1.0d,
+	y: -6.0d,
+	text: [
+		"但是深度模拟会帮你一把"
+	],
+	dependencies: [
+		"775367fb"
+	],
+	tasks: [{
+		uid: "f60c42ae",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:data_model_blank"
+		}]
+	},
+	{
+		uid: "201d449f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:simulation_chamber"
+		}]
+	},
+	{
+		uid: "3665c557",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:deep_learner"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d8f877be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:extraction_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "ea63e9ff",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:data_model_wither",
+			tag: {
+				tier: 4
+			}
+		}
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: -2.5d,
+	y: -1.0d,
+	text: [
+		"这包的热泵配方在502粘合工厂，不是在拉多X那台。"
+	],
+	dependencies: [
+		"a45081eb"
+	],
+	tasks: [{
+		uid: "140175f6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:hyper_pressure_blazing_rock_heat_pump"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

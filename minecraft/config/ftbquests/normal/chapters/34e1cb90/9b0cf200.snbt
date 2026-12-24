@@ -1,0 +1,24 @@
+{
+	title: "七阶火箭引擎",
+	x: -2.5d,
+	y: -1.0d,
+	text: [
+		"这里要七阶火箭引擎，不是七阶重装防护板。",
+		"时序电路一次要8个。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "0355b686",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "extraplanets:tier7_items"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

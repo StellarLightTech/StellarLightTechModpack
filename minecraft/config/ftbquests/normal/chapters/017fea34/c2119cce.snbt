@@ -1,0 +1,50 @@
+{
+	title: "化学反应与保护气",
+	x: 19.5d,
+	y: -12.0d,
+	description: "升温固液混合反应",
+	text: [
+		"一种可以满足化学反应的固液混合反应锻炉",
+		"可以生成一些化学反应釜不能进行的反应",
+		"并且可以输入保护气保护以进行一些极端的反应",
+		"目前在只有高级机械外壳能量产之前你决定先制作这种粗制的化学反应锻炉"
+	],
+	dependencies: [
+		"491baa0f",
+		"103b5bf7"
+	],
+	tasks: [{
+		uid: "dc1b9d9a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:lowmetalforge"
+			}
+		}]
+	},
+	{
+		uid: "83af9d2b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:resource",
+			Damage: 13s
+		}]
+	},
+	{
+		uid: "95cf6acd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:low_metals_forge_coil"
+		}]
+	}]
+}

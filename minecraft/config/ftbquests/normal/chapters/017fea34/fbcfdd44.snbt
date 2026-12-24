@@ -1,0 +1,26 @@
+{
+	title: "高级合金高炉",
+	x: 4.0d,
+	y: -9.0d,
+	description: "二级合金工业",
+	text: [
+		"高级合金高炉升温更快，热量丢失更少",
+		"并且拥有3900度的最大温度上限"
+	],
+	dependencies: [
+		"491baa0f"
+	],
+	tasks: [{
+		uid: "55520bb0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:alloyforgehigh"
+			}
+		}]
+	}]
+}

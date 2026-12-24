@@ -1,0 +1,33 @@
+{
+	title: "淀粉酶水解实验",
+	x: 1.5d,
+	y: 2.5d,
+	text: [
+		"UU物质在星辉科技设定为功能奇特的紫色淀粉",
+		"所以要用淀粉酶水解一下来做电路板"
+	],
+	dependencies: [
+		"e67c4d55",
+		"cb1bb3b5"
+	],
+	tasks: [{
+		uid: "7db6750f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {
+					AS_Amulet_HolderLeast: -6719911812498273937L,
+					AS_Amulet_HolderMost: 4082814106897954704L
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "enzyme_uu",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

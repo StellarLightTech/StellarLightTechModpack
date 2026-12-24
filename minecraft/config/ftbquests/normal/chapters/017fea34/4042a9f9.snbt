@@ -1,0 +1,27 @@
+{
+	x: 6.0d,
+	y: 2.5d,
+	text: [
+		"用硫酸溶解钒矿石得到硫酸氧钒"
+	],
+	dependencies: [
+		"a2406f72"
+	],
+	tasks: [{
+		uid: "57ea1ffa",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "vanadyl_sulfate",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

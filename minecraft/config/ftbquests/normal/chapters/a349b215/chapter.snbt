@@ -1,0 +1,13 @@
+{
+	title: "第二阶段——工业时代(C1)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "ic2:crafting",
+		Damage: 1s
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

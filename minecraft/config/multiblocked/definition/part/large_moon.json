@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "location": "stellarlight:large_moon",
+  "traits": {},
+  "properties": {
+    "rotationState": "NONE",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.0,
+    "explosionResistance": 10.0,
+    "harvestLevel": 10000,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "isBackLayer": true,
+        "isAddBlend": false,
+        "renderRange": 32,
+        "texture": "multiblocked:moon",
+        "isShader": true,
+        "scale": 24.0,
+        "light": 15,
+        "type": "tparticle"
+      }
+    },
+    "idle": {
+      "parent": "unformed"
+    },
+    "working": {
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "canShared": false
+}

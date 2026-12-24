@@ -1,0 +1,58 @@
+{
+	title: "中子收集器",
+	x: 8.5d,
+	y: 4.5d,
+	text: [
+		"从宇宙中收集一点中子吧",
+		"这是一种由纯中子组成，密度却和普通金属差不多重的物质",
+		"那么超重的中子材料去哪里了呢?",
+		"玩到C6就知道了"
+	],
+	tasks: [{
+		uid: "b89a6ec3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:super_parallel_neutron_collector"
+			}
+		}]
+	},
+	{
+		uid: "0f9df1b1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "avaritia:resource",
+			Damage: 4s
+		}],
+		count: 64L
+	},
+	{
+		uid: "ee5a43ac",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:blockfactorycontroller"
+		}]
+	}],
+	rewards: [{
+		uid: "74986707",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "avaritia:resource",
+			Damage: 4s
+		},
+		count: 64
+	}]
+}

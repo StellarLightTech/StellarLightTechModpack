@@ -1,0 +1,24 @@
+{
+	x: 2.0d,
+	y: 2.5d,
+	text: [
+		"零度反常只是核心，还要冷却器和零点尘块。",
+		"在奇迹装配线里组装。"
+	],
+	dependencies: [
+		"53f56549",
+		"4b0d3731"
+	],
+	tasks: [{
+		uid: "87b72e47",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:absolute_zero_cooler"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,42 @@
+{
+	x: 10.0d,
+	y: -5.0d,
+	shape: "square",
+	description: "另一个空缺",
+	text: [
+		"除了机械外壳，电路板也是较为复杂的前期科技物品，",
+		"为此你需要建造电路厂来完成所有电路板的工艺"
+	],
+	dependencies: [
+		"2e7e634a",
+		"6ecbe48e",
+		"48a5bc32",
+		"a7c86462",
+		"71543f69",
+		"671cfea2",
+		"d430cf4f"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "02e41c69",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:crafting",
+			Damage: 1s
+		}]
+	}],
+	rewards: [{
+		uid: "32fb94f4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_block"
+		},
+		count: 20
+	}]
+}

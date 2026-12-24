@@ -1,0 +1,22 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	text: [
+		"这是模块，还没装成电路。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "ff94350f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:doped_ruby_processing_module"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

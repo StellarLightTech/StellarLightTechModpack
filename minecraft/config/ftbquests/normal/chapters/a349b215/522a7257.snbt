@@ -1,0 +1,18 @@
+{
+	x: 0.5d,
+	y: -9.0d,
+	dependencies: [
+		"be97b2ae",
+		"b5f9aaa7"
+	],
+	tasks: [{
+		uid: "6ba40da1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:starlightmachineshell"
+		}]
+	}]
+}

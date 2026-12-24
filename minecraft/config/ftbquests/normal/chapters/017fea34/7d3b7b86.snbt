@@ -1,0 +1,60 @@
+{
+	title: "下界合金",
+	x: 5.5d,
+	y: -3.5d,
+	text: [
+		"加入铂以制造成下界合金"
+	],
+	dependencies: [
+		"0c5b5c36"
+	],
+	tasks: [{
+		uid: "9f385a8a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:netherite_scrap"
+		}]
+	},
+	{
+		uid: "ce5237f9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_brick"
+		}]
+	},
+	{
+		uid: "879b9949",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "ingotPlatinum",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any ingotPlatinum"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "43e4edaf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:netherite_ingot"
+		}
+	}]
+}

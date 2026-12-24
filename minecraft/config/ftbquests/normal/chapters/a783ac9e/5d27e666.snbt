@@ -1,0 +1,28 @@
+{
+	title: "生物胶体",
+	x: -1.0d,
+	y: 1.5d,
+	text: [
+		"把生鱼或者猪肉放入小制造机里面获得明胶"
+	],
+	tasks: [{
+		uid: "318ea25f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:manufactory_idle"
+		}]
+	},
+	{
+		uid: "bcb38cd9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:gelatin"
+		}]
+	}]
+}

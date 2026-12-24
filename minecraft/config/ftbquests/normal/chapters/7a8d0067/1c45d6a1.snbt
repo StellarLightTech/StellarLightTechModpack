@@ -1,0 +1,24 @@
+{
+	x: -0.5d,
+	y: 2.5d,
+	text: [
+		"相对论线缆、时空板和触手铜这些材料，送进涂层组装一体机。",
+		"还要500mB无损声子传输介质。"
+	],
+	dependencies: [
+		"4fc1bfa9",
+		"2ed1347f"
+	],
+	tasks: [{
+		uid: "d2ec57f9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:relativistic_heat_capacitor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

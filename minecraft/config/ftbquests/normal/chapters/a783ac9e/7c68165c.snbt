@@ -1,0 +1,15 @@
+{
+	x: 3.5d,
+	y: 2.5d,
+	tasks: [{
+		uid: "9b85df77",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:te",
+			Damage: 42s
+		}]
+	}]
+}

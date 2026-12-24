@@ -1,0 +1,22 @@
+{
+	x: -4.0d,
+	y: -2.0d,
+	text: [
+		"稳定核心和始源流体都要虚化月，留一点别全用完。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "8096d54a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:ethereal_lunar_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

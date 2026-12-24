@@ -1,0 +1,17 @@
+{
+	x: -0.5d,
+	y: 3.5d,
+	dependencies: [
+		"2d7e53f0"
+	],
+	tasks: [{
+		uid: "3721aad6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bio_fiber"
+		}]
+	}]
+}

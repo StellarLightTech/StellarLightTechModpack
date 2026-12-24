@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: -2.5d,
+	text: [
+		"给磁性时钟灌注5000mB铯原子钟计时流体，做成永恒时钟。"
+	],
+	dependencies: [
+		"3102af98",
+		"a8d0f85e"
+	],
+	tasks: [{
+		uid: "b4d2f35f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:forever_clock"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	x: 4.5d,
+	y: -1.5d,
+	text: [
+		"王水和熔融金进化学反应釜-II。",
+		"副产的一氧化氮也要接出去。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "c1a106ce",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "gold_solution",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

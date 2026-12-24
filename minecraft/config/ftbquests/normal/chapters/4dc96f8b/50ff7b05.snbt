@@ -1,0 +1,22 @@
+{
+	x: -3.5d,
+	y: 4.0d,
+	text: [
+		"硅岩最后还要进熔炉，出来的才是精硅岩锭。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "d22f79d5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:naquadah_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

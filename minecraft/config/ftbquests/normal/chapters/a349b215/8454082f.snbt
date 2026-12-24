@@ -1,0 +1,15 @@
+{
+	x: 9.5d,
+	y: -0.5d,
+	tasks: [{
+		uid: "dd45924c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:part",
+			Damage: 4s
+		}]
+	}]
+}

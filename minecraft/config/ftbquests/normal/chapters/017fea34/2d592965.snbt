@@ -1,0 +1,28 @@
+{
+	title: "溶解辉钼矿",
+	x: -1.0d,
+	y: 0.5d,
+	text: [
+		"用星能液溶解辉钼碎块得到硫酸氧钒"
+	],
+	dependencies: [
+		"f21c08b5"
+	],
+	tasks: [{
+		uid: "d8c91caa",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "molybdenum_concentrate_slurry",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

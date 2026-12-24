@@ -1,0 +1,23 @@
+{
+	title: "先查供电",
+	x: -8.5d,
+	y: -1.0d,
+	text: [
+		"电路加工厂本身耗电不高，真正卡电的是上游部件。",
+		"装配线的供电和缓存都够了，再开大单。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "fc5f0fa0",
+		type: "checkmark",
+		title: "先查供电",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_torch"
+		}
+	}]
+}

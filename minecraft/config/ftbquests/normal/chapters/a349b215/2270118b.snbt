@@ -1,0 +1,45 @@
+{
+	title: "一级矿物采掘器",
+	x: 4.5d,
+	y: -2.5d,
+	description: "虚空的馈赠",
+	text: [
+		"在有一定发电量基础后，你可以开始着手制造矿机了，",
+		"这是不错的懒人挖矿选择"
+	],
+	dependencies: [
+		"af283ae3"
+	],
+	tasks: [{
+		uid: "cefdf6b6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_ore_miner_cont_1"
+		}]
+	},
+	{
+		uid: "89385aca",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:structure_frame_1"
+		}],
+		count: 24L
+	}],
+	rewards: [{
+		uid: "06e6c02b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:litherite_crystal"
+		},
+		count: 10
+	}]
+}

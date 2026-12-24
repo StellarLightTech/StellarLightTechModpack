@@ -1,0 +1,4570 @@
+{
+  "name": "lazerore",
+  "progressTexture": "multiblocked:textures/gui/progress_bar_arrow.png",
+  "fuelTexture": "multiblocked:textures/gui/progress_bar_fuel.png",
+  "recipes": [
+    {
+      "uid": "5a32cfe4-eaf1-42ab-9f86-04126a05c353",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 160000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 11
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "a2ad9e92-c8a1-4f7d-ac84-03b993479fca",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 1280000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 8
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "165589b6-29fe-4a4a-a7f6-bf85f7c91052",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 80000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 12
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "b14ec34b-d0bb-4fac-a31e-a8d66fc75735",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 320000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 10
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "4b609a7e-6ba0-495a-aedf-8b6b914217f9",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 5000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "uid": "83e024b8-4635-4073-b6ae-a4395a2c18d2",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 40000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 13
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "173a9615-7359-4974-882a-aefcc978b440",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 10240000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 5
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "16a06b47-a387-48ba-bf13-69ace2618936",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ],
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 163840000
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:pluto\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:eris\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:8s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:9s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 6,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:6,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb\",Count:1,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb_glowstone_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb_magma_rock\",Count:32,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:pluto_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:eris_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:kepler_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:sirius_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "7e49aa8d-1f9f-4fd7-9562-79fb2585c743",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:pluto\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:eris\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:8s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:9s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 6,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:6,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 81920000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 2
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:pluto_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:eris_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:kepler_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "154fc7bb-d788-4ecf-a69c-aa4096602b3e",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 2560000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 7
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "a52f5ab6-8edf-4dd0-8d4b-edc415ce2bf3",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 10000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 15
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "07431676-39f2-4600-8a6f-09ea18bb8586",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 640000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 9
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "956737e2-df6b-4eec-a0fe-00574e0c97e9",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 18,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:pluto\",Count:18,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 20480000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 4
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:pluto_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "59f9a4dc-33f1-4fb1-aecb-abbfadee7d7a",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:pluto\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:eris\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 40960000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 3
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:pluto_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:eris_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "073dbfd2-dd5e-40c3-8317-0c2b7bd1675a",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ],
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 327680000
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:neptune\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:pluto\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:eris\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:8s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:8,Damage:9s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 6,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:kepler22b\",Count:6,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.6,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb\",Count:1,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb_glowstone_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:siriusb_magma_rock\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:blackium_ore\",Count:1,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraadventure:hawkingium_ore\",Count:1,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:neptune_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:pluto_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:eris_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:kepler_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:sirius_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:black_hole_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "a36a80f6-ee53-4960-9e89-f819075e70d1",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 20000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 14
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "5ab8882f-10c5-45dc-b3d2-ce5a892d6fa9",
+      "duration": 600,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 64,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:stone\",Count:64,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:iron_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"minecraft:gold_ore\",Count:16,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:ancient_debris\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftcore:meteoric_iron_raw\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:mars\",Count:8,Damage:2s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 32,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:32,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:vanadium_venus_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:venus\",Count:8,Damage:13s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:item_basic_asteroids\",Count:8,Damage:4s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:10s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:mercury\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:ceres\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stellarlightresurrection:enriched_naquadah_ore\",Count:8,Damage:0s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:jupiter\",Count:8,Damage:11s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:saturn\",Count:8,Damage:6s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:3s}"
+              ]
+            }
+          },
+          {
+            "chance": 0.5,
+            "content": {
+              "amount": 8,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"extraplanets:uranus\",Count:8,Damage:7s}"
+              ]
+            }
+          },
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 16,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"thermalfoundation:ore\",Count:16,Damage:6s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 5120000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:general_module",
+              "meta": 0
+            },
+            "count": 6
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:special_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:moon_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mars_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:venus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:asteroid_belt_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:mercury_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:ceres_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:jupiter_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:saturn_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        },
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "contenttweaker:uranus_module",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

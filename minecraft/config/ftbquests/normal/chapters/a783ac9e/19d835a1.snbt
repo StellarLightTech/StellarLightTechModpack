@@ -1,0 +1,31 @@
+{
+	title: "粉碎钻石",
+	x: -3.0d,
+	y: -3.0d,
+	text: [
+		"将钻石打成粉",
+		"无论是制作合金还是研磨液都有用途"
+	],
+	dependencies: [
+		"c0b34a51"
+	],
+	tasks: [{
+		uid: "5c97722b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "dustDiamond",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any dustDiamond"
+				}
+			}
+		}]
+	}]
+}

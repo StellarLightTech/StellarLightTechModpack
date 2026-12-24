@@ -1,0 +1,23 @@
+{
+	x: -4.5d,
+	y: 2.5d,
+	text: [
+		"敌托邦锭还得做成芯片。",
+		"天堂之星电容和富集硅岩合金继续备货。"
+	],
+	dependencies: [
+		"cae6eeed"
+	],
+	tasks: [{
+		uid: "56981f48",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:dystopia_chip"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

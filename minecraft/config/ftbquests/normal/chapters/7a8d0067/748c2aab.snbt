@@ -1,0 +1,23 @@
+{
+	title: "别只看物品栏",
+	x: -8.0d,
+	y: -1.5d,
+	text: [
+		"涂层组装一体机还要指定流体。",
+		"奇迹装配线查主机和Bio，粘合工厂查胶水仓。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "e657d3b7",
+		type: "checkmark",
+		title: "别只看物品栏",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_torch"
+		}
+	}]
+}

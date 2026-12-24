@@ -1,0 +1,19 @@
+{
+	x: -6.0d,
+	y: 4.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "1b9d1e63",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:enriched_silicate_naquadah_alloy"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

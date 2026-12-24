@@ -1,0 +1,18 @@
+{
+	x: 0.0d,
+	y: -10.0d,
+	dependencies: [
+		"9b570cd4",
+		"4d6207c9"
+	],
+	tasks: [{
+		uid: "c5663485",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_ore_miner_cont_4"
+		}]
+	}]
+}

@@ -1,0 +1,12 @@
+{
+	title: "第十阶段——夸克时代(C9)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stlpigmod:original_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,15 @@
+{
+	x: 7.0d,
+	y: -0.5d,
+	tasks: [{
+		uid: "32654128",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thaumcraft:plate",
+			Damage: 1s
+		}]
+	}]
+}

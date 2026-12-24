@@ -1,0 +1,14 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	tasks: [{
+		uid: "76600f90",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:nitrogen_collector_dense"
+		}]
+	}]
+}

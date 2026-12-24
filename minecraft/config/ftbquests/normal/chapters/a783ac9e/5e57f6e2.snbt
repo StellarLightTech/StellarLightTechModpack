@@ -1,0 +1,32 @@
+{
+	title: "流体通用",
+	x: 4.5d,
+	y: -1.5d,
+	text: [
+		"许多模组注册了同一类化学物质但合成有些时候不兼容？",
+		"使用这台机器将他们无损快速转换吧！"
+	],
+	tasks: [{
+		uid: "7f10a5ea",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:liquid_oredict_core"
+		}]
+	},
+	{
+		uid: "8923c3bc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:fluidtrans"
+			}
+		}]
+	}]
+}

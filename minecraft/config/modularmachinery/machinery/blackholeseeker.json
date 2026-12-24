@@ -1,0 +1,22 @@
+{
+    "registryname": "blackholeseeker",
+    "localizedname": "黑洞力场探测器",
+    "color": "222222",
+    "parts": [
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "contenttweaker:black_hole_force_probe@0"
+            ]
+        },
+		{
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "modularmachinery:blockenergyinputhatch"
+            ]
+        }
+    ]}

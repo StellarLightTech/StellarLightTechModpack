@@ -1,0 +1,17 @@
+{
+	x: -3.0d,
+	y: -4.0d,
+	dependencies: [
+		"19d835a1"
+	],
+	tasks: [{
+		uid: "8c8e09f4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:reinforcedalloy"
+		}]
+	}]
+}

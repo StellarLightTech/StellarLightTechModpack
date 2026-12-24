@@ -1,0 +1,36 @@
+{
+	x: 1.5d,
+	y: -0.5d,
+	description: "仰望夜空",
+	text: [
+		"观测星座是星辉魔法师的主要活动之一",
+		"利用望远镜，你可以观察到几个普通的星座，它们或许蕴含着某些力量",
+		"在从星图了解到星座的知识后，你可以利用望远镜将星座连接起来，得到更深的知识"
+	],
+	dependencies: [
+		"f0327618"
+	],
+	tasks: [{
+		uid: "3e3b5f4a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemhandtelescope"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d24139ba",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

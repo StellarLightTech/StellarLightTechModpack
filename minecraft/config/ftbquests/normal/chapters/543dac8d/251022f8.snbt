@@ -1,0 +1,23 @@
+{
+	x: 3.5d,
+	y: 2.5d,
+	text: [
+		"铅凝聚星电容后面还会继续升级，可以多留一些。"
+	],
+	dependencies: [
+		"ac6ff585",
+		"031800fe"
+	],
+	tasks: [{
+		uid: "4c5c3863",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:lead_condensed_star_capacitor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

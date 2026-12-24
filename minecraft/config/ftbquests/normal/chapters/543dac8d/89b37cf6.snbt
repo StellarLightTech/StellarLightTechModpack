@@ -1,0 +1,26 @@
+{
+	title: "奇点压缩机",
+	x: 0.0d,
+	y: -5.5d,
+	text: [
+		"输入动不动就是几百上千个，留足缓存。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "c96616aa",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:singularitymaker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

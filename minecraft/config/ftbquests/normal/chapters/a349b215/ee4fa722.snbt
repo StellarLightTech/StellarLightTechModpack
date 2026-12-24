@@ -1,0 +1,20 @@
+{
+	x: 9.0d,
+	y: -2.5d,
+	dependencies: [
+		"b0dd8803"
+	],
+	tasks: [{
+		uid: "035600c9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock",
+			Damage: 8s
+		}],
+		ignore_nbt: 1b
+	}]
+}

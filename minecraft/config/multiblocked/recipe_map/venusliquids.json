@@ -1,0 +1,41 @@
+{
+  "name": "venusliquids",
+  "progressTexture": "multiblocked:textures/gui/progress_bar_arrow.png",
+  "fuelTexture": "multiblocked:textures/gui/progress_bar_fuel.png",
+  "recipes": [
+    {
+      "uid": "b5b048fd-e645-4477-81c3-0f1dbaaa9efc",
+      "duration": 5,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 1,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"galacticraftplanets:spout\",Count:1,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"sulphuricacid\",Amount:7500}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "pos_y",
+          "condition": {
+            "min": 120,
+            "max": 255
+          }
+        }
+      ]
+    }
+  ]
+}

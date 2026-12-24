@@ -1,0 +1,21 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	text: [
+		"一种高效，可降解的生物塑料板",
+		"可以很好的结合某种神秘紫色淀粉来做成电路板"
+	],
+	dependencies: [
+		"2794bb9e"
+	],
+	tasks: [{
+		uid: "f1246e8a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:bio_plastic_plate"
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -5.0d,
+	y: 4.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "4167eb9d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:tentacle_copper"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

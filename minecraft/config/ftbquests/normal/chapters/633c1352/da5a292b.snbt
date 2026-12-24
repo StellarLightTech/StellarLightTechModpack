@@ -1,0 +1,30 @@
+{
+	title: "老生常谈",
+	x: -3.5d,
+	y: -1.5d,
+	text: [
+		"先来点木头把"
+	],
+	dependencies: [
+		"8ce553ed"
+	],
+	tasks: [{
+		uid: "7f114972",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "logWood",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any logWood"
+				}
+			}
+		}]
+	}]
+}

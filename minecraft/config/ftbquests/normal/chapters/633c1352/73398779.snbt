@@ -1,0 +1,21 @@
+{
+	title: "星辉一切的开始",
+	x: 0.5d,
+	y: -1.5d,
+	text: [
+		"其实一开始送了16个"
+	],
+	dependencies: [
+		"64bf62de"
+	],
+	tasks: [{
+		uid: "84f17639",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemcraftingcomponent"
+		}]
+	}]
+}

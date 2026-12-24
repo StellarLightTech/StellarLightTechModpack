@@ -1,0 +1,28 @@
+{
+	x: -4.0d,
+	y: -1.0d,
+	text: [
+		"铷蒸汽拿去做本包的玻色凝聚流体。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "b4021e45",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "rubidium_vapor",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

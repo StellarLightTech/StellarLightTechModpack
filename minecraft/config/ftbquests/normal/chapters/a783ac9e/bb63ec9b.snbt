@@ -1,0 +1,27 @@
+{
+	title: "特种矿机",
+	x: 6.5d,
+	y: 0.0d,
+	text: [
+		"使用四种西方学说认为的四大元素组成的流体",
+		"通过混合采掘出很多基础款虚空矿物采掘器不能采掘的材料",
+		"&b&lTips:注意放出来的飞扬之清风在120格以上会挥发！"
+	],
+	dependencies: [
+		"5b8cffe1",
+		"959fda00"
+	],
+	tasks: [{
+		uid: "5648d933",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:smallmixedliquidoreminer"
+			}
+		}]
+	}]
+}

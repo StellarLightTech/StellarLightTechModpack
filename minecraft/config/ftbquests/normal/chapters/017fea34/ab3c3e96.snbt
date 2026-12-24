@@ -1,0 +1,36 @@
+{
+	title: "压射工厂处理与碎片化",
+	x: -5.0d,
+	y: -2.5d,
+	text: [
+		"放盐和原矿产生四个碎片"
+	],
+	dependencies: [
+		"46684887",
+		"db9a62c5",
+		"572850b7"
+	],
+	tasks: [{
+		uid: "1a78027c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 326s
+		}]
+	}],
+	rewards: [{
+		uid: "b4934e52",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 326s
+		},
+		count: 64
+	}]
+}

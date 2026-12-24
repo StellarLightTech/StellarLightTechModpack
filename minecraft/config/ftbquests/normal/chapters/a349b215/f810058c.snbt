@@ -1,0 +1,21 @@
+{
+	title: "种植专家",
+	x: 14.5d,
+	y: -2.5d,
+	text: [
+		"手动弄橡胶太麻烦了，于是你想到用这种设备把它作为盆栽养"
+	],
+	dependencies: [
+		"5a4b332b"
+	],
+	tasks: [{
+		uid: "87a649fb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "bonsaitrees:bonsaipot"
+		}]
+	}]
+}

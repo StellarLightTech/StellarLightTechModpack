@@ -1,0 +1,52 @@
+{
+	title: "远古合金粗熔炼",
+	x: 6.5d,
+	y: -3.5d,
+	text: [
+		"整条下界合金线需要1600的高炉温度",
+		"选择合适的线圈",
+		"将远古残骸和一些配料丢入高炉熔炼",
+		"以获得下界合金碎片"
+	],
+	tasks: [{
+		uid: "b7308088",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "projecte:item.pe_fuel"
+		}]
+	},
+	{
+		uid: "90c53219",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}]
+	},
+	{
+		uid: "8c408fad",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:ancient_debris"
+		}]
+	}],
+	rewards: [{
+		uid: "0605f654",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:netherite_scrap"
+		},
+		count: 64
+	}]
+}

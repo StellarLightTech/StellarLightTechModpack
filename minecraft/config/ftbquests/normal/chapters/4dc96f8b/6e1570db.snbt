@@ -1,0 +1,24 @@
+{
+	x: -7.5d,
+	y: 3.0d,
+	text: [
+		"把衰变合金这批材料送进奇迹装配线。",
+		"不是前面那台普通装配线。"
+	],
+	dependencies: [
+		"8ef97aa5",
+		"b5649a27"
+	],
+	tasks: [{
+		uid: "51a02a40",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:decay_star"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

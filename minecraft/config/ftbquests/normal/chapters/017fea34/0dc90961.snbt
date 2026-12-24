@@ -1,0 +1,45 @@
+{
+	title: "二氟化氟产线",
+	x: 5.5d,
+	y: -2.5d,
+	text: [
+		"你需要一些氟制作二氟化氧",
+		"可以通过氟化钠得到氢氟酸然后电解获得",
+		"也可以用氟石得到氟化钙运用星能液的魔力性质分解获得",
+		"最后与氧混合得到二氟化氧"
+	],
+	tasks: [{
+		uid: "4ca5689b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "fluorine",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "1a6a0e8c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "oxygen_difluoride",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

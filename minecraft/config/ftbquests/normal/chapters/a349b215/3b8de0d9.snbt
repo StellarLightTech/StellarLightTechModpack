@@ -1,0 +1,18 @@
+{
+	title: "量产植物",
+	x: 6.5d,
+	y: -4.0d,
+	text: [
+		"而这种类型的机器可以产生源源不断的植物"
+	],
+	tasks: [{
+		uid: "54ba42c2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_botanic_miner_cont_1"
+		}]
+	}]
+}

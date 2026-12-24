@@ -1,0 +1,39 @@
+{
+	title: "制作粉碎矿物",
+	x: 1.0d,
+	y: -11.0d,
+	dependencies: [
+		"9f56ca79"
+	],
+	tasks: [{
+		uid: "f2f3c7be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:te",
+			Damage: 47s
+		}]
+	},
+	{
+		uid: "eb12bdc6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:niobium_crushed"
+		}]
+	},
+	{
+		uid: "0e0e66a7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:titanium_crushed"
+		}]
+	}]
+}

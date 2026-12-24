@@ -1,0 +1,25 @@
+{
+	title: "不锈钢制作",
+	x: -2.0d,
+	y: -4.5d,
+	text: [
+		"当然，需要2300度才能运行，选择合适的线圈材料吧",
+		"并且普通的工业合金高炉无法达到2300度",
+		"因此你需要更换成高级合金高炉",
+		"它温度更稳定，最高温度可以达到3600度",
+		"然后在高炉内将钢锭和铬锭熔炼一下就制作出不锈钢了"
+	],
+	dependencies: [
+		"eac22a1d"
+	],
+	tasks: [{
+		uid: "83837f84",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:stainless_steel"
+		}]
+	}]
+}

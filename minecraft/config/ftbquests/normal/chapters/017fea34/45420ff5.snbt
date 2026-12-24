@@ -1,0 +1,36 @@
+{
+	title: "关键机器",
+	x: -6.0d,
+	y: -3.5d,
+	text: [
+		"进行三倍以及以上矿物线所需机器"
+	],
+	dependencies: [
+		"32d8215c"
+	],
+	tasks: [{
+		uid: "97261a63",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0e567bf1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2",
+			Damage: 8s
+		}],
+		ignore_nbt: 1b
+	}]
+}

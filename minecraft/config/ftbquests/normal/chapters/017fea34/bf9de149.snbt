@@ -1,0 +1,44 @@
+{
+	title: "卫星探索",
+	x: 9.0d,
+	y: 6.5d,
+	text: [
+		"通过这种方法你可以获取研究报告：",
+		"使用卫星制造机制作卫星",
+		"使用 CNSA 工作台制造卫星发射火箭",
+		"向卫星发射火箭中放置卫星并添加燃料点击发射",
+		"放置通讯雷达，手持卫星控制秘钥右击通讯雷达，获取与卫星的链接",
+		"使用卫星控制器访问卫星。需要将卫星控制器连接电源或放置电池，放入链接后的卫星控制秘钥才能正常工作",
+		"使用卫星控制器 GUI 中的箭头按钮选择需要研究的星球",
+		"卫星控制器会向卫星发送信息并研究产出研究报告"
+	],
+	dependencies: [
+		"b0df1001"
+	],
+	tasks: [{
+		uid: "dae426bf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:item_satellite_rocket",
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "21c849b0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:satellite_basic"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

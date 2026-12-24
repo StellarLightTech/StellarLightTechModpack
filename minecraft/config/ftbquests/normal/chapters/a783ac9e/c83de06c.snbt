@@ -1,0 +1,18 @@
+{
+	x: 0.0d,
+	y: -4.0d,
+	dependencies: [
+		"97f2f84b",
+		"e02c3cae"
+	],
+	tasks: [{
+		uid: "c8e6d643",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:atomicalloy"
+		}]
+	}]
+}

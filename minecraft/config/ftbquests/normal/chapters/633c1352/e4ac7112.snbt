@@ -1,0 +1,49 @@
+{
+	title: "???",
+	x: -4.0d,
+	y: 3.5d,
+	description: "什么东西？",
+	text: [
+		"在科技包大力推崇炒菜是什么恶趣味啊！什么我也是cuisine批，那没事了"
+	],
+	dependencies: [
+		"8ce553ed",
+		"f084d9c4",
+		"6d1b1507",
+		"f15c3d0b"
+	],
+	tasks: [{
+		uid: "98acc2c9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cuisine:wok"
+		}]
+	},
+	{
+		uid: "2d5297bf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cuisine:iron_spatula"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a8ef4975",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cuisine:spice_bottle"
+		},
+		count: 32
+	}]
+}

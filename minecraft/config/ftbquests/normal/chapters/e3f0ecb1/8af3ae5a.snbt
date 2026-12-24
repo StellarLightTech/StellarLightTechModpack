@@ -1,0 +1,29 @@
+{
+	title: "星辉之终",
+	x: 0.0d,
+	y: 5.0d,
+	description: "漫长的旅途",
+	text: [
+		"在星界站在紫罗兰塔核心的上方",
+		"手持对应的水晶石右键激发仪式祭坛",
+		"这会使你获得大约三百个星能力节点",
+		"把它们点满——这是星辉科技最终的目标"
+	],
+	dependencies: [
+		"e8977997",
+		"e4708194"
+	],
+	tasks: [{
+		uid: "ae8ab071",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemjournal"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

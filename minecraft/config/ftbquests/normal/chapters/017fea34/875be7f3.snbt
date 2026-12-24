@@ -1,0 +1,68 @@
+{
+	title: "基岩材料",
+	x: 3.5d,
+	y: -0.5d,
+	text: [
+		"基岩是一种性质很好的材料",
+		"将基岩碎块注入熔岩得到基岩胚",
+		"将基岩胚使用氧化铝还原",
+		"可以得到精基岩流体"
+	],
+	dependencies: [
+		"2b2e838b"
+	],
+	tasks: [{
+		uid: "cb759694",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:infuser_idle"
+		}]
+	},
+	{
+		uid: "16eda2ae",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlightresurrection:raw_bedrockium"
+		}]
+	},
+	{
+		uid: "6d0bf35d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "alumina",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "80c400f3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "bedrock_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	dependencies: [
+		"010eebbf",
+		"d9be117d",
+		"d83b407f",
+		"1c45d6a1",
+		"79f16cc6",
+		"a4b68bcf",
+		"97f57cfc",
+		"726cd686",
+		"ea075839"
+	],
+	tasks: [{
+		uid: "9c48ae52",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:original_circuit"
+		}]
+	}]
+}

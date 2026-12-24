@@ -1,0 +1,18 @@
+{
+	x: 1.5d,
+	y: -5.5d,
+	dependencies: [
+		"feeb4e8d"
+	],
+	tasks: [{
+		uid: "17e178e3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "avaritia:singularity",
+			Damage: 2s
+		}]
+	}]
+}

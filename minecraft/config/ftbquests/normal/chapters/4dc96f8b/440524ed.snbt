@@ -1,0 +1,23 @@
+{
+	title: "换条装配线",
+	x: -8.5d,
+	y: -3.0d,
+	text: [
+		"有些部件开始用奇迹装配线。",
+		"普通装配线还要留着，穿隧线缆和特种约束器仍在那里做。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "bbd297b2",
+		type: "checkmark",
+		title: "换条装配线",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:book"
+		}
+	}]
+}

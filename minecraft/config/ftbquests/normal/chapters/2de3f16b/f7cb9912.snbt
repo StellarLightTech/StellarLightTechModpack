@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	dependencies: [
+		"b6add46c",
+		"a3f09507",
+		"5ecd3225",
+		"5b9781be",
+		"042f4286",
+		"f13338d9",
+		"1847a27b",
+		"8bad03d3",
+		"62035abc"
+	],
+	tasks: [{
+		uid: "bb7733c4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:living_circuit"
+		}]
+	}]
+}

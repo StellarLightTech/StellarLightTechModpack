@@ -1,0 +1,42 @@
+{
+	x: -5.5d,
+	y: -2.0d,
+	description: "星辉与目标",
+	text: [
+		"stl的世界是神秘的，在此星辉魔法是万物的基础",
+		"你需要以星辉魔法为前中期的基础，",
+		"以不同的电路板为各个阶段的目标，创造属于自己的世界",
+		"除此之外，还有一个重要的阶段指标是发电量，",
+		"通过发电来完成你的最终目标吧！",
+		"&b&ltips:遇到不会的mod可以去mcmod.cn上查阅资料"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "201080ae",
+		type: "checkmark",
+		title: "发展流程",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemshiftingstar",
+			tag: {
+				astralsorcery: {}
+			}
+		}
+	}],
+	rewards: [{
+		uid: "79a4315d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomsandore"
+		},
+		count: 16
+	}]
+}

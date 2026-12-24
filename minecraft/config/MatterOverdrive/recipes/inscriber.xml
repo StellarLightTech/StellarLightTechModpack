@@ -1,0 +1,22 @@
+<recipes>
+    <!-- Isolinear Circuit Mark 1 + Gold = Isolinear Circuit Mark 2 -->
+    <recipe energy="128000" time="20">
+        <primary modid="matteroverdrive" name="isolinear_circuit" meta="0" count="1"/>
+        <secondary modid="contenttweaker" name="latex_plate" meta="0" count="1"/>
+        <output modid="matteroverdrive" name="isolinear_circuit" meta="1" count="1"/>
+    </recipe>
+
+    <!-- Isolinear Circuit Mark 2 + Diamond = Isolinear Circuit Mark 3 -->
+    <recipe energy="256000" time="20">
+        <primary modid="matteroverdrive" name="isolinear_circuit" meta="1" count="1"/>
+        <secondary modid="contenttweaker" name="teflon_plate" meta="0" count="1"/>
+        <output modid="matteroverdrive" name="isolinear_circuit" meta="2" count="1"/>
+    </recipe>
+
+    <!-- Isolinear Circuit Mark 3 + Emerald = Isolinear Circuit Mark 4 -->
+    <recipe energy="512000" time="20">
+        <primary modid="matteroverdrive" name="isolinear_circuit" meta="2" count="1"/>
+        <secondary modid="contenttweaker" name="bio_plastic_plate" meta="0" count="1"/>
+        <output modid="matteroverdrive" name="isolinear_circuit" meta="3" count="1"/>
+    </recipe>
+</recipes>

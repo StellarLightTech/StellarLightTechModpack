@@ -1,0 +1,21 @@
+{
+	x: 5.5d,
+	y: -3.0d,
+	text: [
+		"这种数据来源于虚空资源采掘机",
+		"资源采掘机会生成小于等于自己等级的资源采掘数据"
+	],
+	dependencies: [
+		"63778a89"
+	],
+	tasks: [{
+		uid: "41be1965",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:resource1"
+		}]
+	}]
+}

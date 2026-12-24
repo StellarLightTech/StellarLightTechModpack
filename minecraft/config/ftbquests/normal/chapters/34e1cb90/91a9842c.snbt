@@ -1,0 +1,23 @@
+{
+	title: "时序电路",
+	x: -8.5d,
+	y: -2.5d,
+	text: [
+		"这次会用到不少稀土和存储部件。",
+		"钐、铈、进阶PCB和AE组件先备起来。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "c012800a",
+		type: "checkmark",
+		title: "时序电路",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:book"
+		}
+	}]
+}

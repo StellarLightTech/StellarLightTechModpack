@@ -1,0 +1,21 @@
+{
+	x: -8.5d,
+	y: -2.0d,
+	text: [
+		"本包添加了温度和口渴mod "
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "4c154407",
+		type: "checkmark",
+		title: "温饱问题",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "toughasnails:thermometer"
+		}
+	}]
+}

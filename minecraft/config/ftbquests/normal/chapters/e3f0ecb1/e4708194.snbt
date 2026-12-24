@@ -1,0 +1,37 @@
+{
+	title: "终焉超限水晶石",
+	x: -1.5d,
+	y: 3.0d,
+	description: "星辉终点",
+	text: [
+		"你需要制作一块终焉座共鸣的超限水晶石",
+		"并且用星辉编码室把它的三项参数编码至最大"
+	],
+	dependencies: [
+		"5cc2e47c"
+	],
+	tasks: [{
+		uid: "28788259",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "finalastra:tuned_transcendent_crystal",
+			tag: {
+				astralsorcery: {
+					constellationName: "astralsorcery.constellation.terminus",
+					crystalProperties: {
+						collectiveCapability: 100,
+						size: 1600,
+						fract: 0,
+						purity: 100,
+						sizeOverride: -1
+					}
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"宇宙中子锚定装置再升级，用的是彩虹钢。"
+	],
+	dependencies: [
+		"9795b105",
+		"440bc7f2"
+	],
+	tasks: [{
+		uid: "0b545a68",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:rainbow_metal_anchor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

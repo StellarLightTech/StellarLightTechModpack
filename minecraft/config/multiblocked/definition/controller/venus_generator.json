@@ -1,0 +1,260 @@
+{
+  "version": 2,
+  "location": "stellarlight:venus_generator",
+  "traits": {
+    "item": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 43,
+        "y": 65,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 79,
+        "y": 83,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 115,
+        "y": 65,
+        "autoIO": false
+      }
+    ],
+    "fluid": [
+      {
+        "cIO": 1,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 26,
+        "y": 120,
+        "autoIO": false,
+        "tC": 2147483647,
+        "w": 124,
+        "h": 16,
+        "fillDir": "LEFT_TO_RIGHT"
+      }
+    ],
+    "background": "multiblocked:textures/gui/venus.png"
+  },
+  "properties": {
+    "rotationState": "ALL",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "state": {
+          "id": "contenttweaker:test_block_3",
+          "meta": 0
+        },
+        "type": "blockstate"
+      }
+    },
+    "idle": {
+      "parent": "unformed"
+    },
+    "working": {
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "venusliquids",
+  "basePattern": {
+    "structureDir": [
+      "LEFT",
+      "UP",
+      "BACK"
+    ],
+    "pattern": [
+      [
+        "         ",
+        "         ",
+        "    A    ",
+        "    A    ",
+        "    B    "
+      ],
+      [
+        "         ",
+        "    A    ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "    A    ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "    A    ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "  AACAA  ",
+        " A     A ",
+        "A       A",
+        "A   @   A",
+        "B       B"
+      ],
+      [
+        "    A    ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "    A    ",
+        "         ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "         ",
+        "    A    ",
+        "         ",
+        "         ",
+        "         "
+      ],
+      [
+        "         ",
+        "         ",
+        "    A    ",
+        "    A    ",
+        "    B    "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "avaritia:block_resource",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:venus_generator",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "nuclearcraft:tritium_lamp",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "contenttweaker:venus_module",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "minecraft:stone",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "air": {
+        "type": "air"
+      },
+      "any": {
+        "type": "any"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "-": [
+        "air"
+      ]
+    }
+  }
+}

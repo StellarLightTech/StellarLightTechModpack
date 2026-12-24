@@ -1,0 +1,133 @@
+{
+    "images":
+    {
+		
+		"buttom":
+        {
+            "image" : "mainmenu:button/bottom_background.png",
+            "posX" : -1,
+            "posY" : -24,
+            "width" : 217.6,
+            "height" : 24,
+            "alignment" : "bottom_left"
+        }
+    },
+    "buttons":
+    {
+		"singleplayer":
+        {
+            "text" : "单人游戏",
+            "posX" : 80,
+            "posY" : 72,
+            "width" : 120,
+            "height" : 20,
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "singleplayer"
+            }
+        },
+        "multiplayer":
+        {
+            "text" : "进入服务器",
+            "posX" : 80,
+            "posY" : 48,
+            "width" : 120,
+            "height" : 20,
+            "action" : 
+            {
+                "type":"openGui",
+                "gui":"multiplayer"
+            }
+        },
+        "mods":
+        {
+            "text" : "模组列表",
+            "posX" : 80,
+            "posY" : 96,
+            "width" : 120,
+            "height" : 20,
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "mods"
+            }
+        },
+            
+        "options":
+        {
+            "text" : "选项设置",
+            "posX" : 102,
+            "posY" : 132,
+            "width" : 49,
+            "height" : 20,
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "options"
+            }
+        },
+        
+        "quit":
+        {
+            "text" : "退出游戏",
+            "posX" : 151,
+            "posY" : 132,
+            "width" : 49,
+            "height" : 20,
+            "action" : 
+            {
+                "type" : "quit"
+            }
+        },
+        
+        "language":
+        {
+            "text" : "选择语言",
+            "posX" : 80,
+            "posY" : 132,
+            "width" : 20,
+            "height" : 20,
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "languages"
+            }
+        },
+        
+        "replay": {
+            "text": "",
+            "tooltip": "replaymod.gui.replayviewer",
+            "posX": 60,
+            "posY": 48,
+            "width": 20,
+            "height": 20,
+			"imageWidth": 164,
+            "imageHeight": 164,
+			"texture" : "replaymod:favicon_logo.png",
+			"wrappedButton": 17890234
+		}
+    },
+    
+    "other": {
+      "background": {
+         "image": "",
+         "slideshow": {
+            "images": [
+               "mainmenu:background/bg1.png",
+               "mainmenu:background/bg2.png",
+               "mainmenu:background/bg3.png"
+            ],
+            "displayDuration": 150,
+            "fadeDuration": 40
+         }
+      },
+      "splash-text": {
+         "posX": -90,
+         "posY": 320,
+         "color": -256,
+         "alignment": "topright",
+         "texts": "file:mainmenu:textures/splash.txt"
+      }
+   }
+}

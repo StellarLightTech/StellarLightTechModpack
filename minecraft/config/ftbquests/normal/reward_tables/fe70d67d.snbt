@@ -1,0 +1,13 @@
+{
+	title: "机器自选",
+	loot_size: 1,
+	rewards: [{
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		},
+		count: 45
+	}]
+}

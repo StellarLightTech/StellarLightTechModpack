@@ -1,0 +1,33 @@
+{
+	x: 14.0d,
+	y: -5.0d,
+	text: [
+		"星系与电路板"
+	],
+	dependencies: [
+		"3665cb3e"
+	],
+	tasks: [{
+		uid: "3dbf47e5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:basic_item",
+			Damage: 12s
+		}],
+		count: 36L
+	}],
+	rewards: [{
+		uid: "ce685b1a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:lapis_block"
+		},
+		count: 20
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -8.5d,
+	y: 2.5d,
+	tasks: [{
+		uid: "e908bdee",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:electric_nutrition_supply",
+			tag: {},
+			Damage: 12344s
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

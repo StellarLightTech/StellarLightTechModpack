@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "location": "stellarlight:cb",
+  "traits": {},
+  "properties": {
+    "rotationState": "NON_Y_AXIS",
+    "showInJei": true,
+    "isOpaque": false,
+    "hasCollision": true,
+    "destroyTime": 5.0,
+    "explosionResistance": 1000.0,
+    "harvestLevel": 3,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "modelName": "cb",
+        "type": "geo"
+      },
+      "shape": [
+        [
+          0.3799999952316284,
+          0.0,
+          0.3799999952316284,
+          0.6200000047683716,
+          1.0,
+          0.6200000047683716
+        ]
+      ]
+    },
+    "idle": {
+      "parent": "unformed"
+    },
+    "working": {
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "canShared": true
+}

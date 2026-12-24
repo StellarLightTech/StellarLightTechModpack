@@ -1,0 +1,23 @@
+{
+	x: 3.5d,
+	y: 2.5d,
+	text: [
+		"化学反应核心、空间量子核心这批东西都要用。",
+		"在奇迹装配线里装起来。"
+	],
+	dependencies: [
+		"29687ee6"
+	],
+	tasks: [{
+		uid: "67fb5b81",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:atom"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

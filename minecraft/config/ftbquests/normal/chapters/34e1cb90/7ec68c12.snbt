@@ -1,0 +1,23 @@
+{
+	title: "BioTech-神经信号传输主机",
+	x: -6.5d,
+	y: 6.0d,
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "5c35498f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:biocoretobio"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

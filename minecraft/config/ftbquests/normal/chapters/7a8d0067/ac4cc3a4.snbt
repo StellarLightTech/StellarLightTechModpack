@@ -1,0 +1,23 @@
+{
+	title: "始源电路",
+	x: -8.0d,
+	y: -3.0d,
+	text: [
+		"恒星物质、夸克和声子介质这几条线一起推进。",
+		"时空材料、天堂之星电容和红宝石电路还要继续供货。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "0af20caf",
+		type: "checkmark",
+		title: "始源电路",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:book"
+		}
+	}]
+}

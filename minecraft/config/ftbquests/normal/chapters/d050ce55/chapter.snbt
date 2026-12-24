@@ -1,0 +1,12 @@
+{
+	title: "第十一阶段——创生时代(CX)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stlpigmod:vitreous_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

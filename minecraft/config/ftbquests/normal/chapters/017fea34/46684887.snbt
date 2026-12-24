@@ -1,0 +1,25 @@
+{
+	title: "来点原料",
+	x: -5.0d,
+	y: -1.5d,
+	tasks: [{
+		uid: "e65ae6ce",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:emberstone_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "1e315f1c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:emberstone_ore"
+		}
+	}]
+}

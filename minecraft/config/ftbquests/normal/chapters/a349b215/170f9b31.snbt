@@ -1,0 +1,41 @@
+{
+	x: -0.5d,
+	y: -4.0d,
+	description: "星辉终焉",
+	text: [
+		"那么，五彩祭坛是最后的祭坛，也是你星辉之旅的终点",
+		" ",
+		" ",
+		" ",
+		" ",
+		"真的是终点...吗..."
+	],
+	dependencies: [
+		"d60f9c6a"
+	],
+	tasks: [{
+		uid: "7df582b7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockaltar",
+			Damage: 3s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d5b5a56e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomore",
+			Damage: 1s
+		},
+		count: 16
+	}]
+}

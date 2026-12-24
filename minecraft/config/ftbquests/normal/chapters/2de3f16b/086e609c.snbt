@@ -1,0 +1,14 @@
+{
+	x: -3.5d,
+	y: 6.5d,
+	tasks: [{
+		uid: "d169c56e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:apatite_dust"
+		}]
+	}]
+}

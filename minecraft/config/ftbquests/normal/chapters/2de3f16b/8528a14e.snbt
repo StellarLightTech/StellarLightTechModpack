@@ -1,0 +1,17 @@
+{
+	x: 5.5d,
+	y: 4.5d,
+	dependencies: [
+		"08bf546d"
+	],
+	tasks: [{
+		uid: "6116e063",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:uu_metal"
+		}]
+	}]
+}

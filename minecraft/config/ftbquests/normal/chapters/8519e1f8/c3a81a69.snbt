@@ -1,0 +1,29 @@
+{
+	title: "旋管",
+	x: -10.0d,
+	y: -1.0d,
+	text: [
+		"空调房是个保温的不错选择，记得要密闭空间"
+	],
+	dependencies: [
+		"4c154407",
+		"024240cc"
+	],
+	tasks: [{
+		uid: "fb91699c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "toughasnails:temperature_coil"
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "toughasnails:temperature_coil",
+			Damage: 1s
+		}]
+	}]
+}

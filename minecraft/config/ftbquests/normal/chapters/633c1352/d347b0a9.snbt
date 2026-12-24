@@ -1,0 +1,67 @@
+{
+	title: "无限潜能",
+	x: -4.0d,
+	y: 4.5d,
+	description: "快捷的能量传输系统",
+	text: [
+		"还在为接线发愁？不如试试通量网络的内容吧！"
+	],
+	dependencies: [
+		"5c5deda5",
+		"f084d9c4"
+	],
+	tasks: [{
+		uid: "a010c747",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:fluxplug"
+		}]
+	},
+	{
+		uid: "0b753963",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:fluxpoint"
+		}]
+	},
+	{
+		uid: "3fbb0c99",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:fluxstorage"
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:herculeanfluxstorage"
+		},
+		{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "fluxnetworks:gargantuanfluxstorage"
+		}],
+		consume_items: false
+	}],
+	rewards: [{
+		uid: "cd90b68d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		},
+		count: 20
+	}]
+}

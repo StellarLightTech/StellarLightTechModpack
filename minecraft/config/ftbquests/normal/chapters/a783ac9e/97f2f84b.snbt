@@ -1,0 +1,18 @@
+{
+	x: -2.0d,
+	y: -3.0d,
+	dependencies: [
+		"19d835a1"
+	],
+	tasks: [{
+		uid: "108855aa",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:otherdust",
+			Damage: 5s
+		}]
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: 8.5d,
+	y: 2.0d,
+	tasks: [{
+		uid: "7e01ecd1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_res_miner_cont_3"
+		}]
+	}]
+}

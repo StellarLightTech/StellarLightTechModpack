@@ -1,0 +1,234 @@
+{
+  "version": 2,
+  "location": "stellarlight:cd",
+  "traits": {
+    "background": "multiblocked:textures/gui/e.png",
+    "item": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "fr",
+        "x": 79,
+        "y": 29,
+        "autoIO": false,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:association_tungstenstick\\\",Count:1b,Damage:0s}\""
+        ]
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "mi",
+        "x": 79,
+        "y": 65,
+        "autoIO": false,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier4_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier5_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier6_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier7_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier8_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier9_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier10_items\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"galacticraftcore:engine\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"galacticraftplanets:item_basic_asteroids\\\",Count:1b,Damage:1s}\""
+        ]
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "ba",
+        "x": 79,
+        "y": 83,
+        "autoIO": false,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"ic2:te\\\",Count:1b,Damage:24s}\""
+        ]
+      }
+    ],
+    "forge_energy": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 5,
+      "y": 49,
+      "width": 166,
+      "height": 68,
+      "texture": "multiblocked:textures/progress_bar/star_bar.png",
+      "fillDirection": 3,
+      "capacity": 10000,
+      "maxReceive": 500,
+      "maxExtract": 500
+    }
+  },
+  "properties": {
+    "rotationState": "NON_Y_AXIS",
+    "showInJei": true,
+    "isOpaque": false,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "baseTexture": "multiblocked:2.2",
+        "frontTexture": "multiblocked:000",
+        "leftTexture": "multiblocked:000",
+        "upTexture": "multiblocked:blocks/overlay/overlay_hatch",
+        "downTexture": "multiblocked:000",
+        "type": "gregtech"
+      }
+    },
+    "idle": {
+      "renderer": {
+        "modelName": "cd",
+        "type": "geo"
+      },
+      "parent": "unformed"
+    },
+    "working": {
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "cd",
+  "catalyst": "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"appliedenergistics2:material\",Count:1b,Damage:30s}",
+  "consumeCatalyst": "NOT_CONSUMED",
+  "noNeedController": false,
+  "basePattern": {
+    "structureDir": [
+      "FRONT",
+      "UP",
+      "LEFT"
+    ],
+    "pattern": [
+      [
+        "ABA",
+        "C C",
+        "C C",
+        "B B",
+        "   "
+      ],
+      [
+        "F@D",
+        "   ",
+        "   ",
+        " A ",
+        " E "
+      ],
+      [
+        "ABA",
+        "C C",
+        "C C",
+        "B B",
+        "   "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "stellarlight:ca",
+            "meta": 0
+          }
+        ],
+        "type": "states",
+        "disableRenderFormed": true
+      },
+      "controller": {
+        "location": "stellarlight:cd",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "stellarlight:cv",
+            "meta": 0
+          }
+        ],
+        "type": "states",
+        "disableRenderFormed": true
+      },
+      "C": {
+        "states": [
+          {
+            "id": "stellarlight:cb",
+            "meta": 0
+          }
+        ],
+        "type": "states",
+        "disableRenderFormed": true
+      },
+      "D": {
+        "states": [
+          {
+            "id": "stellarlight:cx",
+            "meta": 0
+          }
+        ],
+        "type": "states",
+        "disableRenderFormed": true
+      },
+      "any": {
+        "type": "any"
+      },
+      "wormhole": {
+        "location": "stellarlight:wormhole",
+        "type": "component"
+      },
+      "energy": {
+        "capability": "forge_energy",
+        "type": "capability",
+        "io": "OUT"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "wormhole"
+      ],
+      "F": [
+        "energy"
+      ]
+    }
+  }
+}

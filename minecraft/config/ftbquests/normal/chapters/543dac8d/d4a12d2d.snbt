@@ -1,0 +1,27 @@
+{
+	x: -6.0d,
+	y: 1.0d,
+	text: [
+		"重力控制器先准备好。",
+		"装配线还会吃不少传送核心和电路组。"
+	],
+	dependencies: [
+		"816ee61b",
+		"307ccb62"
+	],
+	tasks: [{
+		uid: "f5e8bc9a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {},
+				"modularmachinery:upgrade_cap": {
+					void_charge: {}
+				}
+			},
+			id: "contenttweaker:singularity_gravity_controller"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

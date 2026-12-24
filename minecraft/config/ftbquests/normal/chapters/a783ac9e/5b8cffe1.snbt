@@ -1,0 +1,54 @@
+{
+	title: "西方学说四元素",
+	x: 6.5d,
+	y: 1.0d,
+	text: [
+		"可以通过刷怪获得，然后用热力的流体转置机来合成",
+		"后续也有更好的获得方法如怪物深度学习模拟",
+		"你需要使用金属熔化机让它们变成液体"
+	],
+	tasks: [{
+		uid: "662af7c0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material",
+			Damage: 1025s
+		}]
+	},
+	{
+		uid: "d7beea03",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material",
+			Damage: 1026s
+		}]
+	},
+	{
+		uid: "437b60e4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material",
+			Damage: 1027s
+		}]
+	},
+	{
+		uid: "2f448e3f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material",
+			Damage: 1024s
+		}]
+	}]
+}

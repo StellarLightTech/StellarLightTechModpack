@@ -1,0 +1,25 @@
+{
+	title: "空间波动",
+	x: 3.5d,
+	y: -2.5d,
+	text: [
+		"通过前往末地你获得了一种具有穿梭能力的果实",
+		"这种名为紫颂的果实无法通过植物采掘机获得，所以你可以考虑使用盆栽增产",
+		"将它和末地钢在1700度高温下混合得到了一种紫色的金属"
+	],
+	dependencies: [
+		"4aae2fc7",
+		"95cf8819"
+	],
+	tasks: [{
+		uid: "d27dcd77",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "enderio:item_alloy_endergy_ingot",
+			Damage: 2s
+		}]
+	}]
+}

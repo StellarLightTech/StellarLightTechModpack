@@ -1,0 +1,33 @@
+{
+	x: 2.0d,
+	y: -8.0d,
+	description: "超级坚硬",
+	text: [
+		"把强化铱板和铌钛合金板制作成超级铱合金锭",
+		"置入压缩机中得到致密超级铱合金板"
+	],
+	dependencies: [
+		"4cfb9dae",
+		"b3143939"
+	],
+	tasks: [{
+		uid: "9e342cb0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:super_iridium_compress_plate"
+		}]
+	},
+	{
+		uid: "ed8cc875",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:super_iridium_alloy"
+		}]
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: -11.5d,
+	y: -2.0d,
+	text: [
+		"为什么不试试一次性装更多水呢"
+	],
+	dependencies: [
+		"9eba248c"
+	],
+	tasks: [{
+		uid: "bc7ab1c4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "toughasnails:canteen"
+		}],
+		ignore_nbt: 1b
+	}]
+}

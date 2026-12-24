@@ -1,0 +1,21 @@
+{
+	title: "链接星能",
+	x: 1.5d,
+	y: -2.5d,
+	text: [
+		"在浮动水晶旁边放工作台 工作台会自动链接浮动水晶从而利用星能"
+	],
+	dependencies: [
+		"1688ed17"
+	],
+	tasks: [{
+		uid: "b426d87d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:crafting_table"
+		}]
+	}]
+}

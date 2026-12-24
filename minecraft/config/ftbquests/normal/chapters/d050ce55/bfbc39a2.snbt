@@ -1,0 +1,14 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	tasks: [{
+		uid: "88115179",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:vitreous_circuit"
+		}]
+	}]
+}

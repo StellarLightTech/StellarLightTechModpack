@@ -1,0 +1,30 @@
+{
+	title: "虚空资源采掘器",
+	x: 6.5d,
+	y: -3.0d,
+	description: "虚空的馈赠",
+	text: [
+		"云母作为环境科技的重要材料之一，需要虚空资源采掘获得",
+		"同时虚空资源采掘也为你带来平时不常生产的资源"
+	],
+	tasks: [{
+		uid: "e1902a6a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:void_res_miner_cont_1"
+		}]
+	}],
+	rewards: [{
+		uid: "edb1af36",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:mica"
+		}
+	}]
+}

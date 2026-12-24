@@ -1,0 +1,19 @@
+{
+	x: 6.5d,
+	y: 6.0d,
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "93f62b0a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:storage_component_physical_max"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

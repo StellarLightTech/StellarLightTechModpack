@@ -1,0 +1,46 @@
+{
+	title: "星色收集",
+	x: 1.5d,
+	y: -8.0d,
+	description: "闪烁蓝光",
+	text: [
+		"制作星色尘收集器",
+		"收集名为星色的粉末"
+	],
+	dependencies: [
+		"522a7257"
+	],
+	tasks: [{
+		uid: "31bfdafb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:stellarium_collect_plate"
+		}]
+	},
+	{
+		uid: "65ea41c4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:small_parallel_stellarium_collector"
+			}
+		}]
+	},
+	{
+		uid: "074f19e1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:stellarium_dust"
+		}]
+	}]
+}

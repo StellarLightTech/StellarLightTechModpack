@@ -1,0 +1,59 @@
+{
+	title: "臭氧工业",
+	x: 0.5d,
+	y: 7.5d,
+	text: [
+		"使用臭氧发生装置将氧气变成臭氧",
+		"然后进行对絮凝净水的灭菌处理",
+		"自动化参考方案：每次合成发配1000mb臭氧和3000mb絮凝净水",
+		"并且用足够大的储罐进行缓存臭氧",
+		"将臭氧储罐用接受红石信号的管道输导进去机器内",
+		"每次合成时输入一批臭氧进去后就会禁止继续输入臭氧",
+		"直到检测出无菌水输出才允许输入多下一批臭氧",
+		"&b&lTips：所谓的臭氧爆炸只会消除掉控制器上方的两个末地钢栅栏，你也可以试试无脑放置末地钢栅栏来处理这个机制",
+		"&d&lTips：建议无菌水直接存入子存储网络，因为只有生物工程类配方会用到无菌水"
+	],
+	tasks: [{
+		uid: "873c3781",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "ozone_fluid",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "859dea1d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:ozone_fluid_terilizing_machine"
+			}
+		}]
+	},
+	{
+		uid: "781d5b24",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:ozone_generator"
+			}
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 11.5d,
+	y: -3.5d,
+	dependencies: [
+		"b0dd8803",
+		"549bb049",
+		"f867f20c"
+	],
+	tasks: [{
+		uid: "ad14fac7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "deepmoblearning:soot_covered_redstone"
+		}]
+	}]
+}

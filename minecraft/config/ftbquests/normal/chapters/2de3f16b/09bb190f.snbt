@@ -1,0 +1,22 @@
+{
+	x: -7.5d,
+	y: 4.5d,
+	description: "线性叠加",
+	text: [
+		"你发现一阶线性电路体积虽然小",
+		"但是要升级所用塑料板十分麻烦",
+		"于是你想起了一种外星科技",
+		"这种分子刻录仪可以在村庄和遗迹找到",
+		"但更多的是自行合成"
+	],
+	tasks: [{
+		uid: "fa90b6e8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "matteroverdrive:inscriber"
+		}]
+	}]
+}

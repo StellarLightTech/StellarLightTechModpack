@@ -1,0 +1,33 @@
+{
+	x: 4.0d,
+	y: -1.5d,
+	description: "发展的第一步",
+	dependencies: [
+		"3ef9fd50",
+		"5feeaacf",
+		"f0327618"
+	],
+	tasks: [{
+		uid: "1b232a2c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockaltar",
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "40ee3986",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockcustomore"
+		}
+	}]
+}

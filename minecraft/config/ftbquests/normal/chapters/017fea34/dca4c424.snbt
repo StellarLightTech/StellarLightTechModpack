@@ -1,0 +1,24 @@
+{
+	title: "一种更好的导线",
+	x: 3.0d,
+	y: -8.0d,
+	description: "无法放置",
+	text: [
+		"制造一种比玻璃纤维导线更好的线缆吧",
+		"可惜的是由于其性质特殊，不能放在地上",
+		"当然也没有人会用工业模组系列的导线来传输能量"
+	],
+	dependencies: [
+		"4cfb9dae"
+	],
+	tasks: [{
+		uid: "dff24455",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:superconducting_cable"
+		}]
+	}]
+}

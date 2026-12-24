@@ -1,0 +1,17 @@
+{
+	title: "访问火星",
+	x: 8.0d,
+	y: 3.5d,
+	text: [
+		"你需要二级火箭来访问金星",
+		"火星上具有戴斯资源"
+	],
+	dependencies: [
+		"4dc5fb84"
+	],
+	tasks: [{
+		uid: "6fbb0a2a",
+		type: "dimension",
+		dim: -29
+	}]
+}

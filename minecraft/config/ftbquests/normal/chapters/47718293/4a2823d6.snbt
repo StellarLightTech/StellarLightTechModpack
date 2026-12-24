@@ -1,0 +1,19 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "880a3536",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:marrow_steel"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

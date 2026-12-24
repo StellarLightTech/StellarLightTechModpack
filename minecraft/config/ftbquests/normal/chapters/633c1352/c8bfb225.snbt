@@ -1,0 +1,67 @@
+{
+	title: "运用星能",
+	x: 1.5d,
+	y: -1.5d,
+	description: "星辉的起源",
+	text: [
+		"在沙漠或者雪原地带经常会出现洁白的祭坛结构，",
+		"这里便是星辉魔法的起点，请依靠水晶石的力量合成一根星杖和一个星辉合成台吧"
+	],
+	dependencies: [
+		"73398779",
+		"f21da9c9"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "06e6859b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemwand",
+			tag: {
+				astralsorcery: {}
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2dc53000",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockaltar"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0f15ea60",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {}
+			}
+		}
+	},
+	{
+		uid: "f62c0a2f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

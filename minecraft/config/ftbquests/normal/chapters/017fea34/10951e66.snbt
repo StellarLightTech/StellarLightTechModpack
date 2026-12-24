@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: 2.5d,
+	text: [
+		"一种在地狱能找到的矿石",
+		"来自星辉科技的矿脉，生成规律类似远古残骸",
+		"但是概率比它高五倍就",
+		""
+	],
+	tasks: [{
+		uid: "dd1e3b1d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:molybdenum_ore"
+		}]
+	}]
+}

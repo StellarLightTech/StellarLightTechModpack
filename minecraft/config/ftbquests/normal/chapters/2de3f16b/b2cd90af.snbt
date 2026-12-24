@@ -1,0 +1,22 @@
+{
+	title: "纳米科技",
+	x: -8.5d,
+	y: 8.5d,
+	text: [
+		"可以去遗迹找",
+		"也可以用钛铂钒丢进去微粒聚合器里面做"
+	],
+	dependencies: [
+		"e19f9aec"
+	],
+	tasks: [{
+		uid: "783f8700",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:nano_living_metal"
+		}]
+	}]
+}

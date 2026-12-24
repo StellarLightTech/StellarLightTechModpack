@@ -1,0 +1,29 @@
+{
+	x: 6.0d,
+	y: 5.5d,
+	text: [
+		"化学捏造仪里做，一次5000mB。",
+		"Og模板配红2、绿0、蓝1的调律器。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "1a296967",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "oganesson",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: -4.5d,
+	y: 3.5d,
+	tasks: [{
+		uid: "c1ded1be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:washed_ore_platinum"
+		}]
+	}]
+}

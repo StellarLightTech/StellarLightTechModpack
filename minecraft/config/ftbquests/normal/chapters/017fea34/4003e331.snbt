@@ -1,0 +1,32 @@
+{
+	title: "铌与钛",
+	x: 1.0d,
+	y: -10.0d,
+	text: [
+		"这两种矿石可以在主世界获取",
+		"当然也可以被基础款的矿机采掘得来"
+	],
+	dependencies: [
+		"248f6641"
+	],
+	tasks: [{
+		uid: "6bdd6d3c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:titanium_ore"
+		}]
+	},
+	{
+		uid: "c58517d5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:niobium_ore"
+		}]
+	}]
+}

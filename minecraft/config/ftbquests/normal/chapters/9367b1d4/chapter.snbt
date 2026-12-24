@@ -1,0 +1,506 @@
+{
+	title: "产线参考",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:book"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 0.0d,
+		y: 10.9d,
+		width: 24.0d,
+		height: 15.9d,
+		rotation: 0.0d,
+		image: "image:c5-antimony-flow.png",
+		hover: [
+			"C5 · 浓缩酸性胶化锑溶液产线"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 40.3d,
+		width: 24.0d,
+		height: 34.9d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-kevlar.png",
+		hover: [
+			"C5 · 凯夫拉：溶液、纤维与成板"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 68.2d,
+		width: 24.0d,
+		height: 13.0d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-platinum-split.png",
+		hover: [
+			"C5 · 铂矿初处理与五路分流"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 94.0d,
+		width: 24.0d,
+		height: 30.5d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-rhodium.png",
+		hover: [
+			"C5 · 粗铑粉到铑浆与铑粉"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 130.1d,
+		width: 24.0d,
+		height: 33.6d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-ruthenium.png",
+		hover: [
+			"C5 · 粗钌粉、钌酸盐与钌粉"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 156.8d,
+		width: 24.0d,
+		height: 11.9d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-rainbow-iron.png",
+		hover: [
+			"C5 · 彩虹铁冶炼与前驱材料"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 177.8d,
+		width: 24.0d,
+		height: 22.0d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-singularity-compression.png",
+		hover: [
+			"C5 · 超压缩石、小型奇点与黑晶凝聚"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 0.0d,
+		y: 202.4d,
+		width: 24.0d,
+		height: 19.2d,
+		rotation: 0.0d,
+		image: "image:c5-atlas-ruby-circuit.png",
+		hover: [
+			"C5 · 红宝石处理模块到成品电路"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 11.0d,
+		width: 24.0d,
+		height: 16.0d,
+		rotation: 0.0d,
+		image: "image:c6-nanogold-flow.png",
+		hover: [
+			"C6 · 纳米金电镀液产线"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 35.8d,
+		width: 24.0d,
+		height: 25.6d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-carbon-nanotube.png",
+		hover: [
+			"C6 · 沉积纳米碳到碳纳米管"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 63.1d,
+		width: 24.0d,
+		height: 21.0d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-rare-earth-preparation.png",
+		hover: [
+			"C6 · 氟碳镧铈泥浆预处理"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 89.6d,
+		width: 24.0d,
+		height: 24.0d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-cerium-refining.png",
+		hover: [
+			"C6 · 二氧化铈、草酸盐与铈锭"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 116.8d,
+		width: 24.0d,
+		height: 22.3d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-lanthanide-separation.png",
+		hover: [
+			"C6 · 镧、钕、钐、钬四路分离"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 142.1d,
+		width: 24.0d,
+		height: 20.4d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-aluminum-honeycomb.png",
+		hover: [
+			"C6 · 防锈铝材、铝蜂窝与压缩锭"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 167.9d,
+		width: 24.0d,
+		height: 23.2d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-forever-clock.png",
+		hover: [
+			"C6 · 磁性时钟与永恒时钟"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 197.4d,
+		width: 24.0d,
+		height: 27.9d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-large-circuit.png",
+		hover: [
+			"C6 · 大型电路板四种部件"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 32.0d,
+		y: 222.8d,
+		width: 24.0d,
+		height: 14.9d,
+		rotation: 0.0d,
+		image: "image:c6-atlas-zero-point.png",
+		hover: [
+			"C6 · 零点尘：两种聚焦镜采集"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 10.6d,
+		width: 24.0d,
+		height: 15.1d,
+		rotation: 0.0d,
+		image: "image:c7-condensed-singularity-flow.png",
+		hover: [
+			"C7 · 正反粒子与凝聚态奇点"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 38.5d,
+		width: 24.0d,
+		height: 32.8d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-naquadah.png",
+		hover: [
+			"C7 · 硅岩分离、提纯与精硅岩"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 74.1d,
+		width: 24.0d,
+		height: 30.4d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-rainbow-steel.png",
+		hover: [
+			"C7 · 彩虹铁到彩虹钢"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 108.5d,
+		width: 24.0d,
+		height: 30.5d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-lichtenberg.png",
+		hover: [
+			"C7 · 反质子参与的利希滕贝格路线"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 144.1d,
+		width: 24.0d,
+		height: 32.7d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-metastable-og.png",
+		hover: [
+			"C7 · 亚稳态Og流体到锭"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 173.6d,
+		width: 24.0d,
+		height: 18.3d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-prismatic-acid.png",
+		hover: [
+			"C7 · 海晶石溶液到海晶酸"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 64.0d,
+		y: 199.9d,
+		width: 24.0d,
+		height: 26.3d,
+		rotation: 0.0d,
+		image: "image:c7-atlas-ancient-rock-cycle.png",
+		hover: [
+			"C7 · 远古岩石粉碎、溶解与再生"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 11.2d,
+		width: 24.0d,
+		height: 16.3d,
+		rotation: 0.0d,
+		image: "image:c8-void-protein-flow.png",
+		hover: [
+			"C8 · 虚素取代全氨基酸蛋白培养液"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 34.8d,
+		width: 24.0d,
+		height: 22.8d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-radox.png",
+		hover: [
+			"C8 · 拉多X裂化、分馏与聚合"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 60.1d,
+		width: 24.0d,
+		height: 19.8d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-wetware-substrate.png",
+		hover: [
+			"C8 · 骨髓钢、拉多X与湿件基板"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 87.3d,
+		width: 24.0d,
+		height: 26.7d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-amino-upstream.png",
+		hover: [
+			"C8 · 甘氨酸、丙氨酸的虚素取代示例"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 112.8d,
+		width: 24.0d,
+		height: 16.4d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-amino-a.png",
+		hover: [
+			"C8 · 虚素取代氨基酸：输入组A"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 143.5d,
+		width: 24.0d,
+		height: 37.0d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-amino-b.png",
+		hover: [
+			"C8 · 虚素取代氨基酸：输入组B"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 96.0d,
+		y: 175.3d,
+		width: 24.0d,
+		height: 18.6d,
+		rotation: 0.0d,
+		image: "image:c8-atlas-amino-c.png",
+		hover: [
+			"C8 · 虚素取代氨基酸：输入组C"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 10.7d,
+		width: 24.0d,
+		height: 15.4d,
+		rotation: 0.0d,
+		image: "image:c9-origin-quark-flow.png",
+		hover: [
+			"C9 · 光子、胶子与始源流体"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 36.5d,
+		width: 24.0d,
+		height: 28.2d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-quark-separation.png",
+		hover: [
+			"C9 · 四类夸克、奇异跃迁与结晶"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 63.1d,
+		width: 24.0d,
+		height: 17.0d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-phonon-medium.png",
+		hover: [
+			"C9 · 声子晶体、饱和液与无损介质"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 93.3d,
+		width: 24.0d,
+		height: 35.4d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-eternity-end.png",
+		hover: [
+			"C9 · 永恒、终焉流体与成锭"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 124.7d,
+		width: 24.0d,
+		height: 19.4d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-final-catalyst.png",
+		hover: [
+			"C9 · 粗制催化剂到终焉催化剂"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 146.3d,
+		width: 24.0d,
+		height: 15.9d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-combined-cable.png",
+		hover: [
+			"C9 · 永恒、终焉线缆与复合线缆卷"
+		],
+		click: "",
+		dev: false
+	},
+	{
+		x: 128.0d,
+		y: 169.2d,
+		width: 24.0d,
+		height: 21.9d,
+		rotation: 0.0d,
+		image: "image:c9-atlas-stellar-piston.png",
+		hover: [
+			"C9 · 恒星物质部件与星体活塞"
+		],
+		click: "",
+		dev: false
+	}]
+}

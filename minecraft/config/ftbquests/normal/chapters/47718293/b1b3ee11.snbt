@@ -1,0 +1,24 @@
+{
+	x: -0.5d,
+	y: 2.5d,
+	text: [
+		"湿件基板在拉多X粘合工厂做。",
+		"胶水仓补瓶装拉多X。"
+	],
+	dependencies: [
+		"4a2823d6",
+		"156953af"
+	],
+	tasks: [{
+		uid: "1618586f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:wetware_substrate"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

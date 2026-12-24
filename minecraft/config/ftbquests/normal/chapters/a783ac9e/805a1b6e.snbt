@@ -1,0 +1,19 @@
+{
+	x: 3.5d,
+	y: 1.5d,
+	text: [
+		"有了星能力的增幅，似乎这种倍增的存储元件没什么用了",
+		"但事实上，它其实可以被用来增加电路板的性能"
+	],
+	tasks: [{
+		uid: "8d4e65b5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material",
+			Damage: 38s
+		}]
+	}]
+}

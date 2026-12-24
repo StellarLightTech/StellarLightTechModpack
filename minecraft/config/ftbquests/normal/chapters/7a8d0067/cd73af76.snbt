@@ -1,0 +1,22 @@
+{
+	x: 8.5d,
+	y: 2.5d,
+	text: [
+		"夸克流体进结晶器，1000mB出1个碎片。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "04333319",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:strange_quark_fragment"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

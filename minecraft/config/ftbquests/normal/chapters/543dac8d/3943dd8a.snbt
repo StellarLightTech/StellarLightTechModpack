@@ -1,0 +1,23 @@
+{
+	x: -1.0d,
+	y: 2.5d,
+	text: [
+		"乳胶板、生物塑料板和五阶材料进502粘合工厂。",
+		"胶水仓要有货。"
+	],
+	dependencies: [
+		"ec017747"
+	],
+	tasks: [{
+		uid: "ec59a0ed",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:mix_plastic_plate"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

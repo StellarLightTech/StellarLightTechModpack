@@ -1,0 +1,26 @@
+{
+	title: "铂矿处理反应釜",
+	x: -5.5d,
+	y: 6.5d,
+	text: [
+		"铑、钌、铱和铂渣都要留，别当废料扔了。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "463c756f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:ptlargehandle"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

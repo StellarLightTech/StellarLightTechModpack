@@ -1,0 +1,29 @@
+{
+	x: 3.5d,
+	y: 4.0d,
+	text: [
+		"一锭超时空金属只出50mB涂料。",
+		"星体活塞一次要8000mB，别等缺料才熔。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "b745d95e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "transcendent_metal_liquids",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

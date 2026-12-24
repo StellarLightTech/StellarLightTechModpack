@@ -1,0 +1,14 @@
+{
+	x: -1.5d,
+	y: 3.5d,
+	tasks: [{
+		uid: "a319aec0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:super_machine_frame"
+		}]
+	}]
+}

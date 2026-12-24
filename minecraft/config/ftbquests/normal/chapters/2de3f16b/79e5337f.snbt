@@ -1,0 +1,24 @@
+{
+	title: "化学反应锻炉",
+	x: -2.5d,
+	y: 4.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"29c4b347"
+	],
+	tasks: [{
+		uid: "f2c85a01",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:raremetalforge"
+			}
+		}]
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: -3.5d,
+	y: -0.5d,
+	text: [
+		"双月合金锚定装置继续升级。",
+		"虚化月和亚稳态抑制器都要留一些。"
+	],
+	dependencies: [
+		"38c1a1af",
+		"32360c6c"
+	],
+	tasks: [{
+		uid: "2f87254b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:doublelunar_metal_stabilizer_core"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

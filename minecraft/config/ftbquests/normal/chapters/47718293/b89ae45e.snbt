@@ -1,0 +1,24 @@
+{
+	x: -4.5d,
+	y: 2.5d,
+	text: [
+		"超耐腐蚀运算水晶继续升级。",
+		"血石晶圆和星系晶圆要备不少。"
+	],
+	dependencies: [
+		"adaf8aeb",
+		"4bda7404"
+	],
+	tasks: [{
+		uid: "9e17cc84",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:tentacle_copper_computing_crystal"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

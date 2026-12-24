@@ -1,0 +1,29 @@
+{
+	x: 4.5d,
+	y: 4.5d,
+	dependencies: [
+		"e67c4d55"
+	],
+	tasks: [{
+		uid: "1a3f2065",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:alloy",
+			Damage: 15s
+		}]
+	},
+	{
+		uid: "db10d554",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:misc_resource",
+			Damage: 3s
+		}]
+	}]
+}

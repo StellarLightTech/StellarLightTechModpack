@@ -1,0 +1,19 @@
+{
+	x: 5.0d,
+	y: 4.0d,
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "c516584c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:rit_alloy"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,127 @@
+{
+  "name": "starfusion",
+  "progressTexture": "multiblocked:textures/gui/progress_bar_arrow.png",
+  "fuelTexture": "multiblocked:textures/gui/progress_bar_fuel.png",
+  "recipes": [
+    {
+      "uid": "1f092be3-725d-4770-9391-ead88b5649e8",
+      "duration": 1,
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"stlpig_bio\",Amount:4}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "stellarlight:sun_red",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "3e687357-647e-41b9-a126-01fd5b6c260e",
+      "duration": 1,
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"stlpig_bio\",Amount:36}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "stellarlight:sun_purple",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "180bf494-bb66-4588-ae9d-b59866dc72b0",
+      "duration": 1,
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"stlpig_bio\",Amount:16}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "stellarlight:sun_white",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "3eeff304-dc8c-4e87-b47d-a9a732a5a73f",
+      "duration": 1,
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"stlpig_bio\",Amount:8}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "stellarlight:sun_yellow",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    },
+    {
+      "uid": "841b170c-24a4-46a3-9793-afdcc9419298",
+      "duration": 1,
+      "outputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"stlpig_bio\",Amount:28}"
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "block",
+          "condition": {
+            "block": {
+              "id": "stellarlight:sun_blue",
+              "meta": 0
+            },
+            "count": 1
+          }
+        }
+      ]
+    }
+  ]
+}

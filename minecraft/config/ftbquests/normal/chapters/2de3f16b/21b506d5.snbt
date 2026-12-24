@@ -1,0 +1,22 @@
+{
+	x: 8.5d,
+	y: 3.5d,
+	description: "地球上的金星",
+	text: [
+		"通过这台机器，你可以用金星上获得的硫蒸汽泉获得海量的太空硫酸",
+		"太空硫酸和平时的两种硫酸可以通过流体矿词转换器互相转换"
+	],
+	dependencies: [
+		"3d1db70a"
+	],
+	tasks: [{
+		uid: "0470aa9e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stellarlight:venus_generator"
+		}]
+	}]
+}

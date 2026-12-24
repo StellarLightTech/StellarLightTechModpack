@@ -1,0 +1,18 @@
+{
+	x: 11.5d,
+	y: 2.0d,
+	description: "需要化学反应釜I",
+	text: [
+		"星辉科技最早的两条化工产线之一",
+		"基础的硬质塑料",
+		"可以用来制作PCB版以及其他材料"
+	],
+	dependencies: [
+		"5b3060b0"
+	],
+	tasks: [{
+		uid: "18e2848a",
+		type: "checkmark",
+		title: "环氧树脂产线"
+	}]
+}

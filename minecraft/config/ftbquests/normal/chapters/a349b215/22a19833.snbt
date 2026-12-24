@@ -1,0 +1,51 @@
+{
+	title: "杂酚油产线",
+	x: 5.5d,
+	y: -7.0d,
+	text: [
+		"用27个焦炉砖制成焦炉",
+		"然后用其提取杂酚油"
+	],
+	dependencies: [
+		"58240568"
+	],
+	tasks: [{
+		uid: "fd7e7d46",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:stone_decoration"
+		}],
+		count: 27L
+	},
+	{
+		uid: "3a68ed61",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "creosote",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "80ac0d38",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:stone_decoration"
+		},
+		count: 27
+	}]
+}

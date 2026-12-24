@@ -1,0 +1,12 @@
+{
+	title: "第八阶段——高能时代(C7)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "stlpigmod:decay_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

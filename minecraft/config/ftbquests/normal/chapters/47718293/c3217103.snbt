@@ -1,0 +1,19 @@
+{
+	x: 4.5d,
+	y: 4.5d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "0de728be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:sweetener_crystal_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

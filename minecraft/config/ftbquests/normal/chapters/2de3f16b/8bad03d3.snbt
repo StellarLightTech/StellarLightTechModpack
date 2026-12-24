@@ -1,0 +1,17 @@
+{
+	x: 4.5d,
+	y: 3.5d,
+	dependencies: [
+		"8528a14e"
+	],
+	tasks: [{
+		uid: "2ec81b31",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:clone_black_box"
+		}]
+	}]
+}

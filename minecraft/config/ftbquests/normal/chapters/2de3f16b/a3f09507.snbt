@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: -1.0d,
+	dependencies: [
+		"bb7dba33"
+	],
+	tasks: [{
+		uid: "b1178727",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:field_generator"
+		}]
+	}]
+}

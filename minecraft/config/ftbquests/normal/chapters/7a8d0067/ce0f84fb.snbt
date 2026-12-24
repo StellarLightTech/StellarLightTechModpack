@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: -4.0d,
+	text: [
+		"胶子和始源两条线都要光子，最好分开留库存。"
+	],
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "04be66a2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:photon"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

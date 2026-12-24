@@ -1,0 +1,26 @@
+{
+	title: "虚无维度撕裂门",
+	x: -8.5d,
+	y: -1.0d,
+	text: [
+		"本包的虚无维度用对应多方块进去，原版传送门那套已经改了。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "18745658",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:aoa3door"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

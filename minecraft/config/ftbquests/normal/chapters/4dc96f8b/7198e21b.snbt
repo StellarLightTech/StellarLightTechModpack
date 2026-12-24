@@ -1,0 +1,23 @@
+{
+	title: "主机和Bio",
+	x: -8.5d,
+	y: -1.5d,
+	text: [
+		"奇迹装配线先装主机，再保证Bio供给。",
+		"提示缺什么就补什么，光接RF线不够。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "5995c2cc",
+		type: "checkmark",
+		title: "主机和Bio",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_torch"
+		}
+	}]
+}

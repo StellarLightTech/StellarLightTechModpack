@@ -1,0 +1,25 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	text: [
+		"利希滕贝格、虚素块和海晶酸约束单元都要用。",
+		"旧的生物纤维和电容产线别拆。"
+	],
+	dependencies: [
+		"f16cda6e",
+		"8183757d",
+		"2612d4f1"
+	],
+	tasks: [{
+		uid: "bba9825e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:super_energy_exciter"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

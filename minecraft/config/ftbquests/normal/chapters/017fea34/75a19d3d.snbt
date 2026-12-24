@@ -1,0 +1,38 @@
+{
+	title: "银晶体结晶化",
+	x: 4.5d,
+	y: -0.5d,
+	text: [
+		"然后再用化学清洗机将它结晶",
+		"这也是传统五倍矿线相对于四倍矿线多的一部",
+		"当然星辉科技提供了一套更好的五倍矿方法",
+		"建议这套流程只用来在超导电路板制作出来前获取银晶体"
+	],
+	dependencies: [
+		"da69c238"
+	],
+	tasks: [{
+		uid: "b8494073",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2",
+			Damage: 7s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9388d120",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:crystal",
+			Damage: 5s
+		}]
+	}]
+}

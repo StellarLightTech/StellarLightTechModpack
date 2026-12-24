@@ -1,0 +1,35 @@
+{
+	title: "富集工厂处理与粉末化",
+	x: -4.0d,
+	y: -2.5d,
+	text: [
+		"在富集仓将污浊的粉末处理成可以直接冶炼的矿粉"
+	],
+	dependencies: [
+		"f83af8b4"
+	],
+	tasks: [{
+		uid: "94983f87",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 329s
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "f645f247",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 329s
+		},
+		count: 64
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 1.5d,
+	y: -2.5d,
+	dependencies: [
+		"8070a258"
+	],
+	tasks: [{
+		uid: "510928d5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:carbon_heating_module"
+		}]
+	}]
+}

@@ -1,0 +1,12 @@
+{
+	title: "最终阶段——寻辉时代（C-MAX）",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "finalastra:glass_flower"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

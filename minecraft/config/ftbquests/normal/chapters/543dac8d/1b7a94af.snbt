@@ -1,0 +1,23 @@
+{
+	title: "502粘合工厂",
+	x: 0.5d,
+	y: 6.5d,
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "24dc5413",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:adherefactory2"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

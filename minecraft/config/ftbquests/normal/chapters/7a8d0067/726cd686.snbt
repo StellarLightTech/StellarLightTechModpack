@@ -1,0 +1,23 @@
+{
+	x: 7.5d,
+	y: 1.0d,
+	text: [
+		"奇异夸克碎片只是开头。",
+		"配上超磁性马达和红宝石电路，再进奇迹装配线。"
+	],
+	dependencies: [
+		"cd73af76"
+	],
+	tasks: [{
+		uid: "4cbc8ecf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:quark_resonator"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

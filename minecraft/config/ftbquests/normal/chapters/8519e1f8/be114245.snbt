@@ -1,0 +1,29 @@
+{
+	x: -5.5d,
+	y: -1.0d,
+	text: [
+		"不会搭建mm的多方块？过于复杂懒得搭？",
+		"你可以准备好材料后，将蓝图放在控制器内，用模块化组装杆右键控制器即可自动搭建！"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "7a59d2f0",
+		type: "checkmark",
+		title: "tips2号"
+	},
+	{
+		uid: "005bd20e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:mm_assembler"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -1.5d,
+	y: 4.5d,
+	dependencies: [
+		"f7007926"
+	],
+	tasks: [{
+		uid: "40062283",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:rare_metals_forge_frame"
+		}]
+	}]
+}

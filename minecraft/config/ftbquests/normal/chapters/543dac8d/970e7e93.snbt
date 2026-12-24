@@ -1,0 +1,22 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"运算电路板、工程电路板、逻辑电路板和硅板，都要批量做。"
+	],
+	dependencies: [
+		"6e1d3e5c"
+	],
+	tasks: [{
+		uid: "14d18cb1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:colorful_processor"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

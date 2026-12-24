@@ -1,0 +1,49 @@
+{
+	title: "来点神秘乳白色液体",
+	x: 2.5d,
+	y: -1.5d,
+	text: [
+		"放点海蓝宝石进缸里 就会产生神秘白色液体"
+	],
+	dependencies: [
+		"c8bfb225"
+	],
+	tasks: [{
+		uid: "0896d335",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockwell"
+		}]
+	},
+	{
+		uid: "d935695e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "astralsorcery.liquidstarlight",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "26d648de",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemcraftingcomponent"
+		},
+		count: 32
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	title: "铌钛合金",
+	x: 2.0d,
+	y: -9.0d,
+	text: [
+		"使用小型的高炉将铌钛合金粉制成金属",
+		"然后再用金属成型机压成板",
+		"庆幸的是这种合金的冶炼不需要那套温度限定的流程"
+	],
+	dependencies: [
+		"f4b02531"
+	],
+	tasks: [{
+		uid: "ffebe8d8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:niobium_titanium_plate"
+		}]
+	},
+	{
+		uid: "1dc7dbdb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:te",
+			Damage: 50s
+		}]
+	}]
+}

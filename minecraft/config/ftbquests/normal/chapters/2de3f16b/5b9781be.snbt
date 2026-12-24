@@ -1,0 +1,19 @@
+{
+	x: -3.5d,
+	y: 2.5d,
+	dependencies: [
+		"da4a5f1c",
+		"30bfd340"
+	],
+	tasks: [{
+		uid: "960b272b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:corrosion_resistant_substrate"
+		}],
+		count: 2L
+	}]
+}

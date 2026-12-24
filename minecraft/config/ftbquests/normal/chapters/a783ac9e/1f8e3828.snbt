@@ -1,0 +1,19 @@
+{
+	title: "无限的水",
+	x: 2.5d,
+	y: 5.5d,
+	text: [
+		"你需要一些无限的水来进行化工生产",
+		"它拥有三个等级"
+	],
+	tasks: [{
+		uid: "3637e844",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:water_source"
+		}]
+	}]
+}

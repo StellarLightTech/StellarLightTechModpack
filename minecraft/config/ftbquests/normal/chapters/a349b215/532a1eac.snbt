@@ -1,0 +1,27 @@
+{
+	title: "石墨产线",
+	x: 10.5d,
+	y: 0.5d,
+	text: [
+		"将煤炭放入熔炉得到石墨"
+	],
+	tasks: [{
+		uid: "e21fde14",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "ingotGraphite",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any ingotGraphite"
+				}
+			}
+		}]
+	}]
+}

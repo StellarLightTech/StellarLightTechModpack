@@ -1,0 +1,23 @@
+{
+	title: "虚无之眼",
+	x: -6.5d,
+	y: -3.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "aeab210b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:neverium_eye"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

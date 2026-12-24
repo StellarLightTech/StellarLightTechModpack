@@ -1,0 +1,23 @@
+{
+	x: 7.5d,
+	y: 2.5d,
+	text: [
+		"准备好鲁格诺锭和八阶火箭材料。",
+		"引擎底座按JEI列出的种类选。"
+	],
+	dependencies: [
+		"867b1150"
+	],
+	tasks: [{
+		uid: "f9d3b527",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:final_engine"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

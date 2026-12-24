@@ -1,0 +1,17 @@
+{
+	x: -4.5d,
+	y: 4.5d,
+	tasks: [{
+		uid: "002bd974",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:ptlargehandle"
+			}
+		}]
+	}]
+}

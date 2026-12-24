@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: 1.5d,
+	text: [
+		"它需要太阳能粉末，一般而言是产自金星的",
+		"但是你也发现了一个方法可以直接合成它"
+	],
+	tasks: [{
+		uid: "e7b2c5b1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftplanets:basic_item_venus",
+			Damage: 6s
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "新式多方块构建器",
+	x: 7.5d,
+	y: -10.0d,
+	text: [
+		"这种多方块构建器可以构建许多模块化组装杆不能搭建的机器",
+		"如：激光探矿器，极光捕获塔，仿金星间歇泉，星辰嬗变仪，传送轰击矩阵，人造气态巨行星，高级矿物溶解工厂，元素捏造仪"
+	],
+	tasks: [{
+		uid: "ecfd8818",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "multiblocked:multiblock_builder"
+		}]
+	}]
+}

@@ -1,0 +1,13 @@
+{
+	x: 8.5d,
+	y: -1.5d,
+	shape: "gear",
+	dependencies: [
+		"8941791b"
+	],
+	tasks: [{
+		uid: "11659f54",
+		type: "checkmark",
+		title: "第一阶段验证"
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "星能晶圆",
+	x: 4.5d,
+	y: -1.5d,
+	description: "星辉闪烁",
+	text: [
+		"将银晶体和星色掺杂得到掺杂星色",
+		"然后用它去掺杂蓝宝石晶圆得到这种具有星能的晶圆"
+	],
+	dependencies: [
+		"75a19d3d"
+	],
+	tasks: [{
+		uid: "26d48580",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:stellarium_wafer"
+		}]
+	}]
+}

@@ -1,0 +1,15 @@
+{
+	x: 2.5d,
+	y: -6.5d,
+	tasks: [{
+		uid: "e667d19a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:crafting",
+			Damage: 21s
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	x: 6.0d,
+	y: -0.5d,
+	dependencies: [
+		"2489b7ae"
+	],
+	tasks: [{
+		uid: "5d754f2f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "enderio:item_material",
+			Damage: 11s
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -4.5d,
+	y: 5.5d,
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "056130e4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:galvanized_square_steel"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

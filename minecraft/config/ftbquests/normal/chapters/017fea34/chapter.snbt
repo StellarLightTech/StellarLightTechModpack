@@ -1,0 +1,23 @@
+{
+	title: "第四阶段——高能时代(C3)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mets:super_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 13.5d,
+		y: -3.0d,
+		width: 13.0d,
+		height: 9.0d,
+		rotation: 0.0d,
+		image: "image:003.png",
+		hover: [],
+		click: "",
+		dev: false
+	}]
+}

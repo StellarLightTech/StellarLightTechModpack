@@ -1,0 +1,15 @@
+{
+	x: 1.5d,
+	y: -1.5d,
+	tasks: [{
+		uid: "c6675fe0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:material",
+			Damage: 27s
+		}]
+	}]
+}

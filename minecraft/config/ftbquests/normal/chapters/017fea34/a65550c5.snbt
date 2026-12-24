@@ -1,0 +1,34 @@
+{
+	title: "钒处理",
+	x: 6.0d,
+	y: 1.5d,
+	description: "需要化学反应釜II",
+	text: [
+		"需要原料：氢氧化钠，氨，铝",
+		"先把硫酸氧钒和氢氧化钠制作成中性硫酸氧钒",
+		"然后中性硫酸氧钒和氨反应得到钼酸氨",
+		"用烈焰之炽焱将它分解成五氧化二钒和氨",
+		"最后加入铝还原得到钒"
+	],
+	dependencies: [
+		"8fdbd2ab",
+		"4042a9f9"
+	],
+	tasks: [{
+		uid: "2ad7ffc0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "vanadium_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: -4.5d,
+	y: 3.0d,
+	text: [
+		"1个基础芯片组加192个碘盐，进装配线。"
+	],
+	dependencies: [
+		"587d3d4b",
+		"3dccc25b"
+	],
+	tasks: [{
+		uid: "940e2101",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:iodinated_chip_set"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

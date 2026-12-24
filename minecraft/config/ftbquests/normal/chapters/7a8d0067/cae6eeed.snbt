@@ -1,0 +1,19 @@
+{
+	x: -4.5d,
+	y: 4.0d,
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "34050ce7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:dystopia_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

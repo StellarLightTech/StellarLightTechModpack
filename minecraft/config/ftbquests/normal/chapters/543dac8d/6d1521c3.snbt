@@ -1,0 +1,26 @@
+{
+	title: "量子精密锻炉",
+	x: 5.0d,
+	y: 7.0d,
+	text: [
+		"看配方要求的温度，再选线圈。"
+	],
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "3fa000cf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:quantumalloyforge"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

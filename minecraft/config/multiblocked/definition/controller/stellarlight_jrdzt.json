@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "location": "stellarlight:jrdzt",
+  "traits": {
+    "background": "multiblocked:textures/item_bus_gui21.png",
+    "item": [
+      {
+        "cIO": 0,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "0",
+        "x": 29,
+        "y": 80,
+        "autoIO": true,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber_strip\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"cyberware:component\\\",Count:1b,Damage:5s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:iron_block\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier4_items\\\",Count:1b,Damage:4s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"nuclearcraft:alloy\\\",Count:1b,Damage:1s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:pluto\\\",Count:1b,Damage:7s}\""
+        ]
+      },
+      {
+        "cIO": 0,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "0",
+        "x": 47,
+        "y": 62,
+        "autoIO": true,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:strengthened_tungsten_plate\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber_bundle\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:iron_block\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier4_items\\\",Count:1b,Damage:5s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier9_items\\\",Count:1b,Damage:4s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:pluto\\\",Count:1b,Damage:7s}\""
+        ]
+      },
+      {
+        "cIO": 0,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "0",
+        "x": 47,
+        "y": 80,
+        "autoIO": true,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber_strip\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"cyberware:component\\\",Count:1b,Damage:5s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:iron_block\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier4_items\\\",Count:1b,Damage:4s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"nuclearcraft:alloy\\\",Count:1b,Damage:1s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"immersiveengineering:material\\\",Count:1b,Damage:23s}\""
+        ]
+      },
+      {
+        "cIO": 0,
+        "gIO": 2,
+        "mIO": 2,
+        "slotName": "0",
+        "x": 29,
+        "y": 62,
+        "autoIO": true,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:strengthened_tungsten_plate\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber_bundle\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"contenttweaker:carbon_fiber\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:iron_block\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:tier9_items\\\",Count:1b,Damage:4s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"ic2:crafting\\\",Count:1b,Damage:15s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"extraplanets:pluto\\\",Count:1b,Damage:7s}\""
+        ]
+      },
+      {
+        "cIO": 1,
+        "gIO": 1,
+        "mIO": 2,
+        "slotName": "2",
+        "x": 111,
+        "y": 62,
+        "autoIO": true
+      },
+      {
+        "cIO": 1,
+        "gIO": 1,
+        "mIO": 2,
+        "slotName": "2",
+        "x": 129,
+        "y": 80,
+        "autoIO": true
+      },
+      {
+        "cIO": 1,
+        "gIO": 1,
+        "mIO": 2,
+        "slotName": "2",
+        "x": 111,
+        "y": 80,
+        "autoIO": true
+      },
+      {
+        "cIO": 1,
+        "gIO": 1,
+        "mIO": 2,
+        "slotName": "2",
+        "x": 129,
+        "y": 62,
+        "autoIO": true
+      },
+      {
+        "cIO": 0,
+        "gIO": 2,
+        "mIO": 0,
+        "slotName": "1",
+        "x": 79,
+        "y": 120,
+        "autoIO": true,
+        "valid": [
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:coal\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"projecte:item.pe_fuel\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"minecraft:coal_block\\\",Count:1b,Damage:0s}\"",
+          "\"{ForgeCaps:{\\\"customnpcs:itemscripteddata\\\":{}},id:\\\"projecte:item.pe_fuel\\\",Count:1b,Damage:2s}\""
+        ]
+      }
+    ],
+    "fuel_progress": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 80,
+      "y": 103,
+      "width": 16,
+      "height": 16,
+      "texture": "multiblocked:textures/2.20.png",
+      "fillDirection": 3
+    },
+    "recipe_progress": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 76,
+      "y": 72,
+      "width": 19,
+      "height": 16,
+      "texture": "multiblocked:textures/2.3.png",
+      "fillDirection": 0
+    }
+  },
+  "properties": {
+    "rotationState": "NON_Y_AXIS",
+    "showInJei": true,
+    "isOpaque": false,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "modelName": "jrdzq0",
+        "isGlobal": true,
+        "type": "geo"
+      }
+    },
+    "idle": {
+      "renderer": {
+        "modelName": "jrdzq1",
+        "isGlobal": true,
+        "type": "geo"
+      },
+      "shape": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      ],
+      "parent": "unformed"
+    },
+    "working": {
+      "renderer": {
+        "modelName": "jrdzq2",
+        "type": "geo"
+      },
+      "lightEmissive": 15,
+      "parent": "idle",
+      "sound": {
+        "sound": "minecraft:block.anvil.land",
+        "loop": true,
+        "delay": 0,
+        "volume": 0.6,
+        "pitch": 0.25
+      }
+    },
+    "suspend": {
+      "renderer": {
+        "modelName": "jrdzq3",
+        "type": "geo"
+      },
+      "parent": "working"
+    }
+  },
+  "recipeMap": "jrdzt",
+  "catalyst": "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"immersiveengineering:material\",Count:1b,Damage:1s}",
+  "consumeCatalyst": "NOT_CONSUMED",
+  "noNeedController": false,
+  "basePattern": {
+    "structureDir": [
+      "BACK",
+      "UP",
+      "RIGHT"
+    ],
+    "pattern": [
+      [
+        "@",
+        "A",
+        "B"
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "controller": {
+        "location": "stellarlight:jrdzt",
+        "type": "component"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      "A": [],
+      "B": []
+    }
+  }
+}

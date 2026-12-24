@@ -1,0 +1,23 @@
+{
+	title: "把流体分清",
+	x: -8.5d,
+	y: -2.5d,
+	text: [
+		"取代前、取代后的氨基酸不是同一种。",
+		"建议分开缓存，做培养液时按JEI逐项核对。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "6a985471",
+		type: "checkmark",
+		title: "把流体分清",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_torch"
+		}
+	}]
+}

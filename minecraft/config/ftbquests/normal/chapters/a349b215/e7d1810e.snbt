@@ -1,0 +1,21 @@
+{
+	x: 10.5d,
+	y: -1.5d,
+	text: [
+		"用石墨粉和铅制成基础板",
+		"然后就可以制作成这种合金炉了"
+	],
+	dependencies: [
+		"0fbb0034"
+	],
+	tasks: [{
+		uid: "32af0a2d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:alloy_furnace_idle"
+		}]
+	}]
+}

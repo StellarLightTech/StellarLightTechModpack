@@ -1,0 +1,40 @@
+{
+	x: 1.0d,
+	y: -0.5d,
+	dependencies: [
+		"b4b5a5b5"
+	],
+	tasks: [{
+		uid: "944b0ae7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:material",
+			Damage: 1s
+		}]
+	},
+	{
+		uid: "a5f976c7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:material",
+			Damage: 2s
+		}]
+	}],
+	rewards: [{
+		uid: "318be49b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "threng:material"
+		},
+		count: 18
+	}]
+}

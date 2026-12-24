@@ -1,0 +1,25 @@
+{
+	x: 5.0d,
+	y: 3.0d,
+	text: [
+		"永恒和终焉的线缆、外壳两边都要准备。",
+		"一次出8卷，始源电路要64卷。"
+	],
+	dependencies: [
+		"bda926c1",
+		"e6affb9e",
+		"22c64cb0"
+	],
+	tasks: [{
+		uid: "3aa92027",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:mix_cable_coil"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

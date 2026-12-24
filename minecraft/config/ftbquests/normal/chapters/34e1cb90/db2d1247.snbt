@@ -1,0 +1,22 @@
+{
+	x: -7.0d,
+	y: 2.5d,
+	text: [
+		"一张时序电路就要64个插件，别按单个慢慢搓。"
+	],
+	dependencies: [
+		"188e95db"
+	],
+	tasks: [{
+		uid: "d24ecd7a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:plusin_speed"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

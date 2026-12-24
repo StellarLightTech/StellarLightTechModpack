@@ -1,0 +1,36 @@
+{
+	x: -1.5d,
+	y: -4.0d,
+	description: "更高...",
+	text: [
+		"如果说星辉祭坛阶段是功能性的扩充，那么天辉祭坛可以帮助你获得更强大的力量",
+		"群星映射台可以让你获取超越原版的附魔，而星能聚合器可以增产矿物，还可以制作星辉魔法的重要材料之一——共振宝石"
+	],
+	dependencies: [
+		"8a2fb130"
+	],
+	tasks: [{
+		uid: "6ce01f12",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockaltar",
+			Damage: 2s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7bf56047",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:blockmarble"
+		},
+		count: 64
+	}]
+}

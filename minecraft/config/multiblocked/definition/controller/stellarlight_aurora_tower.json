@@ -1,0 +1,597 @@
+{
+  "version": 2,
+  "location": "stellarlight:aurora_tower",
+  "traits": {
+    "background": "multiblocked:textures/gui/aurora_tower_gui.png",
+    "recipe_progress": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 78,
+      "y": 118,
+      "width": 20,
+      "height": 15,
+      "texture": "multiblocked:textures/2.3.png",
+      "fillDirection": 0
+    },
+    "item": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 70,
+        "y": 31,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 88,
+        "y": 31,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 70,
+        "y": 49,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 88,
+        "y": 49,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 70,
+        "y": 67,
+        "autoIO": false
+      },
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 88,
+        "y": 67,
+        "autoIO": false
+      }
+    ],
+    "fluid": [
+      {
+        "cIO": 0,
+        "gIO": 0,
+        "mIO": 2,
+        "x": 17,
+        "y": 108,
+        "autoIO": false,
+        "tC": 2100000000,
+        "w": 34,
+        "h": 34,
+        "fillDir": "ALWAYS_FULL"
+      },
+      {
+        "cIO": 1,
+        "gIO": 1,
+        "mIO": 2,
+        "x": 125,
+        "y": 108,
+        "autoIO": false,
+        "tC": 2100000000,
+        "w": 34,
+        "h": 34,
+        "fillDir": "ALWAYS_FULL"
+      }
+    ],
+    "forge_energy": {
+      "cIO": 0,
+      "gIO": 2,
+      "x": 18,
+      "y": 155,
+      "width": 140,
+      "height": 6,
+      "texture": "multiblocked:textures/progress_bar/fe_bar.png",
+      "fillDirection": 0,
+      "capacity": 2147483647,
+      "maxReceive": 5000000,
+      "maxExtract": 5000000
+    }
+  },
+  "properties": {
+    "rotationState": "ALL",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 3.0,
+    "explosionResistance": 10.0,
+    "harvestLevel": 2,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "baseTexture": "multiblocked:blocks/aurora_tower/aurora_tower",
+        "frontTexture": "multiblocked:blocks/aurora_tower/aurora_tower_front",
+        "backTexture": "multiblocked:blocks/aurora_tower/aurora_tower_back",
+        "leftTexture": "multiblocked:blocks/aurora_tower/empty",
+        "rightTexture": "multiblocked:blocks/aurora_tower/empty",
+        "upTexture": "multiblocked:blocks/aurora_tower/empty",
+        "downTexture": "multiblocked:blocks/aurora_tower/empty",
+        "formedAsController": true,
+        "type": "gregtech"
+      },
+      "lightEmissive": 3
+    },
+    "idle": {
+      "lightEmissive": 3,
+      "parent": "unformed"
+    },
+    "working": {
+      "lightEmissive": 3,
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "aurora_tower",
+  "basePattern": {
+    "structureDir": [
+      "BACK",
+      "UP",
+      "RIGHT"
+    ],
+    "pattern": [
+      [
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "A         A"
+      ],
+      [
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "A         A"
+      ],
+      [
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "A         A",
+        "A         A"
+      ],
+      [
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "     C     ",
+        "     C     ",
+        "     C     ",
+        "           ",
+        "           ",
+        " A       A ",
+        "A         A",
+        "A         A"
+      ],
+      [
+        "    BBB    ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "  BB   BB  ",
+        "           ",
+        "           ",
+        "           ",
+        "     C     ",
+        "     C     ",
+        " A       A ",
+        "A         A",
+        "           "
+      ],
+      [
+        "   B   B   ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "  BBDDDBB  ",
+        " B       B ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "  A     A  ",
+        " A   C   A ",
+        "           ",
+        "           "
+      ],
+      [
+        "  B  C  B  ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    CCC    ",
+        "   BBBBB   ",
+        "  BD   DB  ",
+        " B       B ",
+        "           ",
+        "           ",
+        "           ",
+        "   A   A   ",
+        "  A     A  ",
+        "           ",
+        "     C     ",
+        "           "
+      ],
+      [
+        " B  CCC  B ",
+        "     C     ",
+        "           ",
+        "           ",
+        "           ",
+        "   C   C   ",
+        "  BBEEEBB  ",
+        " BD     DB ",
+        "B         B",
+        "           ",
+        "     A     ",
+        "           ",
+        "  AA   AA  ",
+        "           ",
+        "           ",
+        "     C     ",
+        "           "
+      ],
+      [
+        " @ CCCCC B ",
+        "    C C    ",
+        "     F     ",
+        "     G     ",
+        "     H     ",
+        "   C G C   ",
+        "  BBEFEBB  ",
+        " BD     DB ",
+        "B         B",
+        "     A     ",
+        "    AAA    ",
+        "     A     ",
+        "           ",
+        "           ",
+        "           ",
+        "     C     ",
+        "           "
+      ],
+      [
+        " B  CCC  B ",
+        "     C     ",
+        "           ",
+        "           ",
+        "           ",
+        "   C   C   ",
+        "  BBEEEBB  ",
+        " BD     DB ",
+        "B         B",
+        "           ",
+        "     A     ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "     C     ",
+        "           "
+      ],
+      [
+        "  B  C  B  ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    CCC    ",
+        "   BBBBB   ",
+        "  BD   DB  ",
+        " B       B ",
+        " B       B ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "     C     ",
+        "           "
+      ],
+      [
+        "   B   B   ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "  BBDDDBB  ",
+        " B       B ",
+        " B       B ",
+        " B       B ",
+        "           ",
+        "           ",
+        "           ",
+        "     C     ",
+        "           ",
+        "           "
+      ],
+      [
+        "    BBB    ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "  BBDDDBB  ",
+        "  B     B  ",
+        "  B     B  ",
+        "  B     B  ",
+        "   B   B   ",
+        "    BBB    ",
+        "           ",
+        "           ",
+        "           "
+      ],
+      [
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "    BBB    ",
+        "   BCECB   ",
+        "   BECEB   ",
+        "   BCECB   ",
+        "    BBB    ",
+        "           ",
+        "           ",
+        "           ",
+        "           "
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "appliedenergistics2:quartz_vibrant_glass",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:aurora_tower",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "environmentaltech:structure_frame_2",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "avaritia:block_resource",
+            "meta": 2
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "environmentaltech:mica",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "E": {
+        "states": [
+          {
+            "id": "enderio:block_fused_quartz",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "F": {
+        "states": [
+          {
+            "id": "contenttweaker:auroral_crystal_block",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "G": {
+        "states": [
+          {
+            "id": "twilightforest:auroralized_glass",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "H": {
+        "states": [
+          {
+            "id": "contenttweaker:star_block",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "air": {
+        "type": "air"
+      },
+      "any": {
+        "type": "any"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      " ": [
+        "any"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "E"
+      ],
+      "F": [
+        "F"
+      ],
+      "G": [
+        "G"
+      ],
+      "H": [
+        "H"
+      ],
+      "-": [
+        "air"
+      ]
+    }
+  }
+}

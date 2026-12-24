@@ -1,0 +1,19 @@
+{
+	x: -7.0d,
+	y: 1.0d,
+	dependencies: [
+		"f7cb9912"
+	],
+	tasks: [{
+		uid: "ecf3e686",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "extraplanets:gravity_controller"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "热力蒸馏",
+	x: 3.5d,
+	y: 5.5d,
+	text: [
+		"蒸馏塔可以用水获得盐水",
+		"进一步的也可以用盐水获得锂"
+	],
+	dependencies: [
+		"1f8e3828"
+	],
+	tasks: [{
+		uid: "7d29dc51",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock",
+			Damage: 14s
+		}]
+	}]
+}

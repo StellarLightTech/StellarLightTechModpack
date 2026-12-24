@@ -1,0 +1,82 @@
+{
+	title: "探索前夕",
+	x: 9.0d,
+	y: 5.5d,
+	text: [
+		"进行卫星探索前的重要设备"
+	],
+	dependencies: [
+		"649ee35e"
+	],
+	tasks: [{
+		uid: "8be42e45",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:satellite_builder"
+		}]
+	},
+	{
+		uid: "8da03381",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:satellite_controller"
+		}]
+	},
+	{
+		uid: "990e6e7a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:satellite_launcher"
+		}]
+	},
+	{
+		uid: "b7c67dbc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:advanced_launch_pad"
+		}],
+		count: 25L
+	},
+	{
+		uid: "8aabc0da",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:satellite_module_basic"
+		}]
+	},
+	{
+		uid: "6bd8cafd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:dish_keycard"
+		}]
+	},
+	{
+		uid: "5035c456",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "galacticraftcore:dishbase"
+		}]
+	}]
+}

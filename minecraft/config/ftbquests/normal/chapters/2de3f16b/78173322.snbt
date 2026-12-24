@@ -1,0 +1,14 @@
+{
+	x: -0.5d,
+	y: -7.5d,
+	tasks: [{
+		uid: "ae94a5ca",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "environmentaltech:structure_frame_5"
+		}]
+	}]
+}

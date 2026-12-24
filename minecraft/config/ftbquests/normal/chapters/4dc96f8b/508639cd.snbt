@@ -1,0 +1,26 @@
+{
+	title: "岩浆星能转化器",
+	x: -5.5d,
+	y: -1.0d,
+	text: [
+		"这台不只做星能液，星能胶体和本包的玻色凝聚流体也在这里做。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "26f5adf8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:lavatransformer"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

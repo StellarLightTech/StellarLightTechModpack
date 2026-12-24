@@ -1,0 +1,48 @@
+{
+	title: "溶解机里加星能液和粉",
+	x: -3.0d,
+	y: -3.5d,
+	text: [
+		"用来制成矿物浆进行反应"
+	],
+	dependencies: [
+		"bed87a97"
+	],
+	tasks: [{
+		uid: "f00308bf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:dissolver_idle"
+		}]
+	},
+	{
+		uid: "fee59ad8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "aoa3:emberstone_dust"
+		}]
+	},
+	{
+		uid: "754f2239",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "astralsorcery.liquidstarlight",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

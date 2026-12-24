@@ -1,0 +1,31 @@
+{
+	title: "特种绝缘涂料",
+	x: 4.5d,
+	y: -3.5d,
+	description: "需要化学反应釜II",
+	text: [
+		"使用二氟化氧来氧化下界合金涂料",
+		"得到这种绝缘物质"
+	],
+	dependencies: [
+		"0dc90961",
+		"7d3b7b86"
+	],
+	tasks: [{
+		uid: "4785b221",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "fluorine_oxidation_netherite_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

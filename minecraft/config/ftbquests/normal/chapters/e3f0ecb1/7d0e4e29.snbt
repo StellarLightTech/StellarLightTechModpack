@@ -1,0 +1,20 @@
+{
+	x: -1.5d,
+	y: -1.5d,
+	text: [
+		"经过所有阶段的电路板制作和相关的科技革命",
+		"你终于得以解锁隐藏在星界的第十七星座——终焉座",
+		"把它丢入星能液中会释放一些星辉粒子",
+		"在范围内的人会解锁终焉座"
+	],
+	tasks: [{
+		uid: "800409e0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "finalastra:terminus_altar"
+		}]
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	title: "拉多X粘合工厂",
+	x: -0.5d,
+	y: 7.0d,
+	text: [
+		"这里补瓶装拉多X，不是502。"
+	],
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "af9bf33a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:adherefactory3"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

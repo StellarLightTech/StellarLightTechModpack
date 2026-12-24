@@ -1,0 +1,14 @@
+{
+	x: 7.0d,
+	y: -2.5d,
+	tasks: [{
+		uid: "131b1d7a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_trapdoor"
+		}]
+	}]
+}

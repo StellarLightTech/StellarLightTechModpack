@@ -1,0 +1,27 @@
+{
+	title: "高强合金",
+	x: 11.5d,
+	y: -1.5d,
+	description: "一种高强度的金属",
+	text: [
+		"来制作一种高强度的金属吧",
+		"先用钢和硼为原料制作硼铁合金",
+		"然后加入锂得到这种高强度的金属",
+		"它具有1200度的耐热并且后续可以",
+		"制作更好的耐热材料"
+	],
+	dependencies: [
+		"e7d1810e"
+	],
+	tasks: [{
+		uid: "b6cf84dc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:alloy",
+			Damage: 1s
+		}]
+	}]
+}

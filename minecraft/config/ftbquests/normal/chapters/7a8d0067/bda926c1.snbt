@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: 6.0d,
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "dd5a7145",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:end_cable_coil"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

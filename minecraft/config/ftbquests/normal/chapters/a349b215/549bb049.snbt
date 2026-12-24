@@ -1,0 +1,17 @@
+{
+	x: 11.5d,
+	y: -2.5d,
+	dependencies: [
+		"4b8ab803"
+	],
+	tasks: [{
+		uid: "546373bb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:infuser_idle"
+		}]
+	}]
+}

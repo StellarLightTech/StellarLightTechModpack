@@ -1,0 +1,22 @@
+{
+	x: -10.0d,
+	y: -2.0d,
+	dependencies: [
+		"024240cc"
+	],
+	tasks: [{
+		uid: "a7cb6493",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:water"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

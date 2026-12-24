@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	dependencies: [
+		"f7494b1c"
+	],
+	tasks: [{
+		uid: "748ffbf3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:beryl_wafer"
+		}]
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 5.0d,
+	y: 3.0d,
+	text: [
+		"甜蜜素晶体锭加中子齿轮和250mB Og，进未定型部件铸造器。"
+	],
+	dependencies: [
+		"c837386a",
+		"c3217103"
+	],
+	tasks: [{
+		uid: "c8ce8002",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:sweetener_crystal_coil"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

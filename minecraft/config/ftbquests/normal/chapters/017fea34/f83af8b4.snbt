@@ -1,0 +1,35 @@
+{
+	title: "粉碎工厂处理与污粉化",
+	x: -4.0d,
+	y: -3.5d,
+	text: [
+		"在粉碎仓把碎块处理成污浊的粉末"
+	],
+	dependencies: [
+		"350f35ac"
+	],
+	tasks: [{
+		uid: "94150c53",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 328s
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "8adbc9a0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 329s
+		},
+		count: 64
+	}]
+}

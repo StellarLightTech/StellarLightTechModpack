@@ -1,0 +1,19 @@
+{
+	title: "终焉共鸣",
+	x: 0.0d,
+	y: -1.5d,
+	description: "最后的开始",
+	text: [
+		"制作终焉座共鸣水晶",
+		"用于合成C-MAX阶段的重要材料",
+		"玻璃花"
+	],
+	dependencies: [
+		"7d0e4e29"
+	],
+	tasks: [{
+		uid: "b8d63869",
+		type: "checkmark",
+		title: "终焉座天体水晶"
+	}]
+}

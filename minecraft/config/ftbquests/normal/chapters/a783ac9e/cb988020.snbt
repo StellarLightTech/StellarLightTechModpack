@@ -1,0 +1,40 @@
+{
+	title: "高速压印",
+	x: 2.5d,
+	y: -2.5d,
+	text: [
+		"拥有旋律合金后你可以制造这种大型的压印器",
+		"它拥有瞬间压印的功能时还有八条独立线程",
+		"但注意每次压印他会升温，温度超过所投入线圈材料耐热系数的时候会停止工作",
+		"此时需要输入强酸性的冷却液来冷却",
+		"推荐的解决方法是每次合成的时候同时输入几份强酸性冷却液",
+		"并且通过计算使得每次都即将超过500度附近时进行一次冷却"
+	],
+	dependencies: [
+		"484f426d"
+	],
+	tasks: [{
+		uid: "562da4c8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:lip"
+			}
+		}]
+	},
+	{
+		uid: "48dfe252",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:large_imprint_core"
+		}],
+		count: 24L
+	}]
+}

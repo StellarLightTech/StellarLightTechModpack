@@ -1,0 +1,25 @@
+{
+	x: 3.5d,
+	y: -4.5d,
+	dependencies: [
+		"dca4c424",
+		"6447b144",
+		"e065c606",
+		"66b18c38",
+		"9add2767",
+		"83c72fed",
+		"e64a7dd1",
+		"be3e4e22",
+		"6dd81b84"
+	],
+	tasks: [{
+		uid: "e7cc0b29",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:super_circuit"
+		}]
+	}]
+}

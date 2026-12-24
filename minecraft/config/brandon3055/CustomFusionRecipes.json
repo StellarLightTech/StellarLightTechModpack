@@ -1,0 +1,344 @@
+[
+   {
+        "mode": "ADD",
+        "result": "draconicevolution:dragon_heart",
+        "catalyst": "draconicevolution:infused_obsidian",
+        "energy": 40000,
+        "tier": 0,
+        "ingredients": [
+            "minecraft:end_crystal",
+            "draconicevolution:draconic_core",
+            "draconicevolution:draconic_core",
+            "minecraft:end_crystal",
+            "minecraft:end_crystal",
+            "draconicevolution:draconic_core",
+            "draconicevolution:draconic_core",
+            "minecraft:end_crystal"
+        ]
+    },
+	{
+        "mode": "ADD",
+        "result": "draconicadditions:chaos_heart",
+        "catalyst": "draconicevolution:dragon_heart",
+        "energy": 400000,
+        "tier": 2,
+        "ingredients": [
+            "contenttweaker:tier_six_singularity",
+            "draconicevolution:chaos_shard,1,1",
+            "draconicevolution:chaos_shard,1,1",
+            "contenttweaker:tier_six_singularity",
+            "contenttweaker:tier_six_singularity",
+            "draconicevolution:chaos_shard,1,1",
+            "draconicevolution:chaos_shard,1,1",
+            "contenttweaker:tier_six_singularity"
+        ]
+    },
+	{
+        "mode": "ADD",
+        "result": "contenttweaker:true_draconic_block,4,0",
+        "catalyst": "draconicevolution:draconic_block,4,0",
+        "energy": 67500,
+        "tier": 1,
+        "ingredients": [
+            "aoa3:emberstone_block",
+            "aoa3:emberstone_block",
+            "aoa3:emberstone_block",
+            "aoa3:emberstone_block"
+        ]
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_block,4,0",
+        "catalyst": "draconicevolution:draconium_block,4,0"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:particle_generator,1,2",
+        "catalyst": "draconicevolution:particle_generator"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:dislocator_advanced",
+        "catalyst": "draconicevolution:dislocator"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:crafting_injector,1,3",
+        "catalyst": "draconicevolution:crafting_injector,1,2"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_shovel",
+        "catalyst": "draconicevolution:wyvern_shovel"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_hoe",
+        "catalyst": "minecraft:diamond_hoe"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_axe",
+        "catalyst": "draconicevolution:wyvern_axe"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_staff_of_power",
+        "catalyst": "draconicevolution:draconic_pick"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_bow",
+        "catalyst": "draconicevolution:wyvern_bow"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_pick",
+        "catalyst": "draconicevolution:wyvern_pick"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_sword",
+        "catalyst": "draconicevolution:wyvern_sword"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_helm",
+        "catalyst": "draconicevolution:wyvern_helm"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_chest",
+        "catalyst": "draconicevolution:wyvern_chest"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_legs",
+        "catalyst": "draconicevolution:wyvern_legs"
+    },
+    {
+        "mode": "REMOVE",
+        "result": "draconicevolution:draconic_boots",
+        "catalyst": "draconicevolution:wyvern_boots"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicevolution:chaotic_core",
+        "catalyst": "draconicevolution:chaos_shard"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicevolution:awakened_core",
+        "catalyst": "minecraft:nether_star"
+    },
+{
+        "mode": "REMOVE",
+        "result": "contenttweaker:true_draconic_block",
+        "catalyst": "draconicevolution:draconium_block"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicevolution:wyvern_core",
+        "catalyst": "minecraft:emerald_block"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_staff_of_power",
+        "catalyst": "draconicevolution:draconic_staff_of_power"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_energy_core",
+        "catalyst": "draconicevolution:chaos_shard"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_bow",
+        "catalyst": "draconicevolution:draconic_bow"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_boots",
+        "catalyst": "draconicevolution:draconic_boots"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_legs",
+        "catalyst": "draconicevolution:draconic_legs"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_helm",
+        "catalyst": "draconicevolution:draconic_helm"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaotic_chest",
+        "catalyst": "draconicevolution:draconic_chest"
+    },
+{
+        "mode": "REMOVE",
+        "result": "draconicadditions:armor_generator",
+        "catalyst": "draconicadditions:chaotic_armor_generator"
+    },
+{
+        "mode": "ADD",
+        "result": "draconicadditions:chaotic_helm",
+        "catalyst": "deepmoblearning:glitch_infused_helmet",
+        "energy": 250000000,
+        "tier": 4,
+        "ingredients": [
+            "draconicadditions:chaos_heart",
+            "draconicevolution:chaotic_core",
+            "draconicevolution:chaotic_core",
+            "draconicadditions:chaotic_energy_core",
+            "draconicadditions:chaos_stabilizer_core",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard"
+        ]
+    },
+{
+        "mode": "ADD",
+        "result": "draconicadditions:chaotic_chest",
+        "catalyst": "deepmoblearning:glitch_infused_chestplate",
+        "energy": 250000000,
+        "tier": 4,
+        "ingredients": [
+            "draconicadditions:chaos_heart",
+            "draconicevolution:chaotic_core",
+            "draconicevolution:chaotic_core",
+            "draconicadditions:chaotic_energy_core",
+            "draconicadditions:chaos_stabilizer_core",
+            "draconicevolution:chaos_shard",
+		    "draconicevolution:chaos_shard",
+			"draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard"
+        ]
+    },
+{
+        "mode": "ADD",
+        "result": "draconicadditions:chaotic_legs",
+        "catalyst": "deepmoblearning:glitch_infused_leggings",
+        "energy": 250000000,
+        "tier": 4,
+        "ingredients": [
+            "draconicadditions:chaos_heart",
+            "draconicevolution:chaotic_core",
+            "draconicevolution:chaotic_core",
+            "draconicadditions:chaotic_energy_core",
+            "draconicadditions:chaos_stabilizer_core",
+            "draconicevolution:chaos_shard",
+			"draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard"
+        ]
+    },
+{
+        "mode": "ADD",
+        "result": "draconicadditions:chaotic_boots",
+        "catalyst": "deepmoblearning:glitch_infused_boots",
+        "energy": 250000000,
+        "tier": 4,
+        "ingredients": [
+            "draconicadditions:chaos_heart",
+            "draconicevolution:chaotic_core",
+            "draconicevolution:chaotic_core",
+            "draconicadditions:chaotic_energy_core",
+            "draconicadditions:chaos_stabilizer_core",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard",
+            "draconicevolution:chaos_shard"
+        ]
+    },
+{
+        "mode": "ADD",
+        "result": "draconicevolution:chaos_shard,4,0",
+        "catalyst": "contenttweaker:true_draconic_block,4,0",
+        "energy": 13500,
+        "tier": 2,
+        "ingredients": [
+            "draconicevolution:draconic_ingot",
+            "draconicevolution:draconic_ingot",
+            "draconicevolution:draconic_ingot",
+            "draconicevolution:draconic_ingot",
+			"draconicadditions:chaos_heart"
+        ]
+    },
+{
+        "mode": "ADD",
+        "result": "draconicevolution:draconic_sword",
+        "catalyst": "mets:super_circuit",
+        "energy": 650000,
+        "tier": 1,
+        "ingredients": [
+            "draconicevolution:dragon_heart",
+            "draconicevolution:draconium_block",
+            "draconicevolution:draconium_block",
+            "draconicevolution:dragon_heart",
+        ]
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:awakened_core",
+        "catalyst": "contenttweaker:true_draconic_block"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:reactor_component",
+        "catalyst": "draconicevolution:reactor_part"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:crafting_injector,1,2",
+        "catalyst": "draconicevolution:crafting_injector,1,1"
+    },	
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:reactor_core",
+        "catalyst": "draconicevolution:chaos_shard"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicadditions:chaos_stabilizer_core",
+        "catalyst": "draconicevolution:reactor_core"
+    },	
+	{
+        "mode": "ADD",
+        "result": "draconicadditions:chaos_stabilizer_core",
+        "catalyst": "stlpigmod:dark_crystal",
+        "energy": 12800000,
+        "tier": 2,
+        "ingredients": [
+            "draconicevolution:chaos_shard,1,1",
+			"draconicevolution:chaos_shard,1,1",
+            "draconicevolution:infused_obsidian",
+			"draconicevolution:infused_obsidian"
+        ]
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:reactor_component,1,1",
+        "catalyst": "draconicevolution:awakened_core"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:energy_crystal,4,2",
+        "catalyst": "draconicevolution:energy_crystal,4,1"
+    },
+	{
+        "mode": "REMOVE",
+        "result": "draconicevolution:crafting_injector,1,1",
+        "catalyst": "draconicevolution:crafting_injector"
+    }		
+]

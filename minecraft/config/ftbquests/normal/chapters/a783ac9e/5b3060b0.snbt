@@ -1,0 +1,38 @@
+{
+	title: "化工起点",
+	x: 8.0d,
+	y: -2.0d,
+	text: [
+		"普通的单方块化学反应釜不能进行三元化学反应",
+		"于是这种大型的化学反应釜因此问世",
+		"它需要加入不被消耗的四种应用能源的电路来区分配方，也需要化学反应器来运行多元配方",
+		"因此你可以直接在物品输入仓里面直接加入四种电路和一台化学反应器"
+	],
+	dependencies: [
+		"0d18a92e"
+	],
+	tasks: [{
+		uid: "dab2d6cc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:chemcore"
+		}],
+		count: 4L
+	},
+	{
+		uid: "da57be0b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:chemmachine_i"
+			}
+		}]
+	}]
+}

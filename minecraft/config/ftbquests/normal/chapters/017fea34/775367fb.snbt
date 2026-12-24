@@ -1,0 +1,18 @@
+{
+	x: 2.0d,
+	y: -6.0d,
+	text: [
+		"很遗憾在做出本阶段电路板之前 阳光化合物只能通过无尽工作台的合成方式"
+	],
+	tasks: [{
+		uid: "e41af9c9",
+		type: "checkmark",
+		title: "阳光化合物",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "advanced_solar_panels:crafting"
+		}
+	}]
+}

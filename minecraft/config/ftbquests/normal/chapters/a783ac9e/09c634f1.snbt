@@ -1,0 +1,22 @@
+{
+	title: "祖母绿处理",
+	x: -3.0d,
+	y: 0.5d,
+	text: [
+		"你在STL世界遇到的第一条处理产线",
+		"只有最优质精选的绿宝石才能被称为祖母绿"
+	],
+	tasks: [{
+		uid: "8baed748",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:emeraldmaker"
+			}
+		}]
+	}]
+}

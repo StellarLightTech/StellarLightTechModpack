@@ -1,0 +1,19 @@
+{
+	x: -6.5d,
+	y: 4.5d,
+	dependencies: [
+		"1ddd0f9d",
+		"09bb190f"
+	],
+	tasks: [{
+		uid: "552a9a80",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "matteroverdrive:isolinear_circuit",
+			Damage: 1s
+		}]
+	}]
+}

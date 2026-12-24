@@ -1,0 +1,25 @@
+{
+	x: -4.5d,
+	y: 2.5d,
+	text: [
+		"穿隧线缆继续升级，补上超能三钛和硅岩材料。",
+		"这条仍走普通装配线。"
+	],
+	dependencies: [
+		"a9157808",
+		"50ff7b05",
+		"d00b15f4"
+	],
+	tasks: [{
+		uid: "91e28bda",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:unlimited_tunneling_cable"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

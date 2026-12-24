@@ -1,0 +1,25 @@
+{
+	x: -0.5d,
+	y: 4.5d,
+	dependencies: [
+		"f8e41b44",
+		"086e609c"
+	],
+	tasks: [{
+		uid: "559058c3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "cellulose_liquids",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

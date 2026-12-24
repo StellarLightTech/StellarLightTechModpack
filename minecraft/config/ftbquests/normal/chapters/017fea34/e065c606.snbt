@@ -1,0 +1,20 @@
+{
+	x: 5.5d,
+	y: -4.5d,
+	text: [
+		"一种化学性质稳定，耐腐蚀的塑料"
+	],
+	dependencies: [
+		"310ceae8"
+	],
+	tasks: [{
+		uid: "4f338b50",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:teflon_plate"
+		}]
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	title: "两种控制器与蓝图",
+	x: -7.5d,
+	y: -0.5d,
+	text: [
+		"注意多看蓝图介绍",
+		"有两种控制器 发现配方不能工作可以换一种控制器",
+		"机械控制器是较为低级的",
+		"有的蓝图会注释更换工厂控制器时会获得多线程功能",
+		"还有的蓝图会提示该机器必须要使用工厂控制器"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "f90ba90d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:blockfactorycontroller"
+		}]
+	},
+	{
+		uid: "7a78f567",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:blockcontroller"
+		}]
+	}]
+}

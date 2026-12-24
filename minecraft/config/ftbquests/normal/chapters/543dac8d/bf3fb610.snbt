@@ -1,0 +1,23 @@
+{
+	x: -4.5d,
+	y: 2.5d,
+	text: [
+		"黑晶凝聚团只是原料，还得装成约束装置。"
+	],
+	dependencies: [
+		"efddaad0",
+		"99cf2800"
+	],
+	tasks: [{
+		uid: "912f46f4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:constrained_black_crystal_device"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

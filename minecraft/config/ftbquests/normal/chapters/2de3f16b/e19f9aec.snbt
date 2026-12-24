@@ -1,0 +1,31 @@
+{
+	title: "粒子激发",
+	x: 3.5d,
+	y: 8.5d,
+	dependencies: [
+		"e67c4d55"
+	],
+	tasks: [{
+		uid: "1c3259be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:particlefusion"
+			}
+		}]
+	},
+	{
+		uid: "b4b5a039",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:particle_fusion_core"
+		}]
+	}]
+}

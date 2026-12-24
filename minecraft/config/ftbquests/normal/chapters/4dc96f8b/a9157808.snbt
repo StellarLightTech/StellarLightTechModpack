@@ -1,0 +1,19 @@
+{
+	x: -5.5d,
+	y: 4.0d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "1e9837c9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:tunneling_cable"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

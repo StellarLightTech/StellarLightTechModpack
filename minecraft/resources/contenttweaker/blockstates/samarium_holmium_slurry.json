@@ -1,0 +1,12 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "forge:fluid",
+    "custom": {
+      "fluid": "samarium_holmium_slurry"
+    }
+  },
+  "variants": {
+    "normal": [{}]
+  }
+}

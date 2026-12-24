@@ -1,0 +1,19 @@
+{
+	x: 2.0d,
+	y: 4.0d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "2ee0399d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:neverium_block"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: 2.5d,
+	y: -4.5d,
+	dependencies: [
+		"c893335f"
+	],
+	tasks: [{
+		uid: "dc016de4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "gold_extract",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

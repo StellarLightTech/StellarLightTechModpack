@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "oreSilver": "thermalfoundation:ore:2",
+    "oreCopper": "thermalfoundation:ore:0",
+    "oreTin": "thermalfoundation:ore:1",
+    "oreIron": "minecraft:iron_ore:0",
+    "oreGold": "minecraft:gold_ore:0",
+    "oreAluminum": "thermalfoundation:ore:4",
+    "oreLead": "thermalfoundation:ore:3",
+    "oreNickel": "thermalfoundation:ore:5",
+    "oreUranium": "ic2:resource:4",
+    "oreoreSilicon": "galacticraftcore:basic_block_core:8"
+  }
+}

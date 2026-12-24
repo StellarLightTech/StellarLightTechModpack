@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: -2.5d,
+	text: [
+		"420个超压缩石，再压成1个小型奇点。"
+	],
+	dependencies: [
+		"3d49980b"
+	],
+	tasks: [{
+		uid: "ff0119be",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:small_singularity"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

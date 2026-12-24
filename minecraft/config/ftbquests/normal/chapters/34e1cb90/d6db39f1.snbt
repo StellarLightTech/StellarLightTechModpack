@@ -1,0 +1,23 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"AE和RS组件先备一批。",
+		"掺杂星色和铝蜂窝锭也别断。"
+	],
+	dependencies: [
+		"c40828e0"
+	],
+	tasks: [{
+		uid: "9f95cc22",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:floppy_disk"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

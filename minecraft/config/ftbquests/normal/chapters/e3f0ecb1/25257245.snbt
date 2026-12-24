@@ -1,0 +1,12 @@
+{
+	x: 1.5d,
+	y: 1.5d,
+	dependencies: [
+		"390802fb"
+	],
+	tasks: [{
+		uid: "b5d60937",
+		type: "checkmark",
+		title: "星体星门"
+	}]
+}

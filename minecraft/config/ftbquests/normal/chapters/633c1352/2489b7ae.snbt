@@ -1,0 +1,37 @@
+{
+	x: 5.0d,
+	y: -0.5d,
+	description: "机械与电容之舞",
+	text: [
+		"火焰和基岩的奇妙结合是eio的开端，",
+		"挖到地心去获得一个基岩粉吧"
+	],
+	dependencies: [
+		"8ce553ed",
+		"6d1b1507",
+		"838252cc",
+		"f15c3d0b"
+	],
+	tasks: [{
+		uid: "30550f8d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "enderio:item_material",
+			Damage: 20s
+		}]
+	}],
+	rewards: [{
+		uid: "983fed12",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "enderio:item_material",
+			Damage: 20s
+		}
+	}]
+}

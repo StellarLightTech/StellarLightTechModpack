@@ -1,0 +1,22 @@
+{
+	x: -1.0d,
+	y: -4.0d,
+	text: [
+		"磁性时钟只是底座，还得灌注铯原子钟计时流体。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "f0864d2a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:magnetic_clock"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

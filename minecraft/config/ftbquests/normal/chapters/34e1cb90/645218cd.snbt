@@ -1,0 +1,30 @@
+{
+	x: 3.0d,
+	y: -1.0d,
+	text: [
+		"在化学反应釜-IV里做。",
+		"王水会作为副产物出来，记得留输出空间。"
+	],
+	dependencies: [
+		"e9e34033",
+		"40fadf17"
+	],
+	tasks: [{
+		uid: "bf0f5e4b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "nano_gold",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

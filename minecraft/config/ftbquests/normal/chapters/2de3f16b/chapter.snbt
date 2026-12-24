@@ -1,0 +1,23 @@
+{
+	title: "第五阶段——生物时代(C4)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mets:living_circuit"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 11.0d,
+		y: -3.5d,
+		width: 14.0d,
+		height: 11.0d,
+		rotation: 0.0d,
+		image: "image:004.png",
+		hover: [],
+		click: "",
+		dev: false
+	}]
+}

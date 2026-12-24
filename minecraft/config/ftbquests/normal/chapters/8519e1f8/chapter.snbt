@@ -1,0 +1,23 @@
+{
+	title: "第零阶段——原始时代(First)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "twilightforest:charm_of_life_1"
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: -8.0d,
+		y: -6.0d,
+		width: 10.0d,
+		height: 10.0d,
+		rotation: 0.0d,
+		image: "image:000.png",
+		hover: [],
+		click: "",
+		dev: false
+	}]
+}

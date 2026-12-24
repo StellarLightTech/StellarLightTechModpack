@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	dependencies: [
+		"b2ab7299",
+		"a5c18e62",
+		"251022f8",
+		"3943dd8a",
+		"7fb38cea",
+		"d4a12d2d",
+		"970e7e93",
+		"7e6bded5",
+		"bf3fb610"
+	],
+	tasks: [{
+		uid: "437b1568",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:singularity_circuit"
+		}]
+	}]
+}

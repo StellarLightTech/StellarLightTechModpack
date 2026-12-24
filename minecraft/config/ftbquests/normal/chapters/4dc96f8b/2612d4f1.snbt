@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 4.0d,
+	text: [
+		"这块锭在自动化虚无聚合器里做。"
+	],
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "e4a68efc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:lichtenberg_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -6.0d,
+	y: -2.5d,
+	dependencies: [
+		"45420ff5"
+	],
+	tasks: [{
+		uid: "e9785353",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:salt"
+		}]
+	}]
+}

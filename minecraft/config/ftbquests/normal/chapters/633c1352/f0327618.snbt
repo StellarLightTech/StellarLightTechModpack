@@ -1,0 +1,56 @@
+{
+	x: 2.5d,
+	y: -0.5d,
+	description: "星辉的指引",
+	text: [
+		"对于星辉魔法不熟悉？是mod小白？",
+		"那么星芒宝典是指引你前进的新手教程，",
+		"尝试阅读星芒宝典，寻找星图的来源吧！",
+		"&4&l要是有什么地方卡住了可以去参考mcmod.cn~"
+	],
+	dependencies: [
+		"c8bfb225"
+	],
+	tasks: [{
+		uid: "d557fd9f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemjournal"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "7af0ebdb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "5bc0ef34",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {}
+			}
+		}
+	}]
+}

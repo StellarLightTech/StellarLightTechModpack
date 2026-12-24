@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	dependencies: [
+		"a47d01bf",
+		"a12db75f",
+		"854ad498",
+		"bbe7e683",
+		"28cf603a",
+		"bf7b8d7e",
+		"312b8fb6",
+		"04989025",
+		"6e1570db"
+	],
+	tasks: [{
+		uid: "f0565121",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:decay_circuit"
+		}]
+	}]
+}

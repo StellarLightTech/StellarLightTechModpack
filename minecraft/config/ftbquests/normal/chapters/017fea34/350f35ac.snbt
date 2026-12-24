@@ -1,0 +1,35 @@
+{
+	title: "净化工厂处理与碎块化",
+	x: -5.0d,
+	y: -3.5d,
+	text: [
+		"在净化仓用氧气净化碎片以得到碎块"
+	],
+	dependencies: [
+		"ab3c3e96"
+	],
+	tasks: [{
+		uid: "fc894dbd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 327s
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "5ca30ddd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekores:mekanismore",
+			Damage: 327s
+		},
+		count: 64
+	}]
+}

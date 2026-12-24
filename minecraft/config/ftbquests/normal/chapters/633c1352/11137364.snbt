@@ -1,0 +1,57 @@
+{
+	x: -3.0d,
+	y: 3.5d,
+	shape: "circle",
+	description: "好用的选择",
+	text: [
+		"除了热力的机器外，工业先锋的机器也是前期不错的选择，",
+		"就从第一个塑料片开始你的if之旅吧"
+	],
+	dependencies: [
+		"8ce553ed",
+		"f084d9c4",
+		"6d1b1507",
+		"f15c3d0b"
+	],
+	tasks: [{
+		uid: "ad549126",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "industrialforegoing:tree_fluid_extractor"
+		}]
+	},
+	{
+		uid: "f7bdb7df",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "industrialforegoing:latex_processing_unit"
+		}]
+	},
+	{
+		uid: "c41603c5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "industrialforegoing:plastic"
+		}]
+	}],
+	rewards: [{
+		uid: "ecec5c91",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ic2:rubber_wood"
+		},
+		count: 16
+	}]
+}

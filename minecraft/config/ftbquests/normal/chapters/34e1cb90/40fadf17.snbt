@@ -1,0 +1,29 @@
+{
+	x: 4.5d,
+	y: 0.0d,
+	text: [
+		"生物质和液态甲烷进化学反应釜-II。",
+		"产量不高，可以提前跑着。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "b2b0bfbd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "gold_extract",
+				Amount: 1000
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 2b
+	}]
+}

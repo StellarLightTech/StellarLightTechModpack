@@ -1,0 +1,40 @@
+{
+	title: "准备战斗",
+	x: -0.5d,
+	y: -1.5d,
+	shape: "circle",
+	text: [
+		"跳过找小黑的时间"
+	],
+	dependencies: [
+		"c75b7578"
+	],
+	tasks: [{
+		uid: "67c93d24",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9a64b9e2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "minecraft:enderman"
+				}
+			}
+		}
+	}]
+}

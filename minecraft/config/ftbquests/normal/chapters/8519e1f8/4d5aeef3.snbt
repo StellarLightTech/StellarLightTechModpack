@@ -1,0 +1,36 @@
+{
+	title: "导语",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "moreplates:dark_matter_gear"
+	},
+	x: -8.5d,
+	y: -3.0d,
+	text: [
+		"本服做了大量调整，如特殊伤害机制(伤害屏蔽，也就是类似rpg游戏的防御力)以及特殊世界机制(如EMC的流逝)",
+		"各种大量数值调整(如神龙反应堆为275倍，此外还有基础，飞龙，混沌反应堆)",
+		"并保留了部分中性bug，加入平衡参考进行配方设计(如雪绒花bug)",
+		"请多关注任务，任务在指引发展的同时也是一种修改图鉴",
+		"(本服移植的来自1.7.10或者1.16.5内容可能会和原版有出入)"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "e40c0f90",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "34af8bbe",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:furnace"
+		},
+		count: 4
+	}]
+}

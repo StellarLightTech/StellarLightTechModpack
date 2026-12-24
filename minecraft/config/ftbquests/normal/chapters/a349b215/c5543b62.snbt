@@ -1,0 +1,21 @@
+{
+	x: 5.5d,
+	y: -4.0d,
+	text: [
+		"这种数据来源于虚空植物采掘机",
+		"植物采掘机会生成小于等于自己等级的植物采掘数据"
+	],
+	dependencies: [
+		"3b8de0d9"
+	],
+	tasks: [{
+		uid: "848b0562",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:plant1"
+		}]
+	}]
+}

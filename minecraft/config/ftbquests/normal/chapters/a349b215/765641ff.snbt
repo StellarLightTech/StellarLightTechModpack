@@ -1,0 +1,33 @@
+{
+	x: 2.0d,
+	y: -2.5d,
+	description: "爽包？压印器也要自动化！",
+	text: [
+		"ae的电路是搭建网络的基础材料的同时，也是高级电路板的材料，",
+		"即使有懒人ae的存在，也需要压印器的自动化，来量产电路"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b0dd8803"
+	],
+	tasks: [{
+		uid: "4de5bc80",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:inscriber"
+		}]
+	}],
+	rewards: [{
+		uid: "8ea8d182",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:inscriber"
+		}
+	}]
+}

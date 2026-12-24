@@ -1,0 +1,21 @@
+{
+	title: "天体研究",
+	x: 9.0d,
+	y: 4.5d,
+	text: [
+		"你需要一台望远镜",
+		"放入任意的星系电池",
+		"并且放入研究报告进去就能解锁对应星球了",
+		"研究报告可以通过地牢或者用卫星获得"
+	],
+	tasks: [{
+		uid: "4175e7c0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "planetprogression:telescope"
+		}]
+	}]
+}

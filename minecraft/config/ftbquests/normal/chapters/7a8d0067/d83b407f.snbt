@@ -1,0 +1,24 @@
+{
+	x: -7.0d,
+	y: 2.5d,
+	text: [
+		"原始恒星物质约束单元开始批量用了。",
+		"和退潮钢、珊瑚凝聚石这批材料一起装配。"
+	],
+	dependencies: [
+		"6f051df8",
+		"cd0e55ad"
+	],
+	tasks: [{
+		uid: "92a18632",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:micro_star_shaping_device"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

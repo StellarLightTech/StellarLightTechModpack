@@ -1,0 +1,42 @@
+{
+	title: "银矿晶体化",
+	x: 5.5d,
+	y: -0.5d,
+	text: [
+		"制作掺杂晶圆需要一些银晶体",
+		"在超导电路板制作出来之前你需要用",
+		"化学溶解室来溶解它"
+	],
+	tasks: [{
+		uid: "46763632",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2",
+			Damage: 6s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ffc2fd1a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "oreSilver",
+					id: "ore"
+				},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any oreSilver"
+				}
+			}
+		}]
+	}]
+}

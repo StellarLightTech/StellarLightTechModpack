@@ -1,0 +1,49 @@
+{
+	title: "铬单质获取",
+	x: -3.0d,
+	y: -4.5d,
+	text: [
+		"将余烬粉浆液和任意一种硫酸进行反应获得液态铬",
+		"置入结晶器获得铬"
+	],
+	dependencies: [
+		"2ac63292"
+	],
+	tasks: [{
+		uid: "494d8371",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:crystallizer_idle"
+		}]
+	},
+	{
+		uid: "42b6bdbe",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "liquid_chromium",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6e09c850",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:chromium_ingot"
+		}
+	}]
+}

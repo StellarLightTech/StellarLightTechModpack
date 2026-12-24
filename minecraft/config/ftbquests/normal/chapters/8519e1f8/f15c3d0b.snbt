@@ -1,0 +1,39 @@
+{
+	x: -5.5d,
+	y: -3.0d,
+	shape: "circle",
+	description: "自动化的绊脚石",
+	text: [
+		"本包对大量合成配方进行了魔改，",
+		"你会发现前期做电路板和机械外壳相当麻烦，",
+		"而且很多其他东西需要依靠星辉魔法来合成，",
+		"这里需要利用不同的模块化机械来达到简化和自动化的目的，",
+		"可以通过蓝图来得到一些参考。",
+		"&4&l请尽量将多方块结构造在一个区块内，且物堆积太密集而造成卡顿！"
+	],
+	dependencies: [
+		"ff3e69ce"
+	],
+	tasks: [{
+		uid: "d37b86c3",
+		type: "checkmark",
+		title: "魔改提示",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mets:living_circuit"
+		}
+	}],
+	rewards: [{
+		uid: "28bdd9c1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_block"
+		},
+		count: 20
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -3.5d,
+	y: 3.5d,
+	dependencies: [
+		"d910b276"
+	],
+	tasks: [{
+		uid: "738dc608",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:tombarthite_ingot"
+		}]
+	}]
+}

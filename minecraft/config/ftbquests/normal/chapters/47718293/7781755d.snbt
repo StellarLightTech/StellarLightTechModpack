@@ -1,0 +1,23 @@
+{
+	title: "虚素取代蛋白编码仪",
+	x: 0.0d,
+	y: -6.0d,
+	dependencies: [
+		"0bc6604f"
+	],
+	tasks: [{
+		uid: "c3f77256",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:void_protein_encoder"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

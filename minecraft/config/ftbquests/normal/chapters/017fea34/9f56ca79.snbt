@@ -1,0 +1,16 @@
+{
+	title: "新增产工艺",
+	x: 0.0d,
+	y: -11.0d,
+	text: [
+		"一种对于铌和钛的八倍矿增产工艺"
+	],
+	dependencies: [
+		"4003e331"
+	],
+	tasks: [{
+		uid: "476aaee1",
+		type: "checkmark",
+		title: "高级矿处增产路线"
+	}]
+}

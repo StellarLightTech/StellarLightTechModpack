@@ -1,0 +1,31 @@
+{
+	title: "出发前往末地",
+	x: 3.5d,
+	y: -3.5d,
+	dependencies: [
+		"c0b34a51"
+	],
+	tasks: [{
+		uid: "63000c04",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:end_stone"
+		}]
+	},
+	{
+		uid: "9be12da3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:end"
+			}
+		}]
+	}]
+}

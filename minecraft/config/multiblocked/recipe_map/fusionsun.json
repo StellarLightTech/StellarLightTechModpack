@@ -1,0 +1,66 @@
+{
+  "name": "fusionsun",
+  "progressTexture": "multiblocked:textures/gui/progress_bar_arrow.png",
+  "fuelTexture": "multiblocked:textures/gui/progress_bar_fuel.png",
+  "recipes": [
+    {
+      "uid": "7eb6468f-3bf3-4f52-a9df-18aa2dc5fe28",
+      "duration": 100000,
+      "inputs": {
+        "item": [
+          {
+            "chance": 1.0,
+            "content": {
+              "amount": 2,
+              "matches": [
+                "{ForgeCaps:{\"customnpcs:itemscripteddata\":{}},id:\"stlpigmod:carbon_heating_module\",Count:2,Damage:0s}"
+              ]
+            }
+          }
+        ]
+      },
+      "tickInputs": {
+        "fluid": [
+          {
+            "chance": 1.0,
+            "content": "{FluidName:\"liquidhydrogen\",Amount:100}"
+          }
+        ]
+      },
+      "tickOutputs": {
+        "forge_energy": [
+          {
+            "chance": 1.0,
+            "content": 17500000
+          }
+        ]
+      },
+      "conditions": [
+        {
+          "type": "dimension",
+          "condition": {
+            "dim": "the_end"
+          }
+        },
+        {
+          "type": "dimension",
+          "condition": {
+            "dim": "the_nether"
+          }
+        },
+        {
+          "type": "dimension",
+          "condition": {
+            "dim": "overworld"
+          }
+        },
+        {
+          "type": "dimension",
+          "condition": {
+            "dim": "moon.moon"
+          }
+        }
+      ]
+    }
+  ]
+}

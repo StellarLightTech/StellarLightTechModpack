@@ -1,0 +1,19 @@
+//
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 0}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 0}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 1}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 1}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 2}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 2}));     
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 3}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 3}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 4}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 4}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 5}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 5}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 6}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 6}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 7}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 7}));
+recipes.remove(<mekanism:machineblock:6>.withTag({recipeType: 8}));
+recipes.remove(<mekanism:machineblock:7>.withTag({recipeType: 8}));

@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: -4.5d,
+	text: [
+		"在白乳胶粘合工厂得到这种材料",
+		"这是做复杂电路的必备材料"
+	],
+	dependencies: [
+		"ff04d43c",
+		"b1242386",
+		"4eaa55dc"
+	],
+	tasks: [{
+		uid: "0b219b52",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:pcb_board"
+		}]
+	}]
+}

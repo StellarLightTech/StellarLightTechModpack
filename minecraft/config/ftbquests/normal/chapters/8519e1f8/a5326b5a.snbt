@@ -1,0 +1,24 @@
+{
+	title: "星辉导航",
+	x: -4.5d,
+	y: -2.0d,
+	text: [
+		"一种可以辅助你找到附近的星辉魔法遗迹的道具"
+	],
+	dependencies: [
+		"8ce553ed"
+	],
+	tasks: [{
+		uid: "5f7abca6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:astral_ruins_locator"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

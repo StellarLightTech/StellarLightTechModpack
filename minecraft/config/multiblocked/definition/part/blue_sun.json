@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "location": "stellarlight:sun_blue",
+  "traits": {},
+  "properties": {
+    "rotationState": "NONE",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "state": {
+          "id": "contenttweaker:core_1",
+          "meta": 0
+        },
+        "type": "blockstate"
+      }
+    },
+    "idle": {
+	      "renderer": {
+        "isBackLayer": true,
+        "isAddBlend": false,
+        "renderRange": 32,
+        "texture": "multiblocked:blue",
+        "isShader": true,
+        "scale": 14.0,
+        "light": 15,
+        "type": "tparticle"
+      },
+      "parent": "idle"
+    },
+    "working": {
+      "renderer": {
+        "isBackLayer": true,
+        "isAddBlend": false,
+        "renderRange": 32,
+        "texture": "multiblocked:blue",
+        "isShader": true,
+        "scale": 14.0,
+        "light": 15,
+        "type": "tparticle"
+      },
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "canShared": false
+}

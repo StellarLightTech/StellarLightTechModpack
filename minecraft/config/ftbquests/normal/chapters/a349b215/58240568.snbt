@@ -1,0 +1,33 @@
+{
+	title: "沉浸百科大全和投影工具",
+	x: 4.5d,
+	y: -7.0d,
+	dependencies: [
+		"4c61248b"
+	],
+	tasks: [{
+		uid: "5b98bdab",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:tool",
+			Damage: 3s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "74a273d1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "immersiveengineering:tool",
+			Damage: 1s
+		}
+	}]
+}

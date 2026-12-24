@@ -1,0 +1,31 @@
+{
+	title: "钒量产",
+	x: 12.5d,
+	y: 1.5d,
+	text: [
+		"最后用结晶器把钒流体变成钒就实现钒获取了"
+	],
+	dependencies: [
+		"a65550c5"
+	],
+	tasks: [{
+		uid: "ca173f66",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:vanadium_ingot"
+		}]
+	},
+	{
+		uid: "b677f689",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "nuclearcraft:crystallizer_idle"
+		}]
+	}]
+}

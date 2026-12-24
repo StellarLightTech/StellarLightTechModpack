@@ -1,0 +1,26 @@
+{
+	title: "大型电路板组装机",
+	x: 0.0d,
+	y: 6.5d,
+	text: [
+		"横向、纵向、节点和核心不是同一个部件，做之前看清配方。"
+	],
+	dependencies: [
+		"94ea9095"
+	],
+	tasks: [{
+		uid: "9ef5210f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:largecircuitmaker"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

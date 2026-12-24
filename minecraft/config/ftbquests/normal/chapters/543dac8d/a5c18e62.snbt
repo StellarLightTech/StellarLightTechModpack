@@ -1,0 +1,25 @@
+{
+	title: "红宝石电路",
+	x: 1.5d,
+	y: 2.5d,
+	text: [
+		"处理模块还要和进阶PCB板粘在一起。",
+		"别拿模块当成品交。"
+	],
+	dependencies: [
+		"940ed773",
+		"623214d0"
+	],
+	tasks: [{
+		uid: "1496a8f8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:doped_ruby_processing_circuit"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

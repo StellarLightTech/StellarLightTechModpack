@@ -1,0 +1,23 @@
+{
+	title: "高能粒子对撞机",
+	x: 1.5d,
+	y: -5.5d,
+	dependencies: [
+		"5a363da9"
+	],
+	tasks: [{
+		uid: "fb8eb187",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "modularmachinery:itemblueprint",
+			tag: {
+				dynamicmachine: "modularmachinery:high_energy_particle_collider"
+			}
+		}],
+		consume_items: false,
+		ignore_nbt: 2b
+	}]
+}

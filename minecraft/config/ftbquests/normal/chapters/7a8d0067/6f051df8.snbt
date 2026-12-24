@@ -1,0 +1,19 @@
+{
+	x: -8.0d,
+	y: 4.0d,
+	dependencies: [
+		"6ae05fd8"
+	],
+	tasks: [{
+		uid: "0ae2d0b9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "stlpigmod:ebbtide_ingot"
+		}],
+		consume_items: false,
+		ignore_nbt: 1b
+	}]
+}

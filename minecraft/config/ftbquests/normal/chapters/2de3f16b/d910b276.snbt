@@ -1,0 +1,18 @@
+{
+	x: -3.5d,
+	y: 4.5d,
+	dependencies: [
+		"79e5337f",
+		"086e609c"
+	],
+	tasks: [{
+		uid: "afa20e56",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "contenttweaker:magic_rare_earth_powder"
+		}]
+	}]
+}

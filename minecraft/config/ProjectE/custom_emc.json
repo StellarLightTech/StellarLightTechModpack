@@ -1,0 +1,540 @@
+{
+  "entries": [
+    {
+      "item": "minecraft:dye|7",
+      "emc": 0
+    },
+    {
+      "item": "avaritia:resource|0",
+      "emc": 40960
+    },
+    {
+      "item": "minecraft:dye|6",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|5",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|8",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|9",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|10",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|1",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|2",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|14",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|3",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|0",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:slime_ball|0",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|11",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|12",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dye|13",
+      "emc": 0
+    },
+    {
+      "item": "draconicevolution:draconium_ingot|0",
+      "emc": 10
+    },
+    {
+      "item": "extraplanets:basic_chemical_injector|0",
+      "emc": 0
+    },
+    {
+      "item": "extraplanets:ceres|7",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|8",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|10",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|9",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|12",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|0",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|11",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|1",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|5",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|4",
+      "emc": 0
+    },
+    {
+      "item": "nuclearcraft:part|7",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|0",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|1",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|2",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|3",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|4",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|5",
+      "emc": 0
+    },
+    {
+      "item": "enderio:item_alloy_ingot|7",
+      "emc": 0
+    },
+    {
+      "item": "projecte:transmutation_table|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:condenser_mk1|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:condenser_mk2|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:collector_mk2|0",
+      "emc": 2700000
+    },
+    {
+      "item": "projecte:collector_mk3|0",
+      "emc": 64800000
+    },
+    {
+      "item": "projecte:collector_mk1|0",
+      "emc": 225000
+    },
+    {
+      "item": "projecte:item.pe_time_watch|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:rm_furnace|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:relay_mk3|0",
+      "emc": 64800000
+    },
+    {
+      "item": "projecte:nova_cataclysm|0",
+      "emc": 0
+    },
+    {
+      "item": "projecte:nova_catalyst|0",
+      "emc": 30720
+    },
+    {
+      "item": "projecte:relay_mk1|0",
+      "emc": 225000
+    },
+    {
+      "item": "projecte:relay_mk2|0",
+      "emc": 15360000
+    },
+    {
+      "item": "projecte:item.pe_matter|0",
+      "emc": 1280000
+    },
+    {
+      "item": "projecte:item.pe_matter|1",
+      "emc": 15360000
+    },
+    {
+      "item": "ichoriumkit:resourcekami|2",
+      "emc": 0
+    },
+    {
+      "item": "thaumcraft:ingot|1",
+      "emc": 5120
+    },
+    {
+      "item": "thaumcraft:void_seed|0",
+      "emc": 2048
+    },
+    {
+      "item": "ichoriumkit:ichor_block|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:kami_chest|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:kami_helm|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:kami_legs|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:kami_boots|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:ichorium_sword_adv|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:ichorium_shovel_adv|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumcraft:primordial_pearl|0",
+      "emc": 1280000
+    },
+    {
+      "item": "advanced_solar_panels:crafting|10",
+      "emc": 10240
+    },
+    {
+      "item": "ic2:misc_resource|1",
+      "emc": 10240
+    },
+    {
+      "item": "projecte:item.pe_fuel|0",
+      "emc": 512
+    },
+    {
+      "item": "projecte:item.pe_fuel|1",
+      "emc": 2048
+    },
+    {
+      "item": "projecte:item.pe_fuel|2",
+      "emc": 8192
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|1",
+      "emc": 320
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|0",
+      "emc": 256
+    },
+    {
+      "item": "astralsorcery:itemshiftingstar|0",
+      "emc": 5120
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|2",
+      "emc": 256
+    },
+    {
+      "item": "astralsorcery:itemusabledust|0",
+      "emc": 64
+    },
+    {
+      "item": "astralsorcery:itemusabledust|1",
+      "emc": 64
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|3",
+      "emc": 16
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|4",
+      "emc": 512
+    },
+    {
+      "item": "astralsorcery:itemcraftingcomponent|5",
+      "emc": 96
+    },
+    {
+      "item": "astralsorcery:iteminfusedglass|0",
+      "emc": 1536
+    },
+    {
+      "item": "astralsorcery:blockblackmarble|0",
+      "emc": 4
+    },
+    {
+      "item": "astralsorcery:blockinfusedwood|0",
+      "emc": 1024
+    },
+    {
+      "item": "astralsorcery:blockinfusedwood|1",
+      "emc": 256
+    },
+    {
+      "item": "astralsorcery:blockcustomore|0",
+      "emc": 512
+    },
+    {
+      "item": "astralsorcery:itemperkseal|0",
+      "emc": 512
+    },
+    {
+      "item": "nuclearcraft:alloy|2",
+      "emc": 0
+    },
+    {
+      "item": "contenttweaker:end_ingot|0",
+      "emc": 76800
+    },
+    {
+      "item": "projecte:item.pe_philosophers_stone|0",
+      "emc": 18400
+    },
+    {
+      "item": "thaumadditions:mithrillium_plate|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:adaminite_plate|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:adaminite_block|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithrillium_block|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithrillium_ingot|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_block|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:adaminite_ingot|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_ingot|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_plate|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_hood|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_robe|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_handle|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_blade|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:void_elemental_shovel|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:void_elemental_pickaxe|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:void_elemental_axe|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_belt|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_boots|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:the_beheader|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:adaminite_sword|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:mithminite_scythe|0",
+      "emc": 0
+    },
+    {
+      "item": "thaumadditions:void_seed|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:ichorium_pick_adv|0",
+      "emc": 0
+    },
+    {
+      "item": "ichoriumkit:ichorium_axe_adv|0",
+      "emc": 0
+    },
+    {
+      "item": "avaritia:singularity|1",
+      "emc": 22118400
+    },
+    {
+      "item": "avaritia:singularity|2",
+      "emc": 13996800
+    },
+    {
+      "item": "avaritia:singularity|10",
+      "emc": 132710400
+    },
+    {
+      "item": "avaritia:singularity|0",
+      "emc": 5529600
+    },
+    {
+      "item": "avaritia:singularity|11",
+      "emc": 176947200
+    },
+    {
+      "item": "avaritia:singularity|9",
+      "emc": 22118400
+    },
+    {
+      "item": "avaritia:singularity|3",
+      "emc": 1728000
+    },
+    {
+      "item": "avaritia:singularity|4",
+      "emc": 1228800
+    },
+    {
+      "item": "avaritia:singularity|5",
+      "emc": 2764800
+    },
+    {
+      "item": "avaritia:singularity|6",
+      "emc": 5529600
+    },
+    {
+      "item": "avaritia:singularity|7",
+      "emc": 8294400
+    },
+    {
+      "item": "avaritia:singularity|8",
+      "emc": 8294400
+    },
+    {
+      "item": "variedcommodities:spell_dark|0",
+      "emc": 216000000
+    },
+    {
+      "item": "aoa3:limonite_ingot|0",
+      "emc": 512
+    },
+    {
+      "item": "aoa3:amethyst|0",
+      "emc": 4096
+    },
+    {
+      "item": "aoa3:jade|0",
+      "emc": 10240
+    },
+    {
+      "item": "aoa3:rosite_ingot|0",
+      "emc": 16384
+    },
+    {
+      "item": "aoa3:sapphire|0",
+      "emc": 32678
+    },
+    {
+      "item": "aoa3:emberstone_ingot|0",
+      "emc": 32678
+    },
+    {
+      "item": "aoa3:runium_chunk|0",
+      "emc": 16384
+    },
+    {
+      "item": "avaritia:singularity|13",
+      "emc": 32745600
+    },
+    {
+      "item": "avaritia:singularity|14",
+      "emc": 55258200
+    },
+    {
+      "item": "stlpigmod:aluminium_singularity|0",
+      "emc": 1658880
+    },
+    {
+      "item": "contenttweaker:red_matter_ingot|0",
+      "emc": 30720000
+    },
+    {
+      "item": "contenttweaker:dark_matter_ingot|0",
+      "emc": 2560000
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+	title: "奇怪的紫色淀粉",
+	x: 3.5d,
+	y: 4.5d,
+	text: [
+		"整合包设定肯定是自己设定的",
+		"在星辉科技里面，UU物质是一种功能奇特的紫色淀粉浆"
+	],
+	dependencies: [
+		"e31b3ec8"
+	],
+	tasks: [{
+		uid: "75f7da20",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {},
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "ic2uu_matter",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

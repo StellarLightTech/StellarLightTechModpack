@@ -1,0 +1,218 @@
+{
+  "version": 2,
+  "location": "stellarlight:better_dissolution_factory",
+  "traits": {
+    "forge_energy": {
+      "cIO": 2,
+      "gIO": 2,
+      "x": 47,
+      "y": 122,
+      "width": 82,
+      "height": 14,
+      "texture": "multiblocked:textures/progress_bar/fe_bar.png",
+      "fillDirection": 0,
+      "capacity": 2147483647,
+      "maxReceive": 2147483647,
+      "maxExtract": 2147483647
+    },
+    "fluid": [
+      {
+        "cIO": 2,
+        "gIO": 2,
+        "mIO": 2,
+        "x": 79,
+        "y": 71,
+        "autoIO": false,
+        "tC": 10000000,
+        "w": 18,
+        "h": 18,
+        "fillDir": "ALWAYS_FULL"
+      }
+    ],
+    "background": "multiblocked:textures/gui/fluid_hatch_gui.png"
+  },
+  "properties": {
+    "rotationState": "ALL",
+    "showInJei": true,
+    "isOpaque": true,
+    "hasCollision": true,
+    "destroyTime": 1.5,
+    "explosionResistance": 10.0,
+    "harvestLevel": 1,
+    "stackSize": 64,
+    "tabGroup": "multiblocked"
+  },
+  "status": {
+    "unformed": {
+      "renderer": {
+        "state": {
+          "id": "contenttweaker:just_block",
+          "meta": 0
+        },
+        "type": "blockstate"
+      }
+    },
+    "idle": {
+      "parent": "unformed"
+    },
+    "working": {
+      "parent": "idle"
+    },
+    "suspend": {
+      "parent": "working"
+    }
+  },
+  "recipeMap": "ballandoretocrystal",
+  "basePattern": {
+    "structureDir": [
+      "LEFT",
+      "UP",
+      "BACK"
+    ],
+    "pattern": [
+      [
+        "A@A",
+        "BCB",
+        "BCB",
+        "DED"
+      ],
+      [
+        "FBF",
+        "CGC",
+        "CGC",
+        "HAH"
+      ],
+      [
+        "AIA",
+        "BCB",
+        "BCB",
+        "DHD"
+      ]
+    ],
+    "aisleRepetitions": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "predicates": {
+      "A": {
+        "states": [
+          {
+            "id": "bigreactors:reactorcasing",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "controller": {
+        "location": "stellarlight:better_dissolution_factory",
+        "type": "component"
+      },
+      "B": {
+        "states": [
+          {
+            "id": "mekanism:basicblock",
+            "meta": 8
+          }
+        ],
+        "type": "states"
+      },
+      "C": {
+        "states": [
+          {
+            "id": "mekanism:basicblock",
+            "meta": 10
+          }
+        ],
+        "type": "states"
+      },
+      "D": {
+        "states": [
+          {
+            "id": "mekanism:basicblock",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "initem": {
+        "capability": "item",
+        "type": "capability",
+        "io": "IN"
+      },
+      "F": {
+        "states": [
+          {
+            "id": "mekanism:basicblock",
+            "meta": 2
+          }
+        ],
+        "type": "states"
+      },
+      "G": {
+        "states": [
+          {
+            "id": "nuclearcraft:fluid_sulfuric_acid",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "H": {
+        "states": [
+          {
+            "id": "nuclearcraft:water_source_dense",
+            "meta": 0
+          }
+        ],
+        "type": "states"
+      },
+      "outitem": {
+        "capability": "item",
+        "type": "capability",
+        "io": "OUT"
+      }
+    },
+    "symbolMap": {
+      "@": [
+        "controller"
+      ],
+      "A": [
+        "A"
+      ],
+      "B": [
+        "B"
+      ],
+      "C": [
+        "C"
+      ],
+      "D": [
+        "D"
+      ],
+      "E": [
+        "initem"
+      ],
+      "F": [
+        "F"
+      ],
+      "G": [
+        "G"
+      ],
+      "H": [
+        "H"
+      ],
+      "I": [
+        "outitem"
+      ]
+    }
+  }
+}
