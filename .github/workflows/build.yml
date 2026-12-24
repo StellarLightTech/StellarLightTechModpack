@@ -1,0 +1,31 @@
+name: Build StellarLightTech
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [client, server]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python tools/pack.py build ${{ matrix.side }}
+      - uses: actions/upload-artifact@v6
+        with:
+          name: STL-${{ matrix.side }}-${{ github.sha }}
+          path: dist/*
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 14
