@@ -1,0 +1,13 @@
+name = "Pam's HarvestCraft"
+filename = "[食物]Pam's+HarvestCraft+1.12.2zd+Surprise+for+Yogcast.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "517071297474d50033aa097a2d0442b3f34bae75eb1ab3293d7f1d9a4cec0976"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2717443
+project-id = 221857

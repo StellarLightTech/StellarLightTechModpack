@@ -1,0 +1,13 @@
+name = "WorldEdit"
+filename = "worldedit-forge-mc1.12.2-6.1.10-SNAPSHOT-dist.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f7103d2dfb8d8f63e9dff1525359f2b8c6da9cd9e70688037668982b130b704d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2655056
+project-id = 225608

@@ -1,0 +1,13 @@
+name = "AttributeFix"
+filename = "[属性修复]AttributeFix-1.12.2-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3b2c7647668d42d6a488d03c7cf77941662494ea24d6cc806f6a15053ccd4628"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2643711
+project-id = 280510

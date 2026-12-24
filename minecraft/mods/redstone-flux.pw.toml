@@ -1,0 +1,13 @@
+name = "Redstone Flux"
+filename = "RedstoneFlux-1.12-2.1.0.6-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7d8063471243e161f624abe4ba311d490bd7719aedbcfcf84e555358e19c3e89"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2623090
+project-id = 270789

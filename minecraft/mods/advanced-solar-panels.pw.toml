@@ -1,0 +1,13 @@
+name = "Advanced Solar Panels"
+filename = "[高级太阳能]Advanced+Solar+Panels-4.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6530286f2cd6545f4d7b510d64199a1ec5a4f77915fea2f7274c9a0fbdbc011a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2652182
+project-id = 252714

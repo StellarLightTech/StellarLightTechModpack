@@ -1,0 +1,13 @@
+name = "AppleSkin"
+filename = "AppleSkin-mc1.12-1.0.9.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "9bff732c18adf82c4410a827b35d43b68b979f9ede6c2108b6b97550cf386188"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2496585
+project-id = 248787

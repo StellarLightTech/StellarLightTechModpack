@@ -1,0 +1,13 @@
+name = "FTB Library (Forge) (Legacy)"
+filename = "[前置]FTBLib-5.4.7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "623fc574f0227fec6cc9e26c3879a605f9b4499c0078ff085291901a5495a6ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2985811
+project-id = 237167

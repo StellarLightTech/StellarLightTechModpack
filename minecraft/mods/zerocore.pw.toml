@@ -1,0 +1,13 @@
+name = "ZeroCore 2"
+filename = "[前置]zerocore-1.12.2-0.1.2.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "fed0f20d19ed0c35f2b804a120419cfda398397e2aaa19e8494847b48c9ffb44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3194743
+project-id = 247921

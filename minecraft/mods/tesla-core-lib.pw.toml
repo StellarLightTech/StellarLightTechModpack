@@ -1,0 +1,13 @@
+name = "Tesla Core Lib"
+filename = "[工业先锋前置]tesla-core-lib-1.12.2-1.0.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "caf6ec0c4c53862cb0806af027f0153ac18f88f692434f620fbe1d135bda1c63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2891841
+project-id = 254602

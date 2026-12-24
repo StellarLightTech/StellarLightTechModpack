@@ -1,0 +1,13 @@
+name = "Shadowfacts' Forgelin"
+filename = "Forgelin-1.8.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ccfcad80ef73ab815875a91979128ed58c262c479c7c0e5da65b225954bee197"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2785465
+project-id = 248453

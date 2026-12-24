@@ -1,0 +1,13 @@
+name = "Mixin 0.7-0.8 Compatibility"
+filename = "[___MixinCompat-0.8___].jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1c7b61329e6b1aabcbc2d28eed8d803062f1f310d9f7511a8b74b1a4a53f490d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3045381
+project-id = 405327

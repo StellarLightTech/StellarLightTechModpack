@@ -1,0 +1,13 @@
+name = "Industrial Foregoing"
+filename = "[工业先锋]industrialforegoing-1.12.2-1.12.13-237.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8b6e1aa820d7d02571aeae818b4ab9aa2d78e0d3b277d7be6df53e3153ae9ea7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2745321
+project-id = 266515

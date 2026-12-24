@@ -1,0 +1,13 @@
+name = "ExtraBotany"
+filename = "[额外植物学]ExtraBotany-r1.1-57.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "90afe6142826f7c917c86f7ef7121e16b75740c5777d42e0a2a531a52bd525d8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2852776
+project-id = 299086

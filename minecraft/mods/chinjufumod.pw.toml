@@ -1,0 +1,13 @@
+name = "ChinjufuMod +JapaneseBlock"
+filename = "[装饰]ChinjufuMod[1.12.2]6.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "32861e87743dfa58615642861a5cdafd1c99626aec59dd1ef882aba40d9ed3df"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4647220
+project-id = 256178

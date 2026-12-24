@@ -1,0 +1,13 @@
+name = "OpenComputers"
+filename = "[OC]OpenComputers-MC1.12.2-1.8.9a+8ca336f.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a5d0fc97a809314529b55cac5ef5484b960cb364fc7f944148bcc0ac8694238f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6608365
+project-id = 223008

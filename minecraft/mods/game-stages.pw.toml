@@ -1,0 +1,13 @@
+name = "Game Stages"
+filename = "[阶段魔改]GameStages-1.12.2-2.0.115.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d41322aa386c7488a544c7fee5f05c64fe2636b64eb2314905c3e7f71821f51e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2716924
+project-id = 268655

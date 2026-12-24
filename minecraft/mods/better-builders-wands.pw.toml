@@ -1,0 +1,13 @@
+name = "Better Builder's Wands"
+filename = "[建筑手杖]BetterBuildersWands-1.12-0.11.1.245+69d0d70.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f10e9db9cee878032dd674068bc12e6b871d88b83360e7d6ff207023dea7beed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2443194
+project-id = 238403

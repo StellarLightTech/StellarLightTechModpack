@@ -1,0 +1,13 @@
+name = "Extra Utilities"
+filename = "[更多实用设备]extrautils2-1.12-1.9.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6c1809eb2222604ebf3c051e1c7834b84049013b537633c2e5a1b0077ef9a940"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2678374
+project-id = 225561

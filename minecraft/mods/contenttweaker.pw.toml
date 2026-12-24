@@ -1,0 +1,13 @@
+name = "ContentTweaker"
+filename = "[魔改]ContentTweaker-1.12.2-4.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3371fcccdda4c0701e0991d576db58e2806046c2cb27c22c1e52764080f0e3e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3331364
+project-id = 237065

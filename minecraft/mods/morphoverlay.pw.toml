@@ -1,0 +1,13 @@
+name = "MorphOverlay"
+filename = "morphoverlay-1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "bde1ea2b1d0f2eda1c43108eea60e8282c5298e174f28f563b9ea313e99e93e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6902995
+project-id = 1329068

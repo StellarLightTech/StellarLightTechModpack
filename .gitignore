@@ -1,3 +1,9 @@
 /dist/
 __pycache__/
 *.pyc
+/packwiz.exe
+/minecraft/*.zip
+/minecraft/mods/*.jar
+/minecraft/mods/*.disabled
+/minecraft/mods/memory_repo/
+/minecraft/mods/1.12.2/

@@ -1,0 +1,13 @@
+name = "It's the little things"
+filename = "itlt-1.12-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "4f29957049a07d9123307dbacf9b4e954948495d355e319ef375bb9d33b1b032"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2432201
+project-id = 232791

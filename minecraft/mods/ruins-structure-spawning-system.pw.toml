@@ -1,0 +1,13 @@
+name = "Ruins (Structure Spawning System)"
+filename = "[遗迹]Ruins-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c9d4c4761f88e9e2e453778fd48d33288b48e07846e1fc578a5eea56ba0b888c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2721268
+project-id = 227873

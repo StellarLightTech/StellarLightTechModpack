@@ -1,0 +1,13 @@
+name = "Baubles"
+filename = "[前置]Baubles-1.12-1.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b32010b2f2778aa1188585e7ead91ad46d4cb2c715f9c778a61848ba7fe51f8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2518667
+project-id = 227083

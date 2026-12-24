@@ -1,0 +1,13 @@
+name = "B.A.S.E"
+filename = "[前置]base-1.12.2-3.13.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8505982eb3204997dc965d1a6e22a6d0bc5df04de45d8ea6eb2b154426a9f591"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2722575
+project-id = 246996

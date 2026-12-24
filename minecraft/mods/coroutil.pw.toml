@@ -1,0 +1,13 @@
+name = "CoroUtil"
+filename = "coroutil-1.12.1-1.2.32.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6e14038ad010c7ca7689987dee544d95a545756d84a522a16fc6e4dfd6df1c86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2733489
+project-id = 237749

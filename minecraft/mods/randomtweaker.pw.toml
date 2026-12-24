@@ -1,0 +1,13 @@
+name = "RandomTweaker"
+filename = "[魔改]RandomTweaker-1.3.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1d2b40ff8023db8a5e1e90fafad0f8fa5abc8b23831677a6cc2c5c0da510291d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4707860
+project-id = 514170

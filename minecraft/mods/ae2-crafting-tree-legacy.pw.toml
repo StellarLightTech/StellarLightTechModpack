@@ -1,0 +1,13 @@
+name = "AE2 Crafting Tree - Legacy"
+filename = "[AE2]AE2CT-Legacy-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c05242281b81702f7b119299ca641c292fb7213d947cfe01df84387ecb2fc8e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5811529
+project-id = 1121489

@@ -1,0 +1,13 @@
+name = "OC Sensors"
+filename = "[OC]ocsensors-1.0.4-b23.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d5ee7355a20a4d868ec674b8ce373152a27b08969b131e078fff5ce3956ce404"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2525195
+project-id = 269054

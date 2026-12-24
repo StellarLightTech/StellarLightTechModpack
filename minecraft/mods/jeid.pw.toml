@@ -1,0 +1,13 @@
+name = "JustEnoughIDs"
+filename = "JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b556c5b98ea754a764ba0b0c863878d23fac2f750d0a4b5798dce14afbc7e2b1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3581715
+project-id = 296289

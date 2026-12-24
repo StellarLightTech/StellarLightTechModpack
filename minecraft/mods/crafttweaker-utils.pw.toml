@@ -1,0 +1,13 @@
+name = "CraftTweaker Utils"
+filename = "[魔改]crafttweakerutils-0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8c57817ac047b85b70ac2654f05431de344c18b05476deac2987094274b44ca5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3084399
+project-id = 303213

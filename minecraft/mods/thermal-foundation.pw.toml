@@ -1,0 +1,13 @@
+name = "Thermal Foundation"
+filename = "[热力]ThermalFoundation-1.12.2-2.6.3.27-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f7c424aa09860dbb151252dfe58920d8df62c0e9193d6b733ceb26fc7c4a0357"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2715788
+project-id = 222880

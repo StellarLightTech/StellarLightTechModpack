@@ -1,0 +1,13 @@
+name = "EnderCore"
+filename = "[前置]EnderCore-1.12.2-0.5.76.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "589a5c20816025835b00874d8de5b52544a3cdb508c391a9389d1f70ef20ab2e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2972849
+project-id = 231868

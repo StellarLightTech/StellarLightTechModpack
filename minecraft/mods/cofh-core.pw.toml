@@ -1,0 +1,13 @@
+name = "CoFH Core"
+filename = "[前置]CoFHCore-1.12.2-4.6.3.27-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d71bf404bd9031774f6ad49f4844a6aac008a9d830f8510fa67ea81404e990ed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2716100
+project-id = 69162

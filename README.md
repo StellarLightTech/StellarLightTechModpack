@@ -26,7 +26,18 @@
 
 ## 维护与构建
 
-仓库使用 `main` 单一源，参考 [Mystic Star Arcane](https://github.com/Mystic-Star-Arcane/Mystic-Star_Arcane) 的双端分离思路。`minecraft/` 保存发行资源，`mods.lock.json` 记录原始文件名、SHA-256、端别和 CurseForge 项目/文件 ID。`bundled/` 按哈希分片保存随包文件，构建时校验并还原，不要直接复制分片到 mods。这里使用自有锁文件，不是可直接运行 packwiz refresh 的目录。
+采用与 [Mystic Star Arcane](https://github.com/Mystic-Star-Arcane/Mystic-Star_Arcane) 相同的 Packwiz 目录布局。`main` 是双端共同来源，服务端按端别过滤，避免维护两套配置。
+
+| 位置 | 维护方式 |
+| --- | --- |
+| `minecraft/pack.toml`、`minecraft/index.toml` | 整合包版本、Forge 版本及 Packwiz 文件索引 |
+| `minecraft/mods/*.pw.toml` | 每个 CurseForge 模组一份元数据，`filename` 为游戏文件名，`side` 为 `both` / `client` / `server` |
+| `minecraft/mods/submods/common/` | 双端本地 JAR |
+| `minecraft/mods/submods/client/`、`server/` | 仅对应端加载的本地 JAR |
+
+本地模组保留原文件名。超过 100 MiB 的 JAR 拆成 `原文件名.part000` 等分片，旁边的 `.sha256` 校验完整 JAR。不要将分片直接放进游戏。`submods/` 与参考包一样从 Packwiz 索引排除；直接执行 `packwiz curseforge export` 不会包含本地模组。发布请使用下方脚本，它在临时目录调用 Packwiz 导出清单，按端别加入本地模组并校验，不移动源文件。
+
+安装 Git、Python 3.11+ 和 Packwiz。Windows 可把 `packwiz.exe` 放在仓库根目录（不提交），其他环境将 `packwiz` 加入 PATH。直接编辑资源或元数据后，先在 `minecraft` 目录执行 `..\packwiz.exe refresh`，再提交索引、元数据和资源。游戏目录推送脚本会自动刷新。当前安装脚本以 CurseForge 元数据为准，不要将未识别的 JAR 放在仓库 `minecraft/mods` 顶层。
 
 推送 main、推送 v 开头的标签、PR 或手动运行 Actions 都会分别构建双端清单包，产物保留 14 天。云端不含游戏本体、启动器、账号或存档。构建校验不等于游戏启动测试。
 
@@ -44,7 +55,7 @@ python tools/pack.py build server 'D:\sd\.minecraft'
 退出游戏后，在与 `.minecraft` 同级的 `packwiz-dev` 仓库运行 `PullFromPackwiz.cmd` 或 `PushToPackwiz.cmd`，也可以传入游戏目录的绝对路径。需要 Git、Python 3.11+ 和可访问 GitHub 的网络。脚本默认使用 127.0.0.1:7897 代理，可用 HTTP_PROXY / HTTPS_PROXY 覆盖。
 
 - **拉取**只快进 main；仅适用于基于当前提交、保留原包文件名的维护实例，不是全新安装器。本地有差异则停止；更新前将被替换的文件备份到实例上级目录。缺少精确 CurseForge 依赖时先用对应构建安装新客户端，再用新副本建立维护目录。
-- **推送**要求远程与本地提交一致，从实例读取 config、fixResource、resourcepacks、resources、scripts 和顶层有效 JAR。新增或换版的 JAR 默认停止；确认有随包发布权限后，设置 `$env:STL_ALLOW_BUNDLE='1'` 再运行，并在确认前检查端别与暂存差异。输入 `PUSH` 才会提交并推送。取消后保留暂存修改，可在 Git 中继续审核。手动调整端别请直接编辑锁文件并重建双端。
+- **推送**要求远程与本地提交一致，从实例读取 config、fixResource、resourcepacks、resources、scripts 和顶层有效 JAR。新增或换版 JAR 会在临时副本中用 Packwiz 匹配 CurseForge，未匹配时默认停止；确认有随包发布权限后，设置 `$env:STL_ALLOW_BUNDLE='1'` 再运行，并在确认前检查端别与暂存差异。输入 `PUSH` 才会提交并推送。取消后保留暂存修改，可在 Git 中继续审核。手动调整端别请编辑 `.pw.toml` 的 `side` 或移动本地模组到对应子目录，刷新索引后重建双端。
 - 不要提交启动器、凭据、日志、地图、存档或个人配置。源实例中名为 `Fix4Log4J-Forge1.12.2-BukkitAny-1.2.3.jar` 的文件为 HTML，不作为模组加载。
 
 ## 制作组与授权

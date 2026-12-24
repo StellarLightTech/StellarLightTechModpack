@@ -1,0 +1,13 @@
+name = "Akashic Tome"
+filename = "[书]AkashicTome-1.2-12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4edda1cb9a1eb9240b7c9087dfc0347b0f75c29f7239299991b27324524b167f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2648656
+project-id = 250577

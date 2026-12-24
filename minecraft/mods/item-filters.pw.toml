@@ -1,0 +1,13 @@
+name = "Item Filters"
+filename = "[物品过滤器]ItemFilters-1.0.3.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c0a32e575ee7bcaebd2c485afd9109859de4b80fdc94d7991ca6718390bd56ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2699980
+project-id = 309674

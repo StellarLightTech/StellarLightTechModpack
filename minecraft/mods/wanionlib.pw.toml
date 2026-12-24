@@ -1,0 +1,13 @@
+name = "WanionLib"
+filename = "[前置]WanionLib-1.12.2-2.91.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6dbb4140af8171d07752abfe225d6ad0a6981b4dc143b53d78fed4ea0ea3f00c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4623135
+project-id = 253043

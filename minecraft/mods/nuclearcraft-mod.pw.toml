@@ -1,0 +1,13 @@
+name = "NuclearCraft"
+filename = "[核电工艺]NuclearCraft-2.18y-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1e4f7d787f4c8350eaaf1527571d6da44cc08d1ab008970786487edebbdebf5a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3074246
+project-id = 226254

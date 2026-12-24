@@ -1,0 +1,13 @@
+name = "Thaumic Augmentation"
+filename = "[神秘进阶]ThaumicAugmentation-1.12.2-2.1.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7cae0afdd3b53569534c45d480d78aa988e6fdfff868c5c669b13fe6f4f28ab1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5129455
+project-id = 319441

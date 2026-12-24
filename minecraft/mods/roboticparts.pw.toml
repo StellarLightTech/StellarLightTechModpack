@@ -1,0 +1,13 @@
+name = "Robotic Parts"
+filename = "[义肢]cyberware-1.12.2-0.2.11.29.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "be9ddb160c15b14aaa50f838050f07da41b324c68124681b3905ea02cd239b81"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3366534
+project-id = 283377

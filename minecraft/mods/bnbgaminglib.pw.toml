@@ -1,0 +1,13 @@
+name = "BNBGamingLib"
+filename = "!BNBGamingLib.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "868c7810de85e43913dc42d8b1443d5316a71ecc19e5983e5aa6cda69ed4db5d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2698688
+project-id = 229587

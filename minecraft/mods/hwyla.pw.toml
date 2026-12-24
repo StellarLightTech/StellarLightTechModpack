@@ -1,0 +1,13 @@
+name = "Hwyla"
+filename = "Hwyla-1.8.23-B38_1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "132e0b8c14dd80973eb9e8f767a972aa585865ebe062693aed93f4a850d34a68"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2506337
+project-id = 253449

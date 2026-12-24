@@ -1,0 +1,13 @@
+name = "IC2 Tweaker"
+filename = "[魔改]ic2-tweaker-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "90c90fc6f3b9231f7d7623001d29b16c58cd874abf29b190557cb59485cb914c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2666979
+project-id = 311846

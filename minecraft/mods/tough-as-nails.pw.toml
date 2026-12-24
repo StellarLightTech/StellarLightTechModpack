@@ -1,0 +1,13 @@
+name = "Tough As Nails"
+filename = "[意志坚定]ToughAsNails-1.12.2-3.1.0.141-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "bc2e0190e54b85bb00285f2c5f7027aa7f2efdee69e3f85aef29cd4764dc66f3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2710969
+project-id = 246391

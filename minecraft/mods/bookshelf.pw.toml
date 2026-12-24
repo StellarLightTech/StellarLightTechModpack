@@ -1,0 +1,13 @@
+name = "Bookshelf"
+filename = "[阶段魔改]Bookshelf-1.12.2-2.3.590.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "043afbddfd567e753a893f5a8f0e052db7c45209a08d09d9dcf32cadca764109"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2836960
+project-id = 228525

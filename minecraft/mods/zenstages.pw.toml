@@ -1,0 +1,13 @@
+name = "ZenStages"
+filename = "[阶段魔改]enstages-0.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "022dfda254349d740bc26520a8e809cd4ae8855556d4366086b5f0d860305b08"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2974926
+project-id = 296384

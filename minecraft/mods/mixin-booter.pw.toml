@@ -1,0 +1,13 @@
+name = "MixinBooter"
+filename = "!mixinbooter-10.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c74998ccd73e6722b2b1f0d236c7b9c0b34572a892a3810d5e49557d96a356bd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6344449
+project-id = 419286

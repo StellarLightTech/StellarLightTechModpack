@@ -1,0 +1,13 @@
+name = "Refined Storage Large Patterns"
+filename = "[RS]RSLargePatterns-1.12.2-1.0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ca4f3aba5a71802e7fe83953fe28b13d9cee7f48843387a66a827d90b0df9491"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2893262
+project-id = 364852

@@ -1,0 +1,13 @@
+name = "MJRLegends Lib"
+filename = "[前置]MJRLegendsLib-1.12.2-1.1.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6d452980088f6fc353812b5d502540338d1a7f6877dda66ab7c7f04bb5dc082c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2793580
+project-id = 284331

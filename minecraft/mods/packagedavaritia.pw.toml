@@ -1,0 +1,13 @@
+name = "PackagedAvaritia"
+filename = "[封包]PackagedAvaritia-1.12.2-1.0.2.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d24cb17a8bea9cc2e80c7347129b51e7d549f2aa0a40fd8e8f5e3515f4607a1a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4479519
+project-id = 308383

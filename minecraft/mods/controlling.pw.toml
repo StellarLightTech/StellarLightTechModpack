@@ -1,0 +1,13 @@
+name = "Controlling"
+filename = "Controlling-3.0.12.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "0f8c848d0e715142cb9e8af9a9b5cf369c89ab4bda784c200538083e556ef3a6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4428378
+project-id = 250398

@@ -1,0 +1,13 @@
+name = "p455w0rd's Library"
+filename = "[前置]p455w0rdslib-1.12.2-2.3.161.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e5844c044d9f2ce2f23eef84d95eea8cc1f2c5581874bd01410e7d103b90a424"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2830265
+project-id = 255232

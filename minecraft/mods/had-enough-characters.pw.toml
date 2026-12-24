@@ -1,0 +1,13 @@
+name = "Had Enough Characters"
+filename = "hecharacters-1.12.2-1.4.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "42de8661f780142f2d44f266bddf4ed06dc2434150ad9505758b2a5c4a7cca90"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4874506
+project-id = 640802

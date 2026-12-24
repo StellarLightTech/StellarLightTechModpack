@@ -1,0 +1,13 @@
+name = "Had Enough Items"
+filename = "HadEnoughItems_1.12.2-4.38.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b2fdbd5da274042ecab967cee6cf288e51c7797c0c6fb211783e099ee16124bb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9596190
+project-id = 557549

@@ -1,0 +1,13 @@
+name = "VeinMiner"
+filename = "连锁挖矿VeinMiner-1.12-0.38.2.647+b31535a (1).jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f0dae2a977ba8e577bb09af05e4aab99d6adf9e4d01132bb3604cd0201399d46"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2528295
+project-id = 67133

@@ -1,0 +1,13 @@
+name = "FPS Reducer"
+filename = "FpsReducer-mc1.12.2-1.20.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "4c04d17010c77196226bb5f2a64c4c8dc348c144ce6183906d6ff301227780d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3362160
+project-id = 280294

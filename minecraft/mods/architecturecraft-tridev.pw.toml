@@ -1,0 +1,13 @@
+name = "ArchitectureCraft - TridentMC Version"
+filename = "[建筑]architecturecraft-1.12-3.108.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "34a864afeceb60f744b5071ba625de5d294143f7c08740642cb21482b288bd7e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4344128
+project-id = 277631

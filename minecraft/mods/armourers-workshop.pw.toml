@@ -1,0 +1,13 @@
+name = "Armourer's Workshop"
+filename = "[时装]Armourers-Workshop-1.12.2-0.51.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0abc8622e3a40c822a603e54065dbd0670c77bf73993487da8ef8c209e5afbe0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3101995
+project-id = 229523

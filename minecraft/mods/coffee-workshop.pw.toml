@@ -1,0 +1,13 @@
+name = "Coffee Workshop"
+filename = "[食物]CoffeeWorkshop_V1.2.8.1_MC1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1075369dc050c12102fe248a6be326b479317381b7b578f71878b1dda445d989"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2712306
+project-id = 298935

@@ -1,0 +1,13 @@
+name = "McJtyLib"
+filename = "[前置]mcjtylib-1.12-3.5.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "af7d2b3c421329e7b97202302a072867e7c9bd73c5b8fab9bdb3a76fbfe474e3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2745846
+project-id = 233105

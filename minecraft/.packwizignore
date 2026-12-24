@@ -1,0 +1,5 @@
+/mods/submods/
+/mods/memory_repo/
+/mods/1.12.2/
+/mods/*.disabled
+/*.zip

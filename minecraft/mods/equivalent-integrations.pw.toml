@@ -1,0 +1,13 @@
+name = "Equivalent Integrations"
+filename = "[等价]EquivalentIntegrations-0.4.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ca13a15974ff71b6acd8fb7cd17f86a74430ff51f7a620a1c7c20db2ce77b19b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2706338
+project-id = 298341

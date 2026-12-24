@@ -1,0 +1,13 @@
+name = "CraftTweaker Integration"
+filename = "[魔改]ctintegration-1.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "dce7ac00b4f4d94e46799309328c3d72ed16d894aa927f568fa99d59bb31d5b0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3311656
+project-id = 435298

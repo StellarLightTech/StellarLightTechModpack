@@ -1,0 +1,13 @@
+name = "Iron Chests"
+filename = "[更多箱子]ironchest-1.12.2-7.0.54.838.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e5867749d8e26c661735d86a70d6df4f1e9f669cd5756fa9971bde44634c88e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2638052
+project-id = 228756

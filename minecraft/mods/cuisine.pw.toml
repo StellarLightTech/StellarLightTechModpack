@@ -1,0 +1,13 @@
+name = "Cuisine 🍳"
+filename = "[食物]Cuisine-0.5.22-build929.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3b7e09ca029edbdd3ab05d9c493183f0cf4ebbca8078592613e628224f42e94f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2932722
+project-id = 303694

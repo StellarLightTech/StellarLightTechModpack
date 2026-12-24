@@ -1,0 +1,13 @@
+name = "Refined Storage"
+filename = "[RS]refinedstorage-1.6.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ebdf868db673b2a22233e5e08e7c14ad937b10e2997c4c28a4511ffdd2544f8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2940914
+project-id = 243076

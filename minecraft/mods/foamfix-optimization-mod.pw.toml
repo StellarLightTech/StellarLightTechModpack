@@ -1,0 +1,13 @@
+name = "Foam​Fix"
+filename = "foamfix-0.10.15-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e6752973cf884f96fcd3835fe6c184b3b4180a27fd955ca07c561cf77e837dda"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3973967
+project-id = 278494

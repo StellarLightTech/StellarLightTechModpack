@@ -1,0 +1,13 @@
+name = "Thermal Expansion"
+filename = "[热力]ThermalExpansion-1.12.2-5.5.4.43-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "08ac2de31e9cc0c174c2795f9371cb209d3251ea18210ec682d1816f1e39b08a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2715789
+project-id = 69163

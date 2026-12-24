@@ -1,0 +1,13 @@
+name = "Mekanism"
+filename = "[通用机械]Mekanism-1.12.2-9.8.3.390.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "17573e0c3b2ff9d071a719a06a84c8cd89ca26d1ea3bd7f6e9f3842c4df88ea1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2835175
+project-id = 268560

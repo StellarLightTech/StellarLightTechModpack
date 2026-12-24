@@ -1,0 +1,13 @@
+name = "Item Stages"
+filename = "[阶段魔改]ItemStages-1.12.2-2.0.49.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "018b92836d4993f8038f82a668fcd4dca32e1b62459406c8e6d7047cebc160e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2696766
+project-id = 280316

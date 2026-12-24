@@ -4,11 +4,10 @@ import hashlib, json, os, shutil, subprocess, sys, tempfile, tomllib, zipfile
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 PACK = Path('minecraft')
-LOCK = Path('mods.lock.json')
-STORE = Path('bundled')
+MODS = PACK/'mods'
+STORE = MODS/'submods'
 DIST = Path('dist')
-VERSION = '1.12.2'
-FORGE = '14.23.5.2864'
+
 DIRS = ('config','resources','resourcepacks','scripts','fixResource')
 IGNORE = {'config/appliedenergistics2/items.csv','config/jei/worldsettings.cfg',
           'config/customloadingscreen_timings.nbt','config/thaumicjei_itemstack_aspects.json',
@@ -43,73 +42,175 @@ def jars(base):
             raise ValueError(p)
         yield p
 
-def read():
-    mods = json.loads(LOCK.read_text('utf8'))
-    if len({m['name'].lower() for m in mods}) != len(mods):
-        raise ValueError('Duplicate mod name')
-    for m in mods:
-        if any(c in m['name'] for c in '/\\:') or not m['name'].endswith('.jar') or len(m['sha256'])!=64 or not all(c in '0123456789abcdef' for c in m['sha256']) or m['side'] not in ('client','both','server'):
-            raise ValueError(m['name'])
-    return mods
+def pw(cwd,*args):
+    exe = ROOT/'packwiz.exe' if os.name=='nt' and (ROOT/'packwiz.exe').exists() else 'packwiz'
+    result = subprocess.run([exe,*args,'-y'],cwd=cwd,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+    if result.returncode:
+        raise RuntimeError(result.stdout.decode('utf8','replace')[-2000:])
 
-def ingest(game, metadata=None):
-    if not all((game/d).is_dir() for d in (*DIRS,'mods')):
-        raise ValueError('Incomplete game directory')
-    known = {m['sha256']:m for m in read()} if LOCK.exists() else {}
-    cf = {}
-    if metadata:
-        for p in metadata.glob('*.pw.toml'):
-            t = tomllib.loads(p.read_text('utf8'))
-            if t['download']['hash-format']=='sha1':
-                cf[t['download']['hash']] = t['update']['curseforge']
-    mods, used = [],set()
-    for p in jars(game):
-        h = digest(p)
-        if h in known:
-            m = dict(known[h],name=p.name)
-        else:
-            m = dict(name=p.name,sha256=h,side='client' if p.name.lower().startswith(CLIENT) else 'both')
-            info = cf.get(digest(p,'sha1'))
-            if info:
-                m['curseforge']=info
-            else:
-                if not metadata and os.environ.get('STL_ALLOW_BUNDLE')!='1':
-                    raise ValueError('Review redistribution and side before adding: '+p.name)
-                STORE.mkdir(exist_ok=True)
-                with p.open('rb') as f:
-                    i=0
-                    while chunk:=f.read(45*1024*1024):
-                        (STORE/f'{h}.{i:03}').write_bytes(chunk)
-                        i+=1
-        mods.append(m)
-        used.add(h)
-    if not mods or len(used)!=len(mods):
-        raise ValueError('Empty or duplicate mods')
-    src, old = dict(files(game)), dict(files(PACK))
+
+def metadata(path):
+    return tomllib.loads(path.read_text('utf8'))
+
+
+def validate_index():
+    idx=PACK/'index.toml'
+    if digest(idx)!=metadata(PACK/'pack.toml')['index']['hash']:
+        raise ValueError('Packwiz index hash mismatch; run packwiz refresh')
+    indexed={entry['file']:entry['hash'] for entry in metadata(idx)['files']}
+    actual={k:digest(p) for k,p in files(PACK)}
+    actual.update({p.relative_to(PACK).as_posix():digest(p) for p in MODS.glob('*.pw.toml')})
+    if indexed!=actual:
+        diff=[k for k in indexed.keys()|actual.keys() if indexed.get(k)!=actual.get(k)]
+        raise ValueError('Run packwiz refresh; index differs: '+str(diff[:5]))
+
+
+def local_paths(p):
+    if p.suffix=='.jar': return [p]
+    parts=sorted(q for q in p.parent.iterdir() if q.name.startswith(p.stem+'.part'))
+    if not parts or any(q.name!=f'{p.stem}.part{i:03}' for i,q in enumerate(parts)):
+        raise ValueError('Invalid split mod: '+str(p))
+    return parts
+
+
+def entries():
+    result=[]
+    for p in sorted(MODS.glob('*.pw.toml')):
+        t=metadata(p)
+        algo=t['download']['hash-format']
+        if algo not in ('sha1','sha256','sha512'): raise ValueError(p)
+        result.append((dict(name=t['filename'],side=t.get('side','both'),curseforge=t['update']['curseforge'],**{algo:t['download']['hash']}),p))
+    seen=set()
+    for folder,side in [('client','client'),('common','both'),('server','server')]:
+        for p in sorted((STORE/folder).glob("*")):
+            if p.suffix=='.jar':
+                name,h=p.name,digest(p)
+            elif p.name.endswith('.jar.sha256'):
+                name,h=p.stem,p.read_text('ascii').strip()
+                seen.update(local_paths(p))
+            elif p.name=='.gitkeep' or '.jar.part' in p.name: continue
+            else: raise ValueError(p)
+            result.append((dict(name=name,side=side,sha256=h),p))
+    if set(STORE.rglob('*.jar.part*'))!=seen: raise ValueError('Orphan mod parts')
+    names=set()
+    for m,p in result:
+        n=m['name']
+        if any(c in n for c in '/\\:') or not n.endswith('.jar') or n.lower() in names or m['side'] not in ('client','server','both'):
+            raise ValueError(p)
+        names.add(n.lower())
+    return sorted(result,key=lambda item:item[0]['name'])
+
+
+def read():
+    return [m for m,_ in entries()]
+
+
+def algorithm(m):
+    return next(a for a in ('sha256','sha1','sha512') if a in m)
+
+
+def fingerprint(m):
+    return m[algorithm(m)]
+
+
+def write_meta(p,dest,jar,side):
+    import re
+    text=p.read_text('utf8')
+    for key,value in [('filename',jar.name),('side',side),('hash-format','sha256'),('hash',digest(jar))]:
+        text=re.sub('^'+key+' = .*$',lambda _:key+' = '+json.dumps(value,ensure_ascii=False),text,flags=re.M)
+    dest.write_text(text,encoding='utf8',newline='\n')
+
+
+def bundle(jar,side):
+    folder=STORE/('common' if side=='both' else side)
+    folder.mkdir(parents=True,exist_ok=True)
+    if jar.stat().st_size<=100*1024**2:
+        shutil.copyfile(jar,folder/jar.name)
+        return
+    with jar.open('rb') as f:
+        i=0
+        while data:=f.read(45*1024**2):
+            (folder/f'{jar.name}.part{i:03}').write_bytes(data)
+            i+=1
+    (folder/(jar.name+'.sha256')).write_text(digest(jar)+'\n',encoding='ascii',newline='\n')
+
+
+def ingest(game):
+    if not all((game/d).is_dir() for d in (*DIRS,'mods')): raise ValueError('Incomplete game directory')
+    oldmods={m['name']:(m,p) for m,p in entries() if m['side']!='server'}
+    incoming={p.name:p for p in jars(game)}
+    if not incoming: raise ValueError('Empty mods folder')
+    keep={n for n,(m,p) in oldmods.items() if n in incoming and digest(incoming[n],algorithm(m))==fingerprint(m)}
+    new=[p for n,p in incoming.items() if n not in keep]
+    with tempfile.TemporaryDirectory() as tmp:
+        base=Path(tmp); found={}
+        if new:
+            (base/'mods').mkdir()
+            shutil.copyfile(PACK/'pack.toml',base/'pack.toml')
+            (base/'index.toml').touch()
+            for jar in new: shutil.copyfile(jar,base/'mods'/jar.name)
+            pw(base,'curseforge','detect')
+            for p in (base/'mods').glob('*.pw.toml'):
+                d=metadata(p)['download'];found[d['hash']]=p
+        plan=[]
+        for jar in new:
+            side=oldmods[jar.name][0]['side'] if jar.name in oldmods else ('client' if jar.name.lower().startswith(CLIENT) else 'both')
+            meta=found.get(digest(jar,'sha1')) or found.get(digest(jar))
+            if not meta and os.environ.get('STL_ALLOW_BUNDLE')!='1': raise ValueError('Review redistribution before bundling: '+jar.name)
+            plan.append((jar,side,meta))
+        for n,(m,p) in oldmods.items():
+            if n in keep: continue
+            if p.suffix=='.sha256':
+                for part in local_paths(p): part.unlink()
+            p.unlink()
+        for jar,side,meta in plan:
+            if meta:
+                dest=MODS/meta.name
+                if dest.exists(): raise ValueError('Duplicate project: '+str(dest))
+                write_meta(meta,dest,jar,side)
+            else: bundle(jar,side)
+    src,old=dict(files(game)),dict(files(PACK))
     for k,p in src.items():
         q=PACK/k
         q.parent.mkdir(exist_ok=True,parents=True)
         if not q.exists() or digest(p)!=digest(q): shutil.copyfile(p,q)
     for k in old.keys()-src.keys(): old[k].unlink()
-    for p in STORE.glob('*.*'):
-        if p.stem not in used and p.stem in known: p.unlink()
-    LOCK.write_text(json.dumps(mods,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
+    pw(PACK,'refresh')
+
 
 def materialize(mods,dest,game=None):
     dest.mkdir(parents=True,exist_ok=True)
-    sources = {digest(p):p for p in jars(game)} if game else {}
+    paths={m['name']:p for m,p in entries()}
+    sources={}
+    if game:
+        for a in {algorithm(m) for m in mods if 'curseforge' in m}:
+            sources.update({digest(p,a):p for p in jars(game)})
     for m in mods:
-        h=m['sha256']
-        out=dest/m['name']
+        h=fingerprint(m);out=dest/m['name']
         if 'curseforge' in m:
             if not game: continue
             if h not in sources: raise ValueError('Missing exact source: '+m['name'])
             shutil.copyfile(sources[h],out)
         else:
             with out.open('wb') as f:
-                for part in sorted(STORE.glob(h+'.*')):
+                for part in local_paths(paths[m['name']]):
                     with part.open('rb') as s: shutil.copyfileobj(s,f)
-        if digest(out)!=h or not zipfile.is_zipfile(out): raise ValueError(out)
+        if digest(out,algorithm(m))!=h or not zipfile.is_zipfile(out): raise ValueError(out)
+
+
+def export(base,side,out,refs):
+    # Only export selected metadata. Local JARs and side-specific resources are added below.
+    staging=base/'packwiz'
+    (staging/'mods').mkdir(parents=True)
+    shutil.copyfile(PACK/'pack.toml',staging/'pack.toml')
+    (staging/'index.toml').touch()
+    for m,p in entries():
+        if 'curseforge' in m and m['side'] in ('both',side): shutil.copyfile(p,staging/'mods'/p.name)
+    pw(staging,'curseforge','export','--side',side,'-o',str(out.resolve()))
+    with zipfile.ZipFile(out) as z:
+        manifest=json.loads(z.read('manifest.json'))
+        pairs=lambda items: sorted((x['projectID'],x['fileID']) for x in items)
+        if pairs(manifest['files'])!=pairs(refs): raise ValueError('Packwiz export differs from metadata')
 
 def include(k,side):
     return side=='client' or not k.lower().startswith(('resourcepacks/','resources/mainmenu/','resources/image/',*('config/'+i for i in UI)))
@@ -119,15 +220,16 @@ def build(side,game=None):
     mods=[m for m in read() if m['side'] in ('both',side)]
     refs=[dict(projectID=c['project-id'],fileID=c['file-id'],required=True) for m in mods if (c:=m.get('curseforge'))]
     if len(set(r['projectID'] for r in refs))!=len(refs): raise ValueError('Duplicate CurseForge project')
-    manifest=dict(minecraft=dict(version=VERSION,modLoaders=[dict(id='forge-'+FORGE,primary=True)]),manifestType='minecraftModpack',manifestVersion=1,name='StellarLightTech '+side,author='StellarLightTech',version=os.getenv('GITHUB_SHA','local')[:10],files=refs,overrides='overrides')
+    validate_index()
+    VERSION=metadata(PACK/'pack.toml')['versions']['minecraft']
     DIST.mkdir(exist_ok=True)
     out=DIST/f'STL-{VERSION}-{side}-{"full" if game else "curseforge"}.zip'
     prefix='' if game else 'overrides/'
     with tempfile.TemporaryDirectory() as tmp:
         base=Path(tmp)
         materialize(mods,base/'mods',game)
-        with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
-            if not game: z.writestr('manifest.json',json.dumps(manifest,indent=2))
+        if not game: export(base,side,out,refs)
+        with zipfile.ZipFile(out,'w' if game else 'a',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
             for k,p in files(PACK):
                 if include(k,side): z.write(p,prefix+k)
             for p in sorted((base/'mods').glob('*.jar')): z.write(p,prefix+'mods/'+p.name,zipfile.ZIP_STORED)

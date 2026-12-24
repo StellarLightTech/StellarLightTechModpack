@@ -1,0 +1,13 @@
+name = "Not Enough Energistics"
+filename = "NotEnoughEnergistics-1.12.2-2.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ba4c2cd2bfa92e60e5f563a57a1ec0093a8dc8400e0d0f570d1b17bbf5e03d6e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6325382
+project-id = 515565

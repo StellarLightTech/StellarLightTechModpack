@@ -1,0 +1,13 @@
+name = "YM-Additions"
+filename = "[AE2]ymadditions-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a06c70a6aff9e54d90f345ada92284dd3cfeb266a646e0c8464868abe437eb00"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9509334
+project-id = 1217367

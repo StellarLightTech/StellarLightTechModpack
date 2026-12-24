@@ -1,0 +1,13 @@
+name = "The Aurorian"
+filename = "[极光]theaurorian-1.12.2-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0d5b7266f917ded62d1e1a2ca91bc289246106e5eba705938558c12ff291e762"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4981736
+project-id = 352137

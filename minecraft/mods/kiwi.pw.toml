@@ -1,0 +1,13 @@
+name = "Kiwi 🥝 (Neo/Forge)"
+filename = "[前置]Kiwi-1.12.2-0.5.3.32.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b111a863a2bde3ab679b19b97f7967f18f56a3a9b87dee6218bad351d7fdb45c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2704824
+project-id = 303657

@@ -1,0 +1,13 @@
+name = "ModTweaker"
+filename = "[魔改]modtweaker-4.0.18.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "99bf2e334138dd1f91395f32180190cdabd47e7ce4a9b288f0c5b11c0875cda2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2881277
+project-id = 220954

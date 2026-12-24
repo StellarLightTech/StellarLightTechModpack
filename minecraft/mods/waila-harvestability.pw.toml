@@ -1,0 +1,13 @@
+name = "Waila Harvestability"
+filename = "WailaHarvestability-mc1.12-1.1.12.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "f445cdccfe824a895ace7cb83d29cfb17d5b3c3383949298e44c2da8697237f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2481605
+project-id = 79287

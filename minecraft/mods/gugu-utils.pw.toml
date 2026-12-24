@@ -1,0 +1,13 @@
+name = "GuGu Utils"
+filename = "[魔改]gugu-utils-0.8.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e1e838a1a43a0ac8c79023582f758d4ec8cdfad1f0a4d0c33fe9767099c394ab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3652765
+project-id = 530919

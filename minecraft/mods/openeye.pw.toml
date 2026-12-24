@@ -1,0 +1,13 @@
+name = "OpenEye"
+filename = "OpenEye-1.12.2-0.8.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "b404308ac9518fb7ce762278ea2c3ae81ea42c7220e8c2373317da6c31dbb0e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2545677
+project-id = 251457

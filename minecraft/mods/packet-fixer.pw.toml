@@ -1,0 +1,13 @@
+name = "Packet Fixer"
+filename = "PacketFixer-forge-2.1.0-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "57b2fb8608605cc6307c215892087db43ef8ee1b1dc9d1207984b7b34b1da4d1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6580597
+project-id = 689467

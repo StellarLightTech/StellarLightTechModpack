@@ -1,0 +1,13 @@
+name = "Tea the Story"
+filename = "[食物]TeaStory-3.3.3-B33.418-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "25dfe1f36a9ed23a34da43f9d49482c1d933c7bebeaf81de2dc64533856eb654"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2933372
+project-id = 293030

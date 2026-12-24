@@ -1,0 +1,13 @@
+name = "Stellar Light Tech"
+author = "StellarLightTech"
+version = "0.1.0-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c83d245db26bc54f283e4b99e54926bca7160d80593c9cf09b0347a881f3c5de"
+
+[versions]
+forge = "14.23.5.2864"
+minecraft = "1.12.2"

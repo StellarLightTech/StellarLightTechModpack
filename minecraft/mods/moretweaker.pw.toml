@@ -1,0 +1,13 @@
+name = "MoreTweaker"
+filename = "[魔改]MoreTweaker-1.0.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "46fca3b43ba4a56110cd47713c110e329d19ac9eff84ca21b0083a591e340871"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3226142
+project-id = 336569

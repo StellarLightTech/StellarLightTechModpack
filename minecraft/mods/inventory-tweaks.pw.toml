@@ -1,0 +1,13 @@
+name = "Inventory Tweaks [1.12 only] "
+filename = "InventoryTweaks-1.63.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "ef2fdcb59f9a766ee5c3c4c514c78f0a9e35b3d6bf02c17051b7dd4e94efdf7a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2482481
+project-id = 223094

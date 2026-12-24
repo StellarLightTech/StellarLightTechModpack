@@ -1,0 +1,13 @@
+name = "Classic Bars"
+filename = "[经典状态条]classicbar-0.5.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "73a9b27d547a91882daa781721eb58d84c114868154128e24aa1703dee39c9f2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2861996
+project-id = 317642

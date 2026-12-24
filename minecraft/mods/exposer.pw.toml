@@ -1,0 +1,13 @@
+name = "Exposer"
+filename = "[互通]exposer-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f78488b67465443992ef6892c56a0e9e4105747bf0870e4650811792249bff51"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2939171
+project-id = 374977

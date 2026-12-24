@@ -1,0 +1,13 @@
+name = "Cyclic"
+filename = "[循环]Cyclic-1.12.2-1.20.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c71358790eb66a412b64593ccecc891c086ef907119780460ee9043941ed45c5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3089348
+project-id = 239286

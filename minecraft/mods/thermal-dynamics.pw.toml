@@ -1,0 +1,13 @@
+name = "Thermal Dynamics"
+filename = "[热动力学]ThermalDynamics-1.12.2-2.5.6.1-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ce3f08c8a0f36ba02fceafa47f25e80c7130727bd8e11206b37a4454d51da3b0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2920505
+project-id = 227443

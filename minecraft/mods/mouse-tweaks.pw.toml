@@ -1,0 +1,13 @@
+name = "Mouse Tweaks"
+filename = "MouseTweaks-2.10-mc1.12.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "77969c0e7f76c078ebb7004642e86746d57f47b7a46237fcb1c06d4a55679448"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2671937
+project-id = 60089

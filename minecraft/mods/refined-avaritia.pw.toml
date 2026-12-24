@@ -1,0 +1,13 @@
+name = "Refined Avaritia"
+filename = "[RS]refined_avaritia-1.12.2-2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5e9eec79a2b5af7ab3f41b55a566d48f3fbfc84b658e9b238f2820553c9aef9f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2680357
+project-id = 269583

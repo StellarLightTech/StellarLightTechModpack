@@ -1,0 +1,13 @@
+name = "Building Gadgets"
+filename = "[建筑]BuildingGadgets-2.8.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1f130a49dbcdd56ec24df38710d6fe67e95880294f9941c28a4d4a104d1ddec5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3005950
+project-id = 298187

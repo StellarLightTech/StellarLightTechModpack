@@ -1,0 +1,13 @@
+name = "Smooth Font"
+filename = "SmoothFont-mc1.12.2-2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "12392f817789175712009f0dd269f2e4b71e52e4d592198664d5758382031eb1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2715482
+project-id = 285742

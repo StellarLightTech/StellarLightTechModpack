@@ -1,0 +1,13 @@
+name = "GeckoLib"
+filename = "[前置]geckolib-forge-1.12.2-3.0.31.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b00bc9de4e3e94cea0455f8d58b295c1464272135e842bdf3170c2c955c871a5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4020277
+project-id = 388172

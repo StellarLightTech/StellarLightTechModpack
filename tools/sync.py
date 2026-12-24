@@ -1,4 +1,4 @@
-from pack import ROOT, PACK, LOCK, STORE, files, jars, digest, read, ingest, build, materialize, DIRS
+from pack import ROOT, PACK, algorithm, fingerprint, files, jars, digest, read, ingest, build, materialize, DIRS
 from pathlib import Path
 import os, subprocess, sys, tempfile, shutil, zipfile, datetime
 
@@ -7,12 +7,13 @@ def git(*args):
     return subprocess.check_output(['git', *args],text=True,encoding='utf8').strip()
 
 
-def snapshot(game):
-    return {**{k:digest(p) for k,p in files(game)},**{'mods/'+p.name:digest(p) for p in jars(game)}}
+def snapshot(game,algos=None):
+    if algos is None: algos={m['name']:algorithm(m) for m in read()}
+    return {**{k:digest(p) for k,p in files(game)},**{'mods/'+p.name:digest(p,algos.get(p.name,'sha256')) for p in jars(game)}}
 
 
 def expected():
-    return {**{k:digest(p) for k,p in files(PACK)},**{'mods/'+m['name']:m['sha256'] for m in read() if m['side']!='server'}}
+    return {**{k:digest(p) for k,p in files(PACK)},**{'mods/'+m['name']:fingerprint(m) for m in read() if m['side']!='server'}}
 
 
 def sync(mode,game):
@@ -23,7 +24,8 @@ def sync(mode,game):
     git('fetch','origin','main')
     head=git('rev-parse','HEAD')
     upstream=git('rev-parse','origin/main')
-    current=snapshot(game)
+    initial={m['name']:algorithm(m) for m in read()}
+    current=snapshot(game,initial)
     base=expected()
     if current!=base and (mode=='pull' or head!=upstream):
         for k in sorted(set(current)|set(base)):
@@ -35,7 +37,7 @@ def sync(mode,game):
         ingest(game)
         if expected()!=current: raise SystemExit('Unexpected import difference')
         build('client'); build('server')
-        git('add','-A','--',str(PACK),str(STORE),str(LOCK))
+        git('add','-A','--',str(PACK))
         subprocess.run(['git','diff','--cached','--stat','--stat-count=15'],check=True)
         if input('Review staged files. Type PUSH to publish: ')!='PUSH': raise SystemExit('Staged only')
         git('commit','-m','Sync StellarLightTech instance')
@@ -53,7 +55,7 @@ def sync(mode,game):
             stage=Path(tmp)/'stage'
             materialize([m for m in read() if m['side']!='server'],stage/'mods',game)
             changed={k for k in set(current)|set(target) if current.get(k)!=target.get(k)}
-            if snapshot(game)!=current: raise SystemExit('Game changed during sync')
+            if snapshot(game,initial)!=current: raise SystemExit('Game changed during sync')
             backup=game.parent/('STL-backup-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S')+'.zip')
             with zipfile.ZipFile(backup,'x') as z:
                 for k in changed:

@@ -1,0 +1,13 @@
+name = "Avaritia 1.1x Unofficial Extended Life"
+filename = "[无尽]avaritia-1.12.2-3.3.0.45.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7b8d09487a19659adb95d77e59a1f3dd51d8a7ae96e15efe7d79fb34dc60a3ee"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6207893
+project-id = 1165010

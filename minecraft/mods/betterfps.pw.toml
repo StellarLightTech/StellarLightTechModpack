@@ -1,0 +1,13 @@
+name = "BetterFps"
+filename = "[优化]BetterFps-1.4.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "93f2496bded8f622d31d7b4b634766166c8d52dfca6e21cd9f46c445a468a381"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2483393
+project-id = 229876

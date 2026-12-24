@@ -1,0 +1,13 @@
+name = "More Libs"
+filename = "[前置]morelibs-1.12.2-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "17dfb6558732f7761cb9584349de80f88ea7c4a4ffd06ce6842b54bd6a2a64cc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2669468
+project-id = 304920

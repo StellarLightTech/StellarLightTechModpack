@@ -1,0 +1,13 @@
+name = "Custom NPCs"
+filename = "[NPC]CustomNPCs_1.12.2-(01Oct19).jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cafacade45fb2aa6ac52956487889d0f4a9d4f6a1682ea28a1f7aca1ba100fa1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2799797
+project-id = 221826

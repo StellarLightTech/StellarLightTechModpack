@@ -1,0 +1,13 @@
+name = "Varied Commodities"
+filename = "自定义NPC物品_1.12.2(15may18.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9ee7426aa252217ba803dae17568630e0627f498eb13f6f5faf30091ad04c93b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2562269
+project-id = 257777

@@ -1,0 +1,13 @@
+name = "Galactic Computers"
+filename = "[OC]GalacticComputers-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "14b442117d853d4551abb34160c6a971c0647776d77a03ecc8ef360425249eec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3414071
+project-id = 508697

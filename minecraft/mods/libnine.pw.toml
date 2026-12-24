@@ -1,0 +1,13 @@
+name = "LibNine"
+filename = "[依赖库]libnine-1.12.2-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b08335ad3d0aa68d74269a54eea438db0df2cb0958c8a61485432a672fe8d975"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3073839
+project-id = 322344

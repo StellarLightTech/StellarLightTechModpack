@@ -1,0 +1,13 @@
+name = "AEWirelessChannel"
+filename = "[AE2]AEWirelessChannel-1.1.0-release.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a36ee8d69a33847f63de7d4f1ce1b0252475f2c9fd162aae7e82d57ac1252fa7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9472409
+project-id = 1311867

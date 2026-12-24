@@ -1,0 +1,13 @@
+name = "Mike's Mods Library"
+filename = "[前置]MikesModsLib-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "530399689e8b8743f794b51035187e03bfc7165ee088013a38f1739942577297"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2703153
+project-id = 308839

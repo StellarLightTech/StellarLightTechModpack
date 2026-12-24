@@ -1,0 +1,13 @@
+name = "Custom Loading Screen"
+filename = "!Custom Loading Screen.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "e9adf22b1373ed1db6f31c3859344c57d2aeee78b786ebc87cc913332983118a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3769828
+project-id = 229302

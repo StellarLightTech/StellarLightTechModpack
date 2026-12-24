@@ -1,0 +1,13 @@
+name = "Eternal Singularity"
+filename = "[无尽]eternalsingularity-1.12.2-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "da26706b821b0e8a288295c28ba7427a9c5237dfd99c7423aaefdc9c899c92de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2922583
+project-id = 253077

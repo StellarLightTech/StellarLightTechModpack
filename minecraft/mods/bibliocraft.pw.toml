@@ -1,0 +1,13 @@
+name = "BiblioCraft"
+filename = "BiblioCraft[v2.4.5][MC1.12.2] (1).jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b3aab967cf9a2fcaf1330b5a5997f8d31e7a73884eac7451f1f31b2fa1394add"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2574880
+project-id = 228027

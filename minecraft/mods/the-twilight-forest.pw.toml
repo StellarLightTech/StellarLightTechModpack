@@ -1,0 +1,13 @@
+name = "The Twilight Forest"
+filename = "[暮色森林]twilightforest-1.12.2-3.11.1021-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e1cee0a1e8f4aaedbd4381308fe6f32a6f69935e7bfb0df0748c2b292fb821ce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3051450
+project-id = 227639

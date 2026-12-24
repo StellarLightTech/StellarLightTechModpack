@@ -1,0 +1,13 @@
+name = "Refined Storage Addons"
+filename = "[RS]refinedstorageaddons-0.4.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "89751aa1f634dd63f39fe3f8b18f352c881c679258dfaa87a64741e54ba3fd86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2690723
+project-id = 272302

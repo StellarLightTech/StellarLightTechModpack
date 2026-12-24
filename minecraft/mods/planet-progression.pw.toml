@@ -1,0 +1,13 @@
+name = "Planet Progression"
+filename = "[星系附属]PlanetProgression-1.12.2-0.4.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f42e16b3321b9ed5d6da26c210f8106ac40574accc33d8cbcf5271ad2faccd09"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4000252
+project-id = 287275

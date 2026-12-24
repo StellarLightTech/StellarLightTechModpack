@@ -1,0 +1,13 @@
+name = "Zen Utils"
+filename = "[魔改]zenutils-1.14.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cdb6b093466e75d9c03ebf0181acba80614d77862290922cd0ee7e256a5dae15"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4566506
+project-id = 401178

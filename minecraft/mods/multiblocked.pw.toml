@@ -1,0 +1,13 @@
+name = "Multiblocked"
+filename = "[多方块]multiblocked-0.8.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "61076a4c12540e01bb0fcc1db02ae323fec9446ed838730b604b48c8059f7919"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6786327
+project-id = 604054

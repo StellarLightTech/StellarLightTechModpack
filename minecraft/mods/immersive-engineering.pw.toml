@@ -1,0 +1,13 @@
+name = "Immersive Engineering"
+filename = "[沉浸工程]ImmersiveEngineering-0.12-98.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1dceb974d037dae7161f9a8e9f78cb33dfaad9e3adf02d14d52a3024eb961e58"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2974106
+project-id = 231951

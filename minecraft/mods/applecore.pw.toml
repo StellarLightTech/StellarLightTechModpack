@@ -1,0 +1,13 @@
+name = "AppleCore"
+filename = "AppleCore-mc1.12.2-3.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "be2a1797d44404c6bbddf817385d009a9adb6b9ee84c463f23430ab3e7001c98"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2679415
+project-id = 224472

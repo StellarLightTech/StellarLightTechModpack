@@ -1,0 +1,13 @@
+name = "CustomSkinLoader"
+filename = "[皮肤]CustomSkinLoader_Forge-14.10a.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "da39046f400055c3678ceac175e2c98e8b11a12526461e3a64d70c471a714b94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2683510
+project-id = 286924

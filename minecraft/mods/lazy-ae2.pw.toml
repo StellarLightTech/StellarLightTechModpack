@@ -1,0 +1,13 @@
+name = "Lazy AE2"
+filename = "[AE2]lazy-ae2-1.12.2-1.1.26.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "adcc880f8e9fe2e80f2a27ff15b27c320f139fd120213c47be29e498839a56f4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3254160
+project-id = 322347

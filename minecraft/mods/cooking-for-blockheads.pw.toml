@@ -1,0 +1,13 @@
+name = "Cooking for Blockheads"
+filename = "[食物]CookingForBlockheads_1.12.2-6.4.70.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5718e342ae1a972a69f94e6a3a1625fbdae95f6ef72c7d9ca7052eb47494faed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2696150
+project-id = 231484

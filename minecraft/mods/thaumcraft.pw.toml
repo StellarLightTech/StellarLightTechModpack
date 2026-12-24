@@ -1,0 +1,13 @@
+name = "Thaumcraft"
+filename = "[神秘时代]Thaumcraft-1.12.2-6.1.BETA26.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9425f8643581b27ff8845b087c8bc6fc10425a32942f1a3f0e265ce6b38f7b5f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2629023
+project-id = 223628

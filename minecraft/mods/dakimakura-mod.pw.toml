@@ -1,0 +1,13 @@
+name = "Dakimakura Mod"
+filename = "[抱枕]dakimakuramod-1.12.2-1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "344f3cb2b0f96a503482b0e5db7152e71bd76db74c946219187c8fe74ee25266"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2747020
+project-id = 301478

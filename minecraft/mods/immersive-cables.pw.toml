@@ -1,0 +1,13 @@
+name = "Immersive Cables"
+filename = "[沉浸线缆]ImmersiveCables-1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3bf93b78cdbe98c3a57cbbf1769e547b4e000030c8736b28b7f369478baa69c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2595013
+project-id = 283992

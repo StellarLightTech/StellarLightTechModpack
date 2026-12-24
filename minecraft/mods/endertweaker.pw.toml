@@ -1,0 +1,13 @@
+name = "Ender Tweaker"
+filename = "[魔改]EnderTweaker-1.12.2-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d2a15b74a54a6af75a68430fa1f5fa1e829b66198c811930b22940db1d6abd65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2858475
+project-id = 312195

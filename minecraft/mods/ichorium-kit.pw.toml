@@ -1,0 +1,13 @@
+name = "Ichorium Kit"
+filename = "[神秘工匠]IchoriumKit-1.12.2-v1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "701f7389e2e8e2fd5118ec4e551528193e36264c92e2e60810d6dc0b44426887"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4858707
+project-id = 709836

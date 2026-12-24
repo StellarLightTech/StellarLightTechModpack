@@ -1,0 +1,13 @@
+name = "ConfigAnytime"
+filename = "!configanytime-3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "29fe190f0d1bb0b3841b2b9f315a5d561cab9f587df6164a0205440540577575"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5212709
+project-id = 870276
