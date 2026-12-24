@@ -30,7 +30,7 @@
 
 ## 维护与构建
 
-采用与 [Mystic Star Arcane](https://github.com/Mystic-Star-Arcane/Mystic-Star_Arcane) 相同的 Packwiz 目录布局。`main` 是双端共同来源，服务端按端别过滤，避免维护两套配置。
+`main` 是双端共同来源，服务端按端别过滤，避免维护两套配置。
 
 | 位置 | 维护方式 |
 | --- | --- |
